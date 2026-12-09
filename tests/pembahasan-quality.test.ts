@@ -100,3 +100,61 @@ describe('pembahasan never contradicts the option weights', () => {
     expect(suspicious).toBeLessThanOrEqual(173);
   });
 });
+
+/**
+ * An explanation that argues for a letter other than the key tells the learner
+ * the opposite of what the scorer marked. It happens when options are shuffled
+ * after the explanation was written: tryout-36 #29 opened "Kalimat C hemat ..."
+ * while the scored answer had moved to E.
+ *
+ * Only claims of correctness count. Explanations that walk through every
+ * option ("pilihan B salah karena ...") are normal and are not matched.
+ */
+const NAMED = '(?:pilihan|opsi|option|kalimat|gambar|jawaban|alternatif)';
+const LETTER_CLAIMS: RegExp[] = [
+  // "Pilihan C adalah jawaban yang tepat", "gambar D benar"
+  new RegExp(String.raw`\b${NAMED}\s*\(?([A-E])\)?\s*(?:adalah|merupakan|ialah|yang|lah)?\s*(?:jawaban\s+)?(?:yang\s+)?(?:paling\s+)?(?:tepat|benar)\b`, 'gi'),
+  // "jawaban yang benar adalah C", "yang tepat adalah opsi D"
+  new RegExp(String.raw`\b(?:tepat|benar|jawaban(?:nya)?)\s+(?:adalah|ialah|yaitu)\s+(?:${NAMED}\s*)?\(?([A-E])\)?(?=[\s.,:;)]|$)`, 'gi'),
+  // the explanation opens by naming the letter it argues for: "Kalimat C hemat ..."
+  // (a list, "Opsi B, C, D, dan E merupakan ...", or "Pilihan B salah ..."
+  // names wrong options and is excluded)
+  new RegExp(String.raw`^\s*(?:pembahasan\s*:\s*)?${NAMED}\s*\(?([A-E])\)?(?=[\s.:;)])(?!\s*(?:,|dan\b|serta\b|&))(?!\s+(?:salah|keliru|kurang|tidak|bukan)\b)`, 'gi'),
+];
+
+export function lettersClaimedCorrect(explanation: string): string[] {
+  const found: string[] = [];
+  for (const re of LETTER_CLAIMS) {
+    re.lastIndex = 0;
+    let m: RegExpExecArray | null;
+    while ((m = re.exec(explanation)) !== null) {
+      const letter = m[1].toUpperCase();
+      if (!found.includes(letter)) found.push(letter);
+    }
+  }
+  return found;
+}
+
+describe('pembahasan names the scored answer', () => {
+  it('no TWK/TIU explanation claims a letter other than the key', () => {
+    const offenders = packages.flatMap(({ pkg, questions }) =>
+      questions.flatMap((q) => {
+        if (q.category === 'TKP' || !q.explanation) return [];
+        const key = q.options.find((o) => o.score === 5)?.id;
+        if (!key) return [];
+        const wrong = lettersClaimedCorrect(q.explanation).filter((l) => l !== key);
+        return wrong.length ? [`${pkg}#${q.id} kunci ${key}, pembahasan ${wrong.join(',')}`] : [];
+      })
+    );
+    expect(offenders).toEqual([]);
+  });
+
+  it('recognises the claim shapes, including the one that shipped in tryout-36 #29', () => {
+    expect(lettersClaimedCorrect('Kalimat C hemat dan memiliki subjek serta predikat yang jelas.')).toEqual(['C']);
+    expect(lettersClaimedCorrect('Jadi, jawaban yang benar adalah D.')).toEqual(['D']);
+    expect(lettersClaimedCorrect('Pilihan (B) merupakan jawaban yang paling tepat.')).toEqual(['B']);
+    expect(lettersClaimedCorrect('Pilihan B salah karena tidak baku; pilihan A kurang hemat.')).toEqual([]);
+    expect(lettersClaimedCorrect('Opsi B, C, D, dan E merupakan moda transportasi massal.')).toEqual([]);
+    expect(lettersClaimedCorrect('Gambar berikutnya berputar 90 derajat searah jarum jam.')).toEqual([]);
+  });
+});
