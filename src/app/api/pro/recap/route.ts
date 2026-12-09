@@ -3,7 +3,8 @@ import { NextRequest, NextResponse } from 'next/server';
 import { cookies } from 'next/headers';
 import { verifyToken } from '@/lib/auth';
 import { getDb } from '@/lib/db';
-import { aggregateWrongAnswers, groupByCategory } from '@/lib/wrongAnswerRecap';
+import { aggregateWrongAnswers, groupByCategory, type QuestionRow } from '@/lib/wrongAnswerRecap';
+import { loadStaticPackage } from '@/lib/loadPackage';
 
 export const dynamic = 'force-dynamic';
 
@@ -60,6 +61,26 @@ export async function GET(_req: NextRequest) {
         ? q.options.map((o: any) => ({ id: o?.id ?? '', score: typeof o?.score === 'number' ? o.score : 0 }))
         : [],
     }));
+
+    // Packages that ship only as bundled JSON (tryout-35..37) have no rows in
+    // `questions`; grading reads them from that JSON, so the recap must too or
+    // their wrong answers silently vanish from it.
+    const covered = new Set(questions.map((q) => q.packageId));
+    const missing = Array.from(new Set(results.map((r) => r.packageId))).filter(
+      (id) => id && !covered.has(id)
+    );
+    for (const pkgId of missing) {
+      for (const q of await loadStaticPackage(pkgId)) {
+        questions.push({
+          packageId: pkgId,
+          number: Number(q.id),
+          category: q.category,
+          correctAnswer: null, // best answer comes from option scores, as in the scorer
+          explanation: q.explanation ?? null,
+          options: q.options.map((o) => ({ id: o.id, score: typeof o.score === 'number' ? o.score : 0 })),
+        } satisfies QuestionRow);
+      }
+    }
 
     const items = aggregateWrongAnswers(results, questions);
     const grouped = groupByCategory(items);

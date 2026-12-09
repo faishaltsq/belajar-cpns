@@ -68,6 +68,25 @@ describe('GET /api/pro/recap', () => {
     expect(json.byPackage['tryout-1']).toBe(1);
   });
 
+  it('grades packages that ship only as JSON from the same file the scorer uses', async () => {
+    const pkg = (await import('@/data/packages/tryout-35.json')).default as any[];
+    const q1 = pkg.find((q) => q.id === 1);
+    const wrong = q1.options.find((o: any) => o.id !== q1.correctAnswer).id;
+    mockSql
+      .mockResolvedValueOnce([{ is_pro: true }])
+      .mockResolvedValueOnce([
+        // Q1 wrong, Q2 right: only Q1 may appear.
+        { package_id: 'tryout-35', answers: { '1': wrong, '2': pkg.find((q) => q.id === 2).correctAnswer } },
+      ])
+      .mockResolvedValueOnce([]); // no `questions` rows for tryout-35
+    const res = await recap(req());
+    const json = await res.json();
+    expect(json.byPackage['tryout-35']).toBe(1);
+    expect(json.grouped.TWK).toHaveLength(1);
+    expect(json.grouped.TWK[0].correctAnswer).toBe(q1.correctAnswer);
+    expect(json.grouped.TWK[0].yourAnswer).toBe(wrong);
+  });
+
   it('never leaks the is_pro=false path as a 200', async () => {
     mockSql.mockResolvedValueOnce([{ is_pro: null }]);
     const res = await recap(req());

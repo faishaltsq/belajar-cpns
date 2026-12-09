@@ -102,6 +102,21 @@ const STATIC_PACKAGES: Record<string, () => Promise<Question[]>> = {
   'tryout-figural-2': () => import('@/data/packages/tryout-figural-2.json').then((m) => m.default as unknown as Question[]).catch(() => []),
 };
 
+/**
+ * The bundled JSON for a package, without the database. For callers that read
+ * the `questions` table directly and must cover packages that ship only as
+ * JSON (tryout-35..37) — the same file loadPackage grades them from.
+ */
+export async function loadStaticPackage(id: string): Promise<Question[]> {
+  const loader = STATIC_PACKAGES[id];
+  if (!loader) return [];
+  try {
+    return normalizeQuestionScores(await loader());
+  } catch {
+    return [];
+  }
+}
+
 export async function loadPackage(id: string): Promise<Question[]> {
   // 1. Coba baca dari Database Neon terlebih dahulu (cocok untuk custom package yang baru di-generate)
   const sql = getDb();
