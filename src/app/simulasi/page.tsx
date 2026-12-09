@@ -165,10 +165,17 @@ export default function SimulasiPage() {
             <h3 className="font-semibold text-sm text-[var(--foreground)] flex items-center gap-1.5">
               {pkg.label}
             </h3>
-            <span className="badge-pill text-[10px] bg-amber-100 text-amber-800 border border-amber-200 font-semibold flex items-center gap-1 shrink-0">
-              <Lock size={10} weight="bold" />
-              PRO
-            </span>
+            <div className="flex items-center gap-1.5 shrink-0">
+              {pkg.badge && (
+                <span className={`badge-pill text-[10px] font-semibold border ${badgeClasses(pkg.badge)}`}>
+                  {pkg.badge}
+                </span>
+              )}
+              <span className="badge-pill text-[10px] bg-amber-100 text-amber-800 border border-amber-200 font-semibold flex items-center gap-1">
+                <Lock size={10} weight="bold" />
+                PRO
+              </span>
+            </div>
           </div>
           <p className="text-xs text-[var(--muted-foreground)] mb-2.5 leading-relaxed line-clamp-2">{pkg.desc}</p>
           <div className="flex items-center justify-between">
