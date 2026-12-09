@@ -76,6 +76,7 @@
   {
     "id": 3,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Visi serta tujuan fundamental kemerdekaan bangsa yang bersumber dari Pancasila termaktub pada Pembukaan UUD 1945 bagian alinea...",
     "image": null,
     "options": [
@@ -113,6 +114,7 @@
   {
     "id": 4,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Penyatuan berbagai elemen pergerakan pemuda kedaerahan menjadi perkumpulan nasional bernama 'Indonesia Muda' merupakan tindak lanjut dari putusan...",
     "image": null,
     "options": [
@@ -261,6 +263,7 @@
   {
     "id": 8,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Secara etimologi, Pancasila berasal dari kata panca (lima) dan sila (dasar atau aturan perbuatan luhur). Konsepsi bahwa Pancasila merupakan lima pedoman tingkah laku yang penting dan baik diutarakan oleh...",
     "image": null,
     "options": [
@@ -372,6 +375,7 @@
   {
     "id": 11,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Formulasi dan tata susunan Pancasila yang sah secara yuridis konstitusional tercantum dalam...",
     "image": null,
     "options": [
@@ -446,6 +450,7 @@
   {
     "id": 13,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pelantikan Presiden dan/atau Wakil Presiden, pengisian lowongan jabatan Wakil Presiden atas rekomendasi Presiden, serta penentuan suksesi kepemimpinan negara manakala Presiden dan Wakil Presiden mangkat atau berhalangan tetap secara bersamaan dalam masa bakti, menggambarkan peran MPR dalam fungsi…",
     "image": null,
     "options": [
@@ -557,6 +562,7 @@
   {
     "id": 16,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Jaminan terhadap kepemilikan pribadi, perlindungan tenaga kerja, kelayakan hidup, dan fasilitas kesehatan mencerminkan keterkaitan hak asasi manusia dengan Pancasila sila...",
     "image": null,
     "options": [
@@ -631,6 +637,7 @@
   {
     "id": 18,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Dalam hierarki tata urutan perundang-undangan nasional, UUD NRI 1945 berposisi sebagai norma hukum tertinggi, sedangkan aturan hukum yang menempati strata paling dasar dalam hierarki resmi adalah…",
     "image": null,
     "options": [
@@ -816,6 +823,7 @@
   {
     "id": 23,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Wawasan Nusantara menegaskan perwujudan kepulauan Indonesia sebagai satu kesatuan politik. Poin yang tidak sejalan dengan doktrin tersebut adalah...",
     "image": null,
     "options": [
@@ -853,6 +861,7 @@
   {
     "id": 24,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Jaminan kemerdekaan bagi tiap warga negara untuk menganut agama dan beribadat sesuai keyakinannya termaktub dalam Pasal 29 ayat (2) UUD 1945. Makna hakiki dari kebebasan beragama pada ketentuan tersebut ialah...",
     "image": null,
     "options": [
@@ -1149,6 +1158,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Karakter abjad yang tepat untuk melengkapi seri L, N, P, R, ..., ... adalah ....",
     "image": null,
     "options": [
@@ -1223,6 +1233,7 @@
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim yang paling tepat untuk istilah ARISTOKRAT adalah ....",
     "image": null,
     "options": [
@@ -1297,6 +1308,7 @@
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "ABADI ><",
     "image": null,
     "options": [
@@ -1408,6 +1420,7 @@
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "BAMBU ><",
     "image": null,
     "options": [
@@ -1445,6 +1458,7 @@
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "KORONA : MATAHARI = ... : ...",
     "image": null,
     "options": [
@@ -1482,6 +1496,7 @@
   {
     "id": 41,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim yang tepat untuk kata NATALITAS adalah ....",
     "image": null,
     "options": [
@@ -1519,6 +1534,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Dalam penyaluran bantuan pangan, panitia mengumpulkan beras dari tiga lumbung masing-masing sebanyak 45 kg, 55 kg, dan 50 kg. Beras tersebut dibagikan ke warga dengan takaran 2,5 kg per kepala keluarga. Banyaknya warga penerima bantuan adalah …",
     "image": null,
     "options": [
@@ -1556,6 +1572,7 @@
   {
     "id": 43,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim kata 'ABSEN' adalah ...",
     "image": null,
     "options": [
@@ -1593,6 +1610,7 @@
   {
     "id": 44,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Danu menyimpan modal sebesar Rp2.000.000,00 di koperasi. Setelah berjalan 8 bulan, saldo tabungannya menjadi Rp2.100.000,00. Tingkat suku bunga tunggal per tahun yang berlaku di koperasi tersebut adalah ....",
     "image": null,
     "options": [
@@ -1704,6 +1722,7 @@
   {
     "id": 47,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Angka yang memenuhi kelanjutan susunan bilangan 43, 89, 49, 96, 55, 105, …, …, … adalah ....",
     "image": null,
     "options": [
@@ -1741,6 +1760,7 @@
   {
     "id": 48,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "PARU : BERNAPAS = MATA : ...",
     "image": null,
     "options": [
@@ -1852,6 +1872,7 @@
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah warung memesan 2 kuintil kecil (2 karung) beras dengan modal beli Rp300.000,00. Masing-masing wadah memuat bruto 40 kg beserta potongan tara 1,25%. Beras dijual kembali secara ecer seharga Rp4.200,00/kg dan karung kosongnya laku Rp2.600,00/buah. Keuntungan akhir pedagang tersebut sebesar ....",
     "image": null,
     "options": [
@@ -1926,6 +1947,7 @@
   {
     "id": 53,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "TEUKU UMAR : ACEH = .... : .....",
     "image": null,
     "options": [
@@ -1963,6 +1985,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Lengkapi tiga angka terakhir dari rangkaian bilangan berikut: 47, 112, 35, 123, 23, 134, …, …, …",
     "image": null,
     "options": [
@@ -2000,6 +2023,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Lanjutkan pola barisan huruf berikut: L, M, K, O, P, N, …, …, Q",
     "image": null,
     "options": [
@@ -2037,6 +2061,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "LICIN : HALUS = ... : ...",
     "image": null,
     "options": [
@@ -2074,6 +2099,7 @@
   {
     "id": 57,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Andi mengulak 10 pasang alas kaki dengan total modal Rp400.000,00. Dari persediaan itu, 7 pasang laku terjual Rp50.000,00 per pasang, 2 pasang terjual Rp40.000,00 per pasang, dan 1 pasang sisanya ia donasikan secara gratis. Persentase keuntungan yang diraih Andi adalah ....",
     "image": null,
     "options": [
@@ -2222,6 +2248,7 @@
   {
     "id": 61,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Isilah bagian yang belum terisi pada deret alfabet: S, …, …, P, M, M, J, J!",
     "image": null,
     "options": [
@@ -2296,6 +2323,7 @@
   {
     "id": 63,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Seseorang menaruh uang pokok di bank sebesar Rp1.500.000,00 yang memberlakukan suku bunga tunggal 8% per tahun. Saat seluruh dana ditarik, total nominalnya mencapai Rp1.700.000,00. Durasi waktu penyimpanan uang tersebut adalah …",
     "image": null,
     "options": [
@@ -2370,6 +2398,7 @@
   {
     "id": 65,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Perhatikan barisan kombinasi huruf dan angka berikut: B, 12, G, 36, L, ..., ..., ..., V, 972. Isian yang tepat secara berurutan adalah ....",
     "image": null,
     "options": [
@@ -2481,6 +2510,7 @@
   {
     "id": 68,
     "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Regulasi penanganan pandemi tiba-tiba mewajibkan seluruh layanan tatap muka beralih menjadi sistem daring dalam hitungan hari. Anda:",
     "image": null,
     "options": [
@@ -2629,6 +2659,7 @@
   {
     "id": 72,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Seorang penyandang disabilitas datang mengurus surat keterangan namun akses fasilitas ramah disabilitas sedang direnovasi. Anda:",
     "image": null,
     "options": [
@@ -3036,6 +3067,7 @@
   {
     "id": 83,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Warga komplain karena berkas permohonannya hilang di meja petugas loket. Tindakan Anda:",
     "image": null,
     "options": [
@@ -3073,6 +3105,7 @@
   {
     "id": 84,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Seorang penceramah dalam acara internal kantor menyisipkan pesan intoleransi terhadap kelompok agama tertentu. Respon Anda:",
     "image": null,
     "options": [
@@ -3110,6 +3143,7 @@
   {
     "id": 85,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Di grup percakapan internal kantor, seorang kolega membagikan konten propaganda yang mendiskreditkan ideologi Pancasila. Sikap Anda:",
     "image": null,
     "options": [
@@ -3184,6 +3218,7 @@
   {
     "id": 87,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Anda menghadiri forum koordinasi lintas kementerian dan bertemu banyak kolega dari berbagai instansi. Yang Anda lakukan:",
     "image": null,
     "options": [
@@ -3406,6 +3441,7 @@
   {
     "id": 93,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Anda ditunjuk memimpin tim kerja lintas divisi yang anggotanya memiliki perbedaan pendapat tajam mengenai metodologi proyek. Anda:",
     "image": null,
     "options": [
@@ -3887,6 +3923,7 @@
   {
     "id": 106,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Seorang warga lansia kesulitan menggunakan sistem antrean digital di kantor Anda saat pelayanan sedang sangat padat. Sikap Anda:",
     "image": null,
     "options": [
@@ -4035,6 +4072,7 @@
   {
     "id": 110,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Organisasi terlarang menyebarkan ajaran ekstremisme melalui kegiatan bakti sosial di sekitar lingkungan tempat tinggal Anda. Anda:",
     "image": null,
     "options": [

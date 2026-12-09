@@ -39,6 +39,7 @@
   {
     "id": 2,
     "category": "TWK",
+    "subCategory": "Bela Negara",
     "text": "Taktik bertahan berpusat pada benteng-benteng pertahanan yang diterapkan militer kolonial Belanda guna membendung perlawanan gerilya rakyat Aceh dikenal sebagai…",
     "image": null,
     "options": [
@@ -76,6 +77,7 @@
   {
     "id": 3,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Standardisasi pengucapan dan tata urutan rumusan sila-sila Pancasila dalam agenda protokoler resmi ditetapkan melalui...",
     "image": null,
     "options": [
@@ -113,6 +115,7 @@
   {
     "id": 4,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Salah satu kaidah penyelenggaraan sistem pemerintahan Indonesia pasca-amandemen UUD 1945 yang dirumuskan adalah…",
     "image": null,
     "options": [
@@ -150,6 +153,7 @@
   {
     "id": 5,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Metode yang diterapkan bangsa Indonesia saat merumuskan dan menetapkan konstitusi perdananya tergolong ke dalam mekanisme...",
     "image": null,
     "options": [
@@ -187,6 +191,7 @@
   {
     "id": 6,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Karakter Pancasila sebagai ideologi dinamis dan terbuka memiliki batasan-batasan prinsipil. Ketentuan yang BUKAN merupakan batasan tersebut adalah...",
     "image": null,
     "options": [
@@ -557,6 +562,7 @@
   {
     "id": 16,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Korelasi substansial yang mengikat antara Pembukaan UUD 1945 dengan naskah Proklamasi 17 Agustus 1945 ditunjukkan lewat pernyataan...",
     "image": null,
     "options": [
@@ -742,6 +748,7 @@
   {
     "id": 21,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Entitas negara berdaulat mengemban tugas pokok fundamental demi menjaga eksistensi dan fungsinya. Poin yang bertentangan dengan prinsip esensial tersebut ialah...",
     "image": null,
     "options": [
@@ -1075,6 +1082,7 @@
   {
     "id": 30,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Frasa filosofis yang diangkat menjadi semboyan pemersatu bangsa, Bhinneka Tunggal Ika, bersumber dari karya sastra era klasik berjudul …",
     "image": null,
     "options": [
@@ -1149,6 +1157,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Karakter abjad yang tepat untuk mengisi posisi rumpang pada deret F, J, N, ..., V adalah ....",
     "image": null,
     "options": [
@@ -1186,6 +1195,7 @@
   {
     "id": 33,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "K, J, H, I, G, …, …, E. Dua huruf yang tepat untuk melengkapi bagian rumpang adalah …",
     "image": null,
     "options": [
@@ -1223,6 +1233,7 @@
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "EFISIEN ><",
     "image": null,
     "options": [
@@ -1297,6 +1308,7 @@
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Suatu armada kendaraan membutuhkan 10 liter bahan bakar untuk menempuh perjalanan sejauh 70 km. Jika rute yang harus ditempuh mencapai 98 km, maka volume bahan bakar yang diperlukan adalah …",
     "image": null,
     "options": [
@@ -1334,6 +1346,7 @@
   {
     "id": 37,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "KIKIR ><",
     "image": null,
     "options": [
@@ -1371,6 +1384,7 @@
   {
     "id": 38,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah mobil melaju dengan kecepatan rata-rata 60 km/jam, sedangkan laju sebuah sepeda adalah 20.000 meter per jam. Rasio kecepatan laju mobil terhadap sepeda tersebut adalah …",
     "image": null,
     "options": [
@@ -1445,6 +1459,7 @@
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata SIAU adalah ...",
     "image": null,
     "options": [
@@ -1482,6 +1497,7 @@
   {
     "id": 41,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim kata AYAL adalah ....",
     "image": null,
     "options": [
@@ -1519,6 +1535,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan tiga bilangan berikutnya dari barisan angka 400, 361, 324, 289, ..., ..., ..., 169!",
     "image": null,
     "options": [
@@ -1556,6 +1573,7 @@
   {
     "id": 43,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan dua huruf pengisi posisi kosong pada deret M, N, Q, ..., ..., V!",
     "image": null,
     "options": [
@@ -1593,6 +1611,7 @@
   {
     "id": 44,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Tegar melepas sepasang sepatu kepada pembeli dengan banderol Rp108.000,00. Melalui transaksi tersebut, Tegar meraup margin keuntungan 20%. Nilai modal saat Tegar menebus sepatu tersebut adalah ....",
     "image": null,
     "options": [
@@ -1630,6 +1649,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "INDIVIDUALISTIS ><",
     "image": null,
     "options": [
@@ -1667,6 +1687,7 @@
   {
     "id": 46,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Temukan tiga suku berikutnya pada barisan 50, 45, 47, 42, 44, 39, …, …, …",
     "image": null,
     "options": [
@@ -1741,6 +1762,7 @@
   {
     "id": 48,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Huruf yang tepat untuk melengkapi bagian rumpang pada deret Q, T, R, U, …, V adalah ....",
     "image": null,
     "options": [
@@ -1778,6 +1800,7 @@
   {
     "id": 49,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "BANGKRUT ><",
     "image": null,
     "options": [
@@ -1852,6 +1875,7 @@
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Lengkapilah barisan huruf berikut: P, Q, Q, R, S, S, ..., ..., ..., V, W, W.",
     "image": null,
     "options": [
@@ -1926,6 +1950,7 @@
   {
     "id": 53,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Dua huruf yang tepat untuk mengisi rumpang deret E, F, F, G, H, H, …, …, J, K adalah …",
     "image": null,
     "options": [
@@ -2000,6 +2025,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "LINDUL : MERCALLI = ... : ...",
     "image": null,
     "options": [
@@ -2037,6 +2063,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan huruf pelengkap pada susunan berikut: F, G, H, I, G, H, I, J, H, I, …, K, I, J, …, L",
     "image": null,
     "options": [
@@ -2074,6 +2101,7 @@
   {
     "id": 57,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Elemen terakhir untuk melengkapi runtunan Q, T, U, R, S, ... adalah ....",
     "image": null,
     "options": [
@@ -2185,6 +2213,7 @@
   {
     "id": 60,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "C, E, F, H, J, …, … Nilai lanjutan yang memenuhi urutan tersebut adalah …",
     "image": null,
     "options": [
@@ -2259,6 +2288,7 @@
   {
     "id": 62,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Seseorang menempatkan dana sebesar Rp4.000.000,00 pada produk tabungan di bank. Setelah jangka waktu 8 bulan, jumlah saldo bertambah menjadi Rp4.240.000,00. Tingkat suku bunga tunggal per tahun yang ditetapkan oleh bank tersebut adalah …",
     "image": null,
     "options": [
@@ -2296,6 +2326,7 @@
   {
     "id": 63,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "E, G, I, L, N, …, … Kelanjutan abjad dari barisan tersebut adalah …",
     "image": null,
     "options": [
@@ -2333,6 +2364,7 @@
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Kelanjutan tiga angka logis dari pola 180, 178, 174, 168, ..., ..., ... adalah ...",
     "image": null,
     "options": [
@@ -2370,6 +2402,7 @@
   {
     "id": 65,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Budi membeli 15 kemeja seharga Rp450.000,00. Apabila Doni bermaksud membeli 25 kemeja sejenis, jumlah uang yang harus dibayarkan Doni adalah ….",
     "image": null,
     "options": [
@@ -2518,6 +2551,7 @@
   {
     "id": 69,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Antrean loket layanan publik membludak akibat server pusat mengalami kendala teknis. Pengunjung mulai resah. Tindakan Anda:",
     "image": null,
     "options": [
@@ -2888,6 +2922,7 @@
   {
     "id": 79,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Dinas Anda merger dengan dinas lain sehingga struktur jabatan dipangkas dan peran kerja Anda berubah total. Sikap Anda:",
     "image": null,
     "options": [
@@ -2962,6 +2997,7 @@
   {
     "id": 81,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Anggota tim kerja Anda melakukan kesalahan fatal pada berkas tender sehingga dinas mendapat somasi. Anda sebagai koordinator tim:",
     "image": null,
     "options": [
@@ -3184,6 +3220,7 @@
   {
     "id": 87,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Seorang warga lansia datang ke loket Anda menjelang jam istirahat dengan berkas belum lengkap. Sistem antrean hampir ditutup. Sikap Anda:",
     "image": null,
     "options": [
@@ -3295,6 +3332,7 @@
   {
     "id": 90,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Dua anggota tim Anda bertengkar hebat terkait pembagian beban kerja hingga mogok bekerja di tengah target penting. Sikap Anda:",
     "image": null,
     "options": [
@@ -3776,6 +3814,7 @@
   {
     "id": 103,
     "category": "TKP",
+    "subCategory": "Sosial Budaya",
     "text": "Dalam perayaan hari besar keagamaan di kantor, rekan kerja minoritas merasa kurang dilibatkan dalam panitia bersama. Sikap Anda:",
     "image": null,
     "options": [
@@ -3924,6 +3963,7 @@
   {
     "id": 107,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Instansi Anda bekerja sama dengan instansi swasta dalam program digitalisasi arsip, namun perwakilan mitra sulit dihubungi. Tindakan Anda:",
     "image": null,
     "options": [
@@ -3998,6 +4038,7 @@
   {
     "id": 109,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Anak dari atasan langsung Anda membagikan pamflet digital propaganda kekerasan separatis di grup chat komunitas. Tindakan Anda:",
     "image": null,
     "options": [

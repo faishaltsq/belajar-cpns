@@ -2,6 +2,7 @@
   {
     "id": 1,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan Pasal 49 UU No. 12 Tahun 2003, batas minimal keanggotaan legislatif tingkat DPRD Provinsi ditetapkan sebanyak ... orang.",
     "image": null,
     "options": [
@@ -39,6 +40,7 @@
   {
     "id": 2,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Kongres Pemuda II tahun 1928 melahirkan ikrar persatuan yang monumental. Poin kedua dari naskah Sumpah Pemuda tersebut berbunyi …",
     "image": null,
     "options": [
@@ -113,6 +115,7 @@
   {
     "id": 4,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Ketetapan hukum perihal lagu kebangsaan \"Indonesia Raya\" karya W.R. Supratman dikukuhkan dalam UUD 1945...",
     "image": null,
     "options": [
@@ -520,6 +523,7 @@
   {
     "id": 15,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Ketetapan MPR Nomor 1/MPR/1983 yang menegaskan komitmen majelis untuk menjaga keaslian UUD 1945 tanpa kehendak mengubahnya serta melaksanakannya secara murni dan konsekuen termaktub pada...",
     "image": null,
     "options": [
@@ -594,6 +598,7 @@
   {
     "id": 17,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Organisasi pergerakan nasional Budi Utomo resmi dibentuk oleh kalangan pelajar sekolah kedokteran STOVIA di Batavia pada ...",
     "image": null,
     "options": [
@@ -668,6 +673,7 @@
   {
     "id": 19,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Organisasi pergerakan nasional modern pertama di Hindia Belanda, Budi Utomo, dipimpin oleh …",
     "image": null,
     "options": [
@@ -742,6 +748,7 @@
   {
     "id": 21,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pasal 31 ayat (4) konstitusi Indonesia mewajibkan pemerintah mengalokasikan porsi anggaran edukasi publik dari APBN maupun APBD minimal sebesar...",
     "image": null,
     "options": [
@@ -853,6 +860,7 @@
   {
     "id": 24,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Struktur batang tubuh UUD 1945 pasca-amandemen tersusun atas 21 bab. Muatan yang diatur khusus dalam Bab II adalah...",
     "image": null,
     "options": [
@@ -1001,6 +1009,7 @@
   {
     "id": 28,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Perhatikan karakteristik berikut:\n1) Materi Pancasila belum terformulasikan secara formal sebagai norma dasar negara\n2) Nilai-nilainya telah dipraktikkan dalam tata kehidupan nusantara pra-kemerdekaan\n3) Bersumber dari kristalisasi kepribadian bangsa Indonesia sendiri\nPernyataan tersebut mendeskripsikan konsep kausalitas Pancasila berupa...",
     "image": null,
     "options": [
@@ -1038,6 +1047,7 @@
   {
     "id": 29,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Rancangan pembukaan undang-undang dasar yang dikenal sebagai Piagam Jakarta dirumuskan melalui pertemuan resmi yang diadakan oleh...",
     "image": null,
     "options": [
@@ -1112,6 +1122,7 @@
   {
     "id": 31,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Lengkapilah dua suku berikutnya pada barisan abjad berikut: E, G, I, …, …",
     "image": null,
     "options": [
@@ -1149,6 +1160,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Ibu mencampurkan 2 1/2 liter konsentrat sirup, 5 1/4 liter air putih, dan 1/4 liter sari jeruk ke dalam wadah. Ramuan minuman tersebut lalu dikemas ke dalam beberapa botol bervolume 1/4 liter hingga habis. Jumlah botol kemasan yang dibutuhkan adalah ….",
     "image": null,
     "options": [
@@ -1186,6 +1198,7 @@
   {
     "id": 33,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "HABUAN =",
     "image": null,
     "options": [
@@ -1223,6 +1236,7 @@
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Huruf pengganti titik-titik pada deret G, H, I, L, K, …, M, …, O adalah ....",
     "image": null,
     "options": [
@@ -1297,6 +1311,7 @@
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah jam tangan dipasarkan dengan harga transaksi Rp720.000,00. Pihak penjual menegaskan perolehan marjin profit sebesar 20% dari modal dasar belanja. Besaran modal pokok pengadaan jam tangan tersebut adalah ....",
     "image": null,
     "options": [
@@ -1371,6 +1386,7 @@
   {
     "id": 38,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "SEKELAT =",
     "image": null,
     "options": [
@@ -1482,6 +1498,7 @@
   {
     "id": 41,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "C, B, G, F, K, …, …, N. Pasangan huruf yang melengkapi urutan tersebut adalah …",
     "image": null,
     "options": [
@@ -1593,6 +1610,7 @@
   {
     "id": 44,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Lawan kata dari 'PELAK' adalah ...",
     "image": null,
     "options": [
@@ -1630,6 +1648,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim kata 'INTERIM' adalah ...",
     "image": null,
     "options": [
@@ -1852,6 +1871,7 @@
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "POTIA =",
     "image": null,
     "options": [
@@ -1889,6 +1909,7 @@
   {
     "id": 52,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Isilah bagian yang rumpang pada deret 50, 48, 55, 47, 40, 64, ..., ..., ..., 41, 24, 82!",
     "image": null,
     "options": [
@@ -1963,6 +1984,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Karakter abjad yang tepat untuk melengkapi deret G, I, J, L, …, O adalah ....",
     "image": null,
     "options": [
@@ -2000,6 +2022,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Lanjutan dari barisan abjad P, N, O, M, T, R, ..., ... adalah ....",
     "image": null,
     "options": [
@@ -2037,6 +2060,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "BERTAHAP ><",
     "image": null,
     "options": [
@@ -2185,6 +2209,7 @@
   {
     "id": 60,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Pada suatu ujian matematika terapan, aturan penskoran menetapkan poin 4 untuk respons tepat, -2 untuk respons salah, dan -1 bila tidak diisi. Dari total 40 butir pertanyaan, seorang peserta berhasil mengisi dengan tepat 30 butir dan salah 6 butir. Perolehan skor akhir peserta tersebut sebesar ....",
     "image": null,
     "options": [
@@ -2259,6 +2284,7 @@
   {
     "id": 62,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Isilah kekosongan pada rangkaian abjad berikut: B, D, C, E, G, F, …, …, I",
     "image": null,
     "options": [
@@ -2333,6 +2359,7 @@
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Lawan kata yang tepat untuk istilah KERDIL adalah ....",
     "image": null,
     "options": [
@@ -2370,6 +2397,7 @@
   {
     "id": 65,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "LEHER : KALUNG = .... : .....",
     "image": null,
     "options": [
@@ -2740,6 +2768,7 @@
   {
     "id": 75,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Dua anggota tim Anda berselisih tajam mengenai konsep desain teknis yang menghambat kemajuan proyek. Sebagai ketua tim, Anda:",
     "image": null,
     "options": [
@@ -2962,6 +2991,7 @@
   {
     "id": 81,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Di media sosial beredar narasi propaganda anti-pemerintah yang berpotensi memicu konflik horizontal. Sikap Anda sebagai ASN:",
     "image": null,
     "options": [
@@ -3258,6 +3288,7 @@
   {
     "id": 89,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Seorang rekan di grup obrolan kantor membagikan video berisi ajaran penolakan terhadap ideologi negara dan seruan kekerasan. Anda:",
     "image": null,
     "options": [
@@ -3332,6 +3363,7 @@
   {
     "id": 91,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Dalam forum koordinasi lintas kementerian, perwakilan instansi lain enggan berbagi data indikator utama. Langkah Anda:",
     "image": null,
     "options": [
@@ -3665,6 +3697,7 @@
   {
     "id": 100,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Masa layanan hampir tutup, datang seorang pemohon dari luar kota yang membutuhkan dokumen segera untuk keperluan beasiswa besok pagi. Anda:",
     "image": null,
     "options": [
@@ -3961,6 +3994,7 @@
   {
     "id": 108,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Dalam pembagian tugas kelompok, anggota tim cenderung menghindari bagian analisis data yang rumit. Anda:",
     "image": null,
     "options": [
@@ -4035,6 +4069,7 @@
   {
     "id": 110,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Seorang warga lansia kesulitan menggunakan mesin antrean digital di kantor pelayanan Anda saat sistem sedang ramai. Sikap Anda:",
     "image": null,
     "options": [

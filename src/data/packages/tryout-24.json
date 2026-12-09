@@ -113,6 +113,7 @@
   {
     "id": 4,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pangkal tolak fundamental dalam proses internalisasi dan pengamalan nilai-nilai Pancasila berakar dari...",
     "image": null,
     "options": [
@@ -150,6 +151,7 @@
   {
     "id": 5,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Ketentuan protokol penempatan lambang negara saat dipajang berdampingan dengan bendera kebangsaan serta potret resmi Presiden dan/atau Wakil Presiden diatur dengan cara...",
     "image": null,
     "options": [
@@ -224,6 +226,7 @@
   {
     "id": 7,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Gagasan pokok yang menjadi orientasi utama dilakukannya amandemen terhadap naskah UUD 1945 adalah…",
     "image": null,
     "options": [
@@ -335,6 +338,7 @@
   {
     "id": 10,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Tokoh-tokoh bangsa yang pertama kali memperbincangkan seloka Bhinneka Tunggal Ika secara mendalam dalam forum BPUPKI adalah...",
     "image": null,
     "options": [
@@ -409,6 +413,7 @@
   {
     "id": 12,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Upaya membangun rasa cinta tanah air yang kokoh dalam seluruh aspek kehidupan bangsa demi menempatkan urusan bersama negara di atas preferensi pribadi, suku, kelompok, maupun wilayah adalah esensi dari...",
     "image": null,
     "options": [
@@ -483,6 +488,7 @@
   {
     "id": 14,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Makna substantif yang dijiwai oleh pokok pikiran ketiga dalam Pembukaan UUD NRI Tahun 1945 ialah...",
     "image": null,
     "options": [
@@ -742,6 +748,7 @@
   {
     "id": 21,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Asas otonomi yang menegaskan bahwa penyerahan wewenang tata kelola harus berpijak pada faktor obyektif, eksistensi faktual, dan kapabilitas lokal yang hidup serta berkembang adalah prinsip otonomi...",
     "image": null,
     "options": [
@@ -1112,6 +1119,7 @@
   {
     "id": 31,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Enam meja berderet 1 sampai 6 dari kiri ke kanan. Meja 3 ditempati Fajar. Galih di sebelah kiri Fajar. Hendra di ujung kanan. Meja manakah yang pasti ditempati Galih?",
     "image": null,
     "options": [
@@ -1149,6 +1157,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata LEGISLATIF adalah ....",
     "image": null,
     "options": [
@@ -1186,6 +1195,7 @@
   {
     "id": 33,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim dari kata TANDANG adalah ....",
     "image": null,
     "options": [
@@ -1223,6 +1233,7 @@
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "3, 6, 11, 18, 27, ....",
     "image": null,
     "options": [
@@ -1260,6 +1271,7 @@
   {
     "id": 35,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Digitalisasi layanan birokrasi telah memangkas prosedur perizinan investasi secara signifikan. Namun demikian, kesenjangan infrastruktur digital antarwilayah masih menimbulkan keluhan di beberapa daerah pelosok. Oleh karena itu, pemerataan jaringan internet mutlak diperlukan agar reformasi birokrasi optimal.\n\nSimpulan paragraf tersebut adalah ....",
     "image": null,
     "options": [
@@ -1297,6 +1309,7 @@
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "PADI : PETANI = TENUN : ....",
     "image": null,
     "options": [
@@ -1408,6 +1421,7 @@
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "RUMPUT : HERBIVORA = BANGKAI : ....",
     "image": null,
     "options": [
@@ -1445,6 +1459,7 @@
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua pegawai negeri sipil mendapatkan tunjangan kinerja. Sebagian pegawai negeri sipil berdinas di daerah 3T. Simpulan yang tepat adalah ....",
     "image": null,
     "options": [
@@ -1482,6 +1497,7 @@
   {
     "id": 41,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "4, 8, 9, 27, 16, 64, 25, ....",
     "image": null,
     "options": [
@@ -1519,6 +1535,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Lima orang (A, B, C, D, E) antre tiket bioskop. B berada tepat di belakang A. C berada di depan E. D berada di antara B dan C. Siapakah yang berada di antrean paling depan?",
     "image": null,
     "options": [
@@ -1593,6 +1610,7 @@
   {
     "id": 44,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim dari kata TANDANG adalah ....",
     "image": null,
     "options": [
@@ -1630,6 +1648,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "3, 6, 11, 18, 27, ....",
     "image": null,
     "options": [
@@ -1704,6 +1723,7 @@
   {
     "id": 47,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah proyek diselesaikan 12 orang dalam 20 hari. Jika pekerjaan ingin selesai dalam 15 hari, berapa pekerja tambahan yang dibutuhkan?",
     "image": null,
     "options": [
@@ -1741,6 +1761,7 @@
   {
     "id": 48,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim dari kata ELUSIF adalah ....",
     "image": null,
     "options": [
@@ -1815,6 +1836,7 @@
   {
     "id": 50,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata APRIORI adalah ....",
     "image": null,
     "options": [
@@ -1852,6 +1874,7 @@
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "100, 95, 85, 70, 50, ....",
     "image": null,
     "options": [
@@ -1889,6 +1912,7 @@
   {
     "id": 52,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Jika kinerja departemen A meningkat, bonus tahunan dicairkan penuh. Bonus tahunan tidak dicairkan penuh jika dan hanya jika audit keuangan bermasalah. Ternyata bonus tahunan dicairkan penuh. Kesimpulan yang valid adalah ....",
     "image": null,
     "options": [
@@ -1963,6 +1987,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua pegawai negeri sipil mendapatkan tunjangan kinerja. Sebagian pegawai negeri sipil berdinas di daerah 3T. Simpulan yang tepat adalah ....",
     "image": null,
     "options": [
@@ -2000,6 +2025,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "2, 3, 6, 8, 18, 23, ....",
     "image": null,
     "options": [
@@ -2037,6 +2063,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata INSINUASI adalah ....",
     "image": null,
     "options": [
@@ -2074,6 +2101,7 @@
   {
     "id": 57,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Digitalisasi layanan birokrasi telah memangkas prosedur perizinan investasi secara signifikan. Namun demikian, kesenjangan infrastruktur digital antarwilayah masih menimbulkan keluhan di beberapa daerah pelosok. Oleh karena itu, pemerataan jaringan internet mutlak diperlukan agar reformasi birokrasi optimal.\n\nSimpulan paragraf tersebut adalah ....",
     "image": null,
     "options": [
@@ -2111,6 +2139,7 @@
   {
     "id": 58,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Harga baju didiskon 20%, kemudian dikenakan diskon tambahan 10% dari harga setelah diskon pertama. Total diskon efektif adalah ....",
     "image": null,
     "options": [
@@ -2148,6 +2177,7 @@
   {
     "id": 59,
     "category": "TIU",
+    "subCategory": "Perbandingan Kuantitatif",
     "text": "Jika x adalah 15% dari 80 dan y adalah 20% dari 60, maka hubungan x dan y adalah ....",
     "image": null,
     "options": [
@@ -2222,6 +2252,7 @@
   {
     "id": 61,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "PADI : PETANI = TENUN : ....",
     "image": null,
     "options": [
@@ -2259,6 +2290,7 @@
   {
     "id": 62,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Jika x = 1/24 - 1/26 dan y = 1/25 - 1/27, maka ....",
     "image": null,
     "options": [
@@ -2296,6 +2328,7 @@
   {
     "id": 63,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Tidak ada atlet profesional yang merokok. Beberapa mahasiswa gemar merokok. Simpulan yang benar adalah ....",
     "image": null,
     "options": [
@@ -2333,6 +2366,7 @@
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Jika kinerja departemen A meningkat, bonus tahunan dicairkan penuh. Bonus tahunan tidak dicairkan penuh jika dan hanya jika audit keuangan bermasalah. Ternyata bonus tahunan dicairkan penuh. Kesimpulan yang valid adalah ....",
     "image": null,
     "options": [
@@ -2370,6 +2404,7 @@
   {
     "id": 65,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim dari kata AGERATIF adalah ....",
     "image": null,
     "options": [
@@ -2444,6 +2479,7 @@
   {
     "id": 67,
     "category": "TKP",
+    "subCategory": "Sosial Budaya",
     "text": "Anda ditempatkan di daerah pedalaman dengan adat istiadat setempat yang sangat kental dan berbeda jauh dari latar belakang Anda.",
     "image": null,
     "options": [
@@ -2481,6 +2517,7 @@
   {
     "id": 68,
     "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Instansi meluncurkan aplikasi digital baru pengganti sistem pelaporan manual, namun panduannya rumit.",
     "image": null,
     "options": [
@@ -2592,6 +2629,7 @@
   {
     "id": 71,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Terjadi gangguan server mendadak saat antrean pemohon layanan publik sedang membludak.",
     "image": null,
     "options": [
@@ -2814,6 +2852,7 @@
   {
     "id": 77,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Unit kerja Anda memiliki anggaran pengadaan perangkat lunak untuk otomatisasi tugas operasional.",
     "image": null,
     "options": [
@@ -2999,6 +3038,7 @@
   {
     "id": 82,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Jam operasional loket layanan telah usai 10 menit lalu, namun ada seorang pemohon dari luar kota yang baru tiba membawa berkas lengkap.",
     "image": null,
     "options": [
@@ -3332,6 +3372,7 @@
   {
     "id": 91,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Dua anggota tim Anda berkonflik sengit mengenai metode kerja sehingga proyek terhambat.",
     "image": null,
     "options": [
@@ -3443,6 +3484,7 @@
   {
     "id": 94,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Warga lansia kebingungan mengisi formulir perizinan digital mandiri di anjungan pelayanan instansi Anda.",
     "image": null,
     "options": [
@@ -3554,6 +3596,7 @@
   {
     "id": 97,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Di grup percakapan internal, seorang rekan kerja menyebarkan materi yang menolak ideologi Pancasila.",
     "image": null,
     "options": [
@@ -4035,6 +4078,7 @@
   {
     "id": 110,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Terjadi gangguan server mendadak saat antrean pemohon layanan publik sedang membludak.",
     "image": null,
     "options": [

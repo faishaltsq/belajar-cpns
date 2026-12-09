@@ -2,6 +2,7 @@
   {
     "id": 1,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Perubahan arah gerak Perhimpunan Indonesia hingga menjadi organisasi politik berpengaruh terutama dirintis atas inisiatif dan perjuangan...",
     "image": null,
     "options": [
@@ -261,6 +262,7 @@
   {
     "id": 8,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Rupiah tertekan hingga menyentuh Rp12.320 per dolar AS, bahkan sempat menembus Rp12.325 per dolar AS. Para pelaku pasar merasa waswas karena minimnya sentimen positif dari perekonomian domestik. Akibatnya, pelaku pasar cenderung mengamankan aset dengan memegang dolar AS di tengah kerentanan pasar global saat ini. Paragraf tersebut dikembangkan menggunakan pola sebab-akibat karena...",
     "image": null,
     "options": [
@@ -335,6 +337,7 @@
   {
     "id": 10,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Ideologi merupakan sekumpulan gagasan, prinsip, serta keyakinan sistematis yang memandu perilaku manusia dalam berbagai aspek kehidupan. Pancasila dikategorikan sebagai ideologi terbuka karena bersifat...",
     "image": null,
     "options": [
@@ -483,6 +486,7 @@
   {
     "id": 14,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Perhatikan teks rujukan berikut: \"Pembelajaran berbasis teknologi komputer perlu segera disosialisasikan sampai ke sekolah-sekolah di pelosok tanah air.\" Kalimat ini bersumber dari buku berjudul Pembelajaran Berbasis TIK (halaman 32) karangan Rahma Arif yang dirilis Penerbit Fantasi pada 2009. Format pengutipan langsung yang paling tepat sesuai kaidah bahasa Indonesia adalah....",
     "image": null,
     "options": [
@@ -520,6 +524,7 @@
   {
     "id": 15,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Pasar uang dan pasar modal Indonesia masih lesu. Nilai tukar rupiah terus tertekan seiring pelemahan mayoritas valuta Asia. Terbatasnya pasokan dolar AS di pasar valuta asing makin memberatkan mata uang domestik. Pada penutupan bursa valas per 24 November 2008, depresiasi rupiah berlanjut hingga anjlok ratusan poin. Kondisi tersebut memicu kecemasan pelaku pasar sehingga mereka memilih beralih mengamankan dolar AS dalam situasi pasar global yang rentan. Berdasarkan strukturnya, paragraf tersebut dikembangkan menggunakan pola penalaran...",
     "image": null,
     "options": [
@@ -594,6 +599,7 @@
   {
     "id": 17,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Ketentuan-ketentuan dalam konstitusi UUD 1945 disusun dari dinamika riil kehidupan masyarakat. Keberadaan konstitusi dalam struktur ketatanegaraan pada dasarnya berfungsi untuk...",
     "image": null,
     "options": [
@@ -742,6 +748,7 @@
   {
     "id": 21,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan ketentuan Pasal 24C ayat (1) UUD NRI Tahun 1945, Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk memutus perkara-perkara berikut, KECUALI...",
     "image": null,
     "options": [
@@ -816,6 +823,7 @@
   {
     "id": 23,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Ketua Indische Vereeniging, Nazir Datuk Pamuncak, menegaskan pentingnya prinsip politik tertentu sebagai fondasi perjuangan rakyat Indonesia, yakni politik...",
     "image": null,
     "options": [
@@ -853,6 +861,7 @@
   {
     "id": 24,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "NASA telah menuntaskan uji coba sistem baru yang perdana diluncurkan, yakni sistem \"internet antarplanet\". Jaringan ini dapat mentransmisikan informasi secara otomatis menuju bumi, wahana antariksa, maupun astronaut. Umumnya, wahana antariksa berkomunikasi langsung dengan bumi guna memberi instruksi bagi rover Mars saat menjalankan eksplorasi. Spirit dan Opportunity mengirim data ke pengorbit (orbiter), yang kemudian meneruskannya kembali ke bumi. Gagasan pokok kutipan paragraf tersebut adalah...",
     "image": null,
     "options": [
@@ -890,6 +899,7 @@
   {
     "id": 25,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Dinamika awal penyelenggaraan negara sempat dinilai menyimpang dari semangat pembentukan UUD 1945, terutama terkait prinsip...",
     "image": null,
     "options": [
@@ -964,6 +974,7 @@
   {
     "id": 27,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan ketentuan Pasal 24C ayat (1) UUD NRI Tahun 1945, Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk memutus perkara-perkara berikut, KECUALI...",
     "image": null,
     "options": [
@@ -1001,6 +1012,7 @@
   {
     "id": 28,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan tipologi dan karakteristik konstitusi, Undang-Undang Dasar 1945 dikelompokkan ke dalam kategori konstitusi yang...",
     "image": null,
     "options": [
@@ -1075,6 +1087,7 @@
   {
     "id": 30,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pada awal masa kemerdekaan, struktur ketatanegaraan Indonesia belum memiliki lembaga-lembaga negara yang lengkap sebagaimana diamanatkan oleh UUD 1945. Berdasarkan Aturan Peralihan Pasal IV, wewenang lembaga negara tersebut untuk sementara waktu dijalankan oleh...",
     "image": null,
     "options": [
@@ -1149,6 +1162,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah jaket dijual dengan diskon ganda berturut-turut sebesar 20% kemudian dipotong lagi 10%. Jika harga akhir jaket tersebut adalah Rp144.000, berapakah harga awal sebelum diskon?",
     "image": null,
     "options": [
@@ -1223,6 +1237,7 @@
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Figural Spasial",
     "text": "Enam sisi sebuah kubus dilapisi enam warna berbeda: hitam, cokelat, hijau, merah, putih, dan biru. Sisi merah saling berhadapan dengan sisi hitam. Sisi hijau terletak di antara sisi merah dan hitam. Sisi biru berdampingan dengan sisi putih, sedangkan sisi cokelat berdampingan dengan sisi biru. Jika sisi merah berada di alas bawah, sisi yang posisinya berhadapan langsung dengan sisi cokelat adalah...",
     "image": null,
     "options": [
@@ -1260,6 +1275,7 @@
   {
     "id": 35,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim dari kata EVOKASI adalah ...",
     "image": null,
     "options": [
@@ -1297,6 +1313,7 @@
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Jika pihak legislatif memutuskan untuk mengalokasikan anggaran bagi program subsidi sektor pertanian, operasional radio nasional, dan bantuan pinjaman usaha kecil, program tunggal lain yang masih dapat didanai adalah...",
     "image": null,
     "options": [
@@ -1371,6 +1388,7 @@
   {
     "id": 38,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Jika 20% dari s bernilai 4m dan 30% dari s bernilai 2n, berapa persentase nilai (m + n) terhadap s?",
     "image": null,
     "options": [
@@ -1408,6 +1426,7 @@
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Seluruh karyawan berprestasi selalu populer di Jakarta. Seluruh karyawan yang aktif tergolong berprestasi. Beberapa staf PT X populer di Jakarta.",
     "image": null,
     "options": [
@@ -1445,6 +1464,7 @@
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "KUMAN : STERIL = ISTRI : ....",
     "image": null,
     "options": [
@@ -1482,6 +1502,7 @@
   {
     "id": 41,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Rasio pegawai perempuan terhadap pegawai laki-laki di sebuah instansi adalah 5 banding 3. Berapa persentase jumlah pegawai perempuan di instansi tersebut?",
     "image": null,
     "options": [
@@ -1519,6 +1540,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua analis data menguasai Python.\nSebagian analis data tidak menyukai kopi.\n\nKesimpulan yang tepat adalah ...",
     "image": null,
     "options": [
@@ -1556,6 +1578,7 @@
   {
     "id": 43,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan dua angka kelanjutan dari pola barisan bilangan berikut: 13, 19, 23, 11, 17, 21, 9, ...",
     "image": null,
     "options": [
@@ -1630,6 +1653,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "2, 3, 5, 8, 13, 21, 34, ...",
     "image": null,
     "options": [
@@ -1667,6 +1691,7 @@
   {
     "id": 46,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Seseorang berangkat ke kantor pukul 06.10 mengendarai sepeda motor berkecepatan konstan. Ia menempuh 6 km dalam waktu 16 menit. Pukul berapa ia tiba apabila jarak kantor sejauh 21 km?",
     "image": null,
     "options": [
@@ -1704,6 +1729,7 @@
   {
     "id": 47,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "GENTENG : RUMAH = BENANG : ....",
     "image": null,
     "options": [
@@ -1741,6 +1767,7 @@
   {
     "id": 48,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "A, E, D, A, F, E, A, G, F, A, H, G, ..., ..., ...",
     "image": null,
     "options": [
@@ -1778,6 +1805,7 @@
   {
     "id": 49,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Ahmad dan Beno membayar premi asuransi kesehatan dengan nominal yang sama. Jika gaji Ahmad Rp3.500.000 dan dipotong 5% untuk premi, berapakah gaji Beno jika potongan preminya sebesar 4%?",
     "image": null,
     "options": [
@@ -1815,6 +1843,7 @@
   {
     "id": 50,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata EFEMERAL adalah ...",
     "image": null,
     "options": [
@@ -1852,6 +1881,7 @@
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata EFEMERAL adalah ...",
     "image": null,
     "options": [
@@ -1889,6 +1919,7 @@
   {
     "id": 52,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua karyawan mendapatkan gaji. Sebagian karyawan memperoleh bonus. Simpulan yang tepat adalah...",
     "image": null,
     "options": [
@@ -1926,6 +1957,7 @@
   {
     "id": 53,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "TANGAN : TUBUH = DAHAN : ....",
     "image": null,
     "options": [
@@ -1963,6 +1995,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebanyak 8 pekerja dapat menyelesaikan pembangunan fondasi gedung dalam 12 hari. Berapa pekerja tambahan yang diperlukan agar pekerjaan tersebut tuntas hanya dalam 2 hari?",
     "image": null,
     "options": [
@@ -2000,6 +2033,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Staf divisi HRD semestinya memiliki jiwa sosial. Sejumlah pegawai tercatat pernah bertugas di divisi HRD. Kesimpulannya adalah ...",
     "image": null,
     "options": [
@@ -2037,6 +2071,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Pemerintah negara kepulauan mengalokasikan anggaran sisa sebesar $7 juta tanpa sisa surplus untuk mendanai delapan usulan program (pendanaan penuh, tanpa pencairan parsial):\n- Kesiapsiagaan badai: $2,5 juta\n- Pemugaran pelabuhan: $1,0 juta\n- Musik sekolah: $0,5 juta\n- Renovasi gedung senat: $1,5 juta\n- Subsidi sektor agraris: $2,0 juta\n- Lembaga penyiaran radio: $0,5 juta\n- Kredit usaha mikro: $3,0 juta\n- Bandara berskala internasional: $4,0 juta\n\nJika diputuskan untuk membiayai proyek bandara internasional dan subsidi sektor agraris, program apa yang dapat menyerap sisa anggaran yang ada?",
     "image": null,
     "options": [
@@ -2074,6 +2109,7 @@
   {
     "id": 57,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim dari kata EVOKASI adalah ...",
     "image": null,
     "options": [
@@ -2148,6 +2184,7 @@
   {
     "id": 59,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "ABSEN =",
     "image": null,
     "options": [
@@ -2185,6 +2222,7 @@
   {
     "id": 60,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Lawan kata dari ATROFI adalah ....",
     "image": null,
     "options": [
@@ -2222,6 +2260,7 @@
   {
     "id": 61,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua analis data menguasai Python.\nSebagian analis data tidak menyukai kopi.\n\nKesimpulan yang tepat adalah ...",
     "image": null,
     "options": [
@@ -2259,6 +2298,7 @@
   {
     "id": 62,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "PENGUAPAN =",
     "image": null,
     "options": [
@@ -2296,6 +2336,7 @@
   {
     "id": 63,
     "category": "TIU",
+    "subCategory": "Perbandingan Kuantitatif",
     "text": "Jika x = 25% dari 480 dan y = √14.400, maka hubungan x dan y yang tepat adalah ...",
     "image": null,
     "options": [
@@ -2333,6 +2374,7 @@
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Lawan kata dari ACUH adalah ....",
     "image": null,
     "options": [
@@ -2370,6 +2412,7 @@
   {
     "id": 65,
     "category": "TIU",
+    "subCategory": "Figural Spasial",
     "text": "Berdasarkan karakteristik posisi warna pada kubus tersebut, sisi yang terletak saling berhadapan dengan sisi hijau adalah...",
     "image": null,
     "options": [
@@ -2592,6 +2635,7 @@
   {
     "id": 71,
     "category": "TKP",
+    "subCategory": "Sosial Budaya",
     "text": "Anda ditempatkan di unit layanan daerah pelosok di mana masyarakat setempat memiliki hukum adat yang mengharuskan setiap program pembangunan didiskusikan terlebih dahulu melalui forum adat desa, padahal waktu target pelaksanaan proyek dari pusat sangat singkat. Sikap Anda adalah...",
     "image": null,
     "options": [
@@ -2851,6 +2895,7 @@
   {
     "id": 78,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Sebagai ketua tim kerja, Anda menghadapi dua anggota kunci yang berselisih paham mengenai pembagian metode kerja, sehingga pengerjaan proyek strategis terancam melewati batas waktu penyelesaian. Tindakan Anda adalah...",
     "image": null,
     "options": [
@@ -3369,6 +3414,7 @@
   {
     "id": 92,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Di grup obrolan informal kantor, seorang rekan kerja mulai kerap menyebarkan artikel propaganda yang menolak sistem demokrasi Pancasila dan mengajak anggota grup untuk membangkang terhadap kebijakan hukum yang sah. Respons Anda adalah...",
     "image": null,
     "options": [
@@ -3702,6 +3748,7 @@
   {
     "id": 101,
     "category": "TKP",
+    "subCategory": "Sosial Budaya",
     "text": "Anda ditempatkan di unit layanan daerah pelosok di mana masyarakat setempat memiliki hukum adat yang mengharuskan setiap program pembangunan didiskusikan terlebih dahulu melalui forum adat desa, padahal waktu target pelaksanaan proyek dari pusat sangat singkat. Sikap Anda adalah...",
     "image": null,
     "options": [
@@ -3887,6 +3934,7 @@
   {
     "id": 106,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Sebagai ketua tim kerja, Anda menghadapi dua anggota kunci yang berselisih paham mengenai pembagian metode kerja, sehingga pengerjaan proyek strategis terancam melewati batas waktu penyelesaian. Tindakan Anda adalah...",
     "image": null,
     "options": [
@@ -3998,6 +4046,7 @@
   {
     "id": 109,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Di grup obrolan informal kantor, seorang rekan kerja mulai kerap menyebarkan artikel propaganda yang menolak sistem demokrasi Pancasila dan mengajak anggota grup untuk membangkang terhadap kebijakan hukum yang sah. Respons Anda adalah...",
     "image": null,
     "options": [

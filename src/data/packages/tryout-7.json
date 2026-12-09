@@ -2,6 +2,7 @@
   {
     "id": 1,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Menganggap budaya etnis sendiri memiliki derajat kemuliaan absolut dibanding tradisi etnis lain di Indonesia berpotensi memicu disintegrasi. Cara pandang keliru ini disebut...",
     "image": null,
     "options": [
@@ -31,12 +32,12 @@
         "score": 0
       }
     ],
-    "explanation": "Chauvinisme menempatkan kelompok/bangsa sendiri secara superior berlebihan sembari merendahkan golongan lain.",
-    "subCategory": "TWK"
+    "explanation": "Chauvinisme menempatkan kelompok/bangsa sendiri secara superior berlebihan sembari merendahkan golongan lain."
   },
   {
     "id": 2,
     "category": "TWK",
+    "subCategory": "Integritas",
     "text": "Pemberian pendidikan dan pelatihan yang setara bagi seluruh aparatur tanpa diskriminasi suku, ras, atau gender mencerminkan nilai integritas aparatur yang selaras dengan Pancasila sila ke-...",
     "image": null,
     "options": [
@@ -66,12 +67,12 @@
         "score": 0
       }
     ],
-    "explanation": "Perlakuan setara berlandaskan harkat martabat manusia tanpa diskriminasi merupakan esensi Sila Ke-2 (Kemanusiaan yang Adil dan Beradab).",
-    "subCategory": "TWK"
+    "explanation": "Perlakuan setara berlandaskan harkat martabat manusia tanpa diskriminasi merupakan esensi Sila Ke-2 (Kemanusiaan yang Adil dan Beradab)."
   },
   {
     "id": 3,
     "category": "TWK",
+    "subCategory": "Bela Negara",
     "text": "Tindakan generasi muda memilih membeli produk industri perangkat lunak karya programmer dalam negeri dibanding mengunduh produk bajakan dari luar negeri merupakan wujud nyata bela negara kategori...",
     "image": null,
     "options": [
@@ -101,8 +102,7 @@
         "score": 0
       }
     ],
-    "explanation": "Menghargai dan menggunakan karya bangsa merupakan indikator nilai dasar bela negara yaitu cinta tanah air.",
-    "subCategory": "TWK"
+    "explanation": "Menghargai dan menggunakan karya bangsa merupakan indikator nilai dasar bela negara yaitu cinta tanah air."
   },
   {
     "id": 4,
@@ -136,12 +136,12 @@
         "score": 5
       }
     ],
-    "explanation": "Kata dasar 'ke samping' diberi konfiks me-kan menjadi 'mengesampingkan', bukan 'mengenyampingkan'.",
-    "subCategory": "TWK"
+    "explanation": "Kata dasar 'ke samping' diberi konfiks me-kan menjadi 'mengesampingkan', bukan 'mengenyampingkan'."
   },
   {
     "id": 5,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Siapakah pihak yang memiliki kedudukan hukum (legal standing) untuk mengajukan permohonan pembubaran partai politik ke Mahkamah Konstitusi menurut ketentuan perundang-undangan?",
     "image": null,
     "options": [
@@ -171,12 +171,12 @@
         "score": 5
       }
     ],
-    "explanation": "Pasal 68 UU MK menegaskan pemohon pembubaran partai politik ke Mahkamah Konstitusi adalah Pemerintah.",
-    "subCategory": "TWK"
+    "explanation": "Pasal 68 UU MK menegaskan pemohon pembubaran partai politik ke Mahkamah Konstitusi adalah Pemerintah."
   },
   {
     "id": 6,
     "category": "TWK",
+    "subCategory": "Integritas",
     "text": "Badan Diklat Kejaksaan menyelenggarakan fungsi pembinaan integritas dan disiplin pegawai. Indikator utama internalisasi integritas seorang aparatur sipil negara adalah...",
     "image": null,
     "options": [
@@ -206,12 +206,12 @@
         "score": 5
       }
     ],
-    "explanation": "Integritas bermakna konsistensi antara perkataan, keyakinan etis, dan tindakan konkret tanpa deviasi moral.",
-    "subCategory": "TWK"
+    "explanation": "Integritas bermakna konsistensi antara perkataan, keyakinan etis, dan tindakan konkret tanpa deviasi moral."
   },
   {
     "id": 7,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Seorang konten kreator menyematkan lisensi hak cipta resmi pada karya visual edukatif yang ia buat agar tidak diklaim pihak lain tanpa izin. Sikap masyarakat yang mengunduh dan menyebarluaskan karya tersebut dengan tetap mencantumkan atribusi serta meminta izin tertulis saat komersialisasi mencerminkan pengamalan sila ke-...",
     "image": null,
     "options": [
@@ -241,12 +241,12 @@
         "score": 5
       }
     ],
-    "explanation": "Menghormati hak kekayaan intelektual dan karya orang lain merupakan implementasi butir Pancasila Sila Kelima.",
-    "subCategory": "TWK"
+    "explanation": "Menghormati hak kekayaan intelektual dan karya orang lain merupakan implementasi butir Pancasila Sila Kelima."
   },
   {
     "id": 8,
     "category": "TWK",
+    "subCategory": "Bela Negara",
     "text": "Warga negara mengajukan judicial review ke MK karena hak suaranya dirugikan oleh klausul suatu UU. Tindakan tersebut mencerminkan kesadaran bela negara melalui dimensi...",
     "image": null,
     "options": [
@@ -276,12 +276,12 @@
         "score": 0
       }
     ],
-    "explanation": "Mengawal konstitusi lewat jalur hukum resmi adalah manifestasi bela negara konstitusional demi tegaknya hukum.",
-    "subCategory": "TWK"
+    "explanation": "Mengawal konstitusi lewat jalur hukum resmi adalah manifestasi bela negara konstitusional demi tegaknya hukum."
   },
   {
     "id": 9,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan teori jenjang norma hukum Hans Nawiasky, Pancasila berkedudukan sebagai landasan tertinggi pembentukan konstitusi dan hukum nasional yang disebut sebagai...",
     "image": null,
     "options": [
@@ -311,12 +311,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pancasila memuat pokok kaidah fundamental negara berstatus staatsfundamentalnorm, norma tertinggi di atas konstitusi dasar.",
-    "subCategory": "TWK"
+    "explanation": "Pancasila memuat pokok kaidah fundamental negara berstatus staatsfundamentalnorm, norma tertinggi di atas konstitusi dasar."
   },
   {
     "id": 10,
     "category": "TWK",
+    "subCategory": "Bela Negara",
     "text": "Serangan siber berskala luas yang melumpuhkan Pusat Data Nasional dan membahayakan kerahasiaan identitas kependudukan merupakan ancaman kedaulatan negara dimensi...",
     "image": null,
     "options": [
@@ -346,8 +346,7 @@
         "score": 5
       }
     ],
-    "explanation": "Kejahatan siber terhadap infrastruktur vital negara digolongkan sebagai ancaman nonmiliter kontemporer.",
-    "subCategory": "TWK"
+    "explanation": "Kejahatan siber terhadap infrastruktur vital negara digolongkan sebagai ancaman nonmiliter kontemporer."
   },
   {
     "id": 11,
@@ -381,12 +380,12 @@
         "score": 0
       }
     ],
-    "explanation": "Sistem politik Indonesia berakar pada nilai Pancasila yang mengedepankan musyawarah, persatuan, dan keadilan sosial.",
-    "subCategory": "TWK"
+    "explanation": "Sistem politik Indonesia berakar pada nilai Pancasila yang mengedepankan musyawarah, persatuan, dan keadilan sosial."
   },
   {
     "id": 12,
     "category": "TWK",
+    "subCategory": "Integritas",
     "text": "Nilai dasar integritas yang dicanangkan KPK terbagi dalam tiga domain: inti, sikap, dan etos kerja. Kumpulan nilai yang seluruhnya termasuk ke dalam domain 'etos kerja' adalah...",
     "image": null,
     "options": [
@@ -416,12 +415,12 @@
         "score": 0
       }
     ],
-    "explanation": "Domain etos kerja terdiri atas kerja keras, mandiri, dan sederhana.",
-    "subCategory": "TWK"
+    "explanation": "Domain etos kerja terdiri atas kerja keras, mandiri, dan sederhana."
   },
   {
     "id": 13,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Jika suatu norma dalam undang-undang mereduksi kemandirian peradilan dan melemahkan kedaulatan rakyat, pemohon pengujian mendasarkan gugatannya pada UUD 1945 selaku...",
     "image": null,
     "options": [
@@ -451,12 +450,12 @@
         "score": 0
       }
     ],
-    "explanation": "UUD 1945 berkedudukan sebagai hukum dasar negara tertulis (staatsgrundgesetz) tempat seluruh UU di bawahnya berpijak.",
-    "subCategory": "TWK"
+    "explanation": "UUD 1945 berkedudukan sebagai hukum dasar negara tertulis (staatsgrundgesetz) tempat seluruh UU di bawahnya berpijak."
   },
   {
     "id": 14,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Bacalah paragraf berikut:\n'Multimedia pembelajaran memadukan berbagai unsur informasi visual, audio, serta interaktivitas terprogram. Integrasi medium ini mempermudah transmisi materi rumit menjadi visualisasi yang mudah dipahami peserta ajar. Dampaknya, akselerasi pemahaman substansi pengetahuan terjadi secara efisien tanpa terkendala sekat geografis.'\nGagasan utama paragraf tersebut adalah...",
     "image": null,
     "options": [
@@ -486,12 +485,12 @@
         "score": 0
       }
     ],
-    "explanation": "Paragraf fokus membahas bagaimana integrasi multimedia pembelajaran mempercepat efektivitas dan efisiensi pemahaman siswa.",
-    "subCategory": "TWK"
+    "explanation": "Paragraf fokus membahas bagaimana integrasi multimedia pembelajaran mempercepat efektivitas dan efisiensi pemahaman siswa."
   },
   {
     "id": 15,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Cermatilah kalimat berikut:\n'Bagi seluruh peserta seleksi daripada aparatur sipil negara yang mana terlambat hadir tidak diperkenankan mengikuti ujian.'\nPerbaikan kalimat agar menjadi kalimat efektif adalah...",
     "image": null,
     "options": [
@@ -521,12 +520,12 @@
         "score": 0
       }
     ],
-    "explanation": "Menghapus preposisi jamak dan kata penghubung rancu ('bagi', 'seluruh', 'daripada', 'yang mana') menciptakan struktur subjek-predikat baku.",
-    "subCategory": "TWK"
+    "explanation": "Menghapus preposisi jamak dan kata penghubung rancu ('bagi', 'seluruh', 'daripada', 'yang mana') menciptakan struktur subjek-predikat baku."
   },
   {
     "id": 16,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pasal 33 ayat (4) Undang-Undang Dasar 1945 hasil amendemen mengatur bahwa perekonomian nasional diselenggarakan berdasar atas demokrasi ekonomi dengan prinsip...",
     "image": null,
     "options": [
@@ -556,12 +555,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pasal 33 ayat (4) menegaskan prinsip kebersamaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta menjaga keseimbangan kemajuan.",
-    "subCategory": "TWK"
+    "explanation": "Pasal 33 ayat (4) menegaskan prinsip kebersamaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta menjaga keseimbangan kemajuan."
   },
   {
     "id": 17,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Kewenangan Mahkamah Konstitusi yang diatur secara eksplisit dalam Pasal 24C Ayat (1) UUD 1945 selain pengujian undang-undang adalah...",
     "image": null,
     "options": [
@@ -591,12 +590,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pasal 24C ayat (1): MK memutus sengketa lembaga negara yang kewenangannya diberikan UUD, memutus pembubaran parpol, dan memutus perselisihan hasil pemilu.",
-    "subCategory": "TWK"
+    "explanation": "Pasal 24C ayat (1): MK memutus sengketa lembaga negara yang kewenangannya diberikan UUD, memutus pembubaran parpol, dan memutus perselisihan hasil pemilu."
   },
   {
     "id": 18,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Penulisan istilah dan ejaan resmi yang tepat sesuai kaidah Pedoman Umum Ejaan Bahasa Indonesia (PUEBI) adalah...",
     "image": null,
     "options": [
@@ -626,12 +625,12 @@
         "score": 5
       }
     ],
-    "explanation": "Kata baku: 'materiil'. Nama lembaga resmi: 'Mahkamah Konstitusi'. Kata 'undang-undang' memakai huruf kecil jika tidak merujuk nomor/tahun tertentu.",
-    "subCategory": "TWK"
+    "explanation": "Kata baku: 'materiil'. Nama lembaga resmi: 'Mahkamah Konstitusi'. Kata 'undang-undang' memakai huruf kecil jika tidak merujuk nomor/tahun tertentu."
   },
   {
     "id": 19,
     "category": "TWK",
+    "subCategory": "Bela Negara",
     "text": "Penetapan kebijakan kurikulum diklat yang menanamkan kesadaran cinta tanah air dan anti-korupsi di lingkungan kejaksaan merupakan strategi pertahanan negara nonmiliter menghadapi...",
     "image": null,
     "options": [
@@ -661,12 +660,12 @@
         "score": 0
       }
     ],
-    "explanation": "Diklat ideologi dan anti-korupsi memitigasi ancaman non-militer berupa pembusukan moral birokrasi dan pelemahan sendi negara.",
-    "subCategory": "TWK"
+    "explanation": "Diklat ideologi dan anti-korupsi memitigasi ancaman non-militer berupa pembusukan moral birokrasi dan pelemahan sendi negara."
   },
   {
     "id": 20,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Dalam perumusan UU, aspirasi kelompok marjinal diabaikan demi memuluskan kepentingan korporasi asing. Sikap ini bertentangan dengan prinsip nasionalisme Indonesia karena...",
     "image": null,
     "options": [
@@ -696,12 +695,12 @@
         "score": 0
       }
     ],
-    "explanation": "Nasionalisme menuntut perlindungan segenap tumpah darah dan kedaulatan bangsa di atas privilese modal asing.",
-    "subCategory": "TWK"
+    "explanation": "Nasionalisme menuntut perlindungan segenap tumpah darah dan kedaulatan bangsa di atas privilese modal asing."
   },
   {
     "id": 21,
     "category": "TWK",
+    "subCategory": "Integritas",
     "text": "Seorang kepala subbagian kepegawaian menemukan indikasi manipulasi presensi digital oleh stafnya sendiri. Kendati staf tersebut merupakan kerabat kandungnya, ia tetap memproses sanksi disiplin sesuai regulasi. Nilai integritas yang ditunjukkan pejabat tersebut adalah...",
     "image": null,
     "options": [
@@ -731,12 +730,12 @@
         "score": 0
       }
     ],
-    "explanation": "Tidak memberi perlakuan istimewa kepada kerabat membuktikan keberanian mengambil putusan dan menjunjung prinsip adil.",
-    "subCategory": "TWK"
+    "explanation": "Tidak memberi perlakuan istimewa kepada kerabat membuktikan keberanian mengambil putusan dan menjunjung prinsip adil."
   },
   {
     "id": 22,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Kalimat berikut yang memenuhi kriteria kalimat efektif adalah...",
     "image": null,
     "options": [
@@ -766,8 +765,7 @@
         "score": 0
       }
     ],
-    "explanation": "Pilihan b memiliki unsur Subjek-Predikat-Objek-Keterangan lengkap, hemat kata, dan gramatikal tanpa kerancuan preposisi.",
-    "subCategory": "TWK"
+    "explanation": "Pilihan C memiliki unsur Subjek-Predikat-Objek-Keterangan lengkap, hemat kata, dan gramatikal tanpa kerancuan preposisi."
   },
   {
     "id": 23,
@@ -801,12 +799,12 @@
         "score": 0
       }
     ],
-    "explanation": "Upaya penjaminan kesejahteraan dan pemerataan penopang hidup kelompok rentan mencerminkan nilai Sila Kelima.",
-    "subCategory": "TWK"
+    "explanation": "Upaya penjaminan kesejahteraan dan pemerataan penopang hidup kelompok rentan mencerminkan nilai Sila Kelima."
   },
   {
     "id": 24,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Lembaga negara yang memegang kekuasaan kehakiman dan berwenang menguji undang-undang terhadap Undang-Undang Dasar adalah...",
     "image": null,
     "options": [
@@ -836,12 +834,12 @@
         "score": 0
       }
     ],
-    "explanation": "Berdasarkan Pasal 24C ayat (1) UUD 1945, MK berwenang menguji undang-undang terhadap UUD.",
-    "subCategory": "TWK"
+    "explanation": "Berdasarkan Pasal 24C ayat (1) UUD 1945, MK berwenang menguji undang-undang terhadap UUD."
   },
   {
     "id": 25,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD 1945. Pengujian yang menitikberatkan pada tata cara atau mekanisme perumusan suatu regulasi disebut pengujian...",
     "image": null,
     "options": [
@@ -871,8 +869,7 @@
         "score": 0
       }
     ],
-    "explanation": "Uji formal memeriksa kesesuaian prosedur pembentukan perundang-undangan sesuai asas dan ketentuan hukum yang berlaku.",
-    "subCategory": "TWK"
+    "explanation": "Uji formal memeriksa kesesuaian prosedur pembentukan perundang-undangan sesuai asas dan ketentuan hukum yang berlaku."
   },
   {
     "id": 26,
@@ -906,12 +903,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pasal 27 ayat (3) UUD 1945 menetapkan hak dan kewajiban setiap warga negara ikut serta dalam pembelaan negara.",
-    "subCategory": "TWK"
+    "explanation": "Pasal 27 ayat (3) UUD 1945 menetapkan hak dan kewajiban setiap warga negara ikut serta dalam pembelaan negara."
   },
   {
     "id": 27,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Perkembangan ruang digital memicu maraknya ujaran kebencian berbasis SARA yang didesain untuk memecah belah persatuan. Strategi nasionalisme sipil paling tepat guna membendung infiltrasi polarisasi tersebut adalah...",
     "image": null,
     "options": [
@@ -941,12 +938,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pencegahan disintegrasi digital modern efektif dilakukan melalui edukasi kritis serta penanaman konsensus dasar negara.",
-    "subCategory": "TWK"
+    "explanation": "Pencegahan disintegrasi digital modern efektif dilakukan melalui edukasi kritis serta penanaman konsensus dasar negara."
   },
   {
     "id": 28,
     "category": "TWK",
+    "subCategory": "Integritas",
     "text": "Seorang aparatur sipil negara di Bagian Kepegawaian menolak menerima parsel mewah dari rekan sejawat yang sedang mengajukan usulan promosi jabatan struktural. Sikap aparatur tersebut berlandaskan pada dimensi integritas, yaitu...",
     "image": null,
     "options": [
@@ -976,12 +973,12 @@
         "score": 0
       }
     ],
-    "explanation": "Menolak gratifikasi terkait usulan promosi menunjukkan penjagaan objektivitas serta antisipasi benturan kepentingan.",
-    "subCategory": "TWK"
+    "explanation": "Menolak gratifikasi terkait usulan promosi menunjukkan penjagaan objektivitas serta antisipasi benturan kepentingan."
   },
   {
     "id": 29,
     "category": "TWK",
+    "subCategory": "Integritas",
     "text": "Seorang anggota legislatif menyelipkan pasal titipan demi kepentingan bisnis kelompoknya pada draf RUU. Tindakan ini merupakan pelanggaran integritas berupa...",
     "image": null,
     "options": [
@@ -1011,12 +1008,12 @@
         "score": 0
       }
     ],
-    "explanation": "Penyelundupan pasal demi keuntungan pribadi/golongan mencederai integritas jabatan publik melalui konflik kepentingan.",
-    "subCategory": "TWK"
+    "explanation": "Penyelundupan pasal demi keuntungan pribadi/golongan mencederai integritas jabatan publik melalui konflik kepentingan."
   },
   {
     "id": 30,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Penulisan kata serapan yang seluruhnya baku sesuai Pedoman Umum Ejaan Bahasa Indonesia (PUEBI) terdapat pada kalimat...",
     "image": null,
     "options": [
@@ -1046,12 +1043,12 @@
         "score": 0
       }
     ],
-    "explanation": "Kata 'praktik', 'efektif', dan 'koordinasi' berstatus baku, sedangkan opsi lain memuat bentuk tidak baku seperti analisa, resiko, sistim, kwartal, dan managemen.",
-    "subCategory": "TWK"
+    "explanation": "Kata 'praktik', 'efektif', dan 'koordinasi' berstatus baku, sedangkan opsi lain memuat bentuk tidak baku seperti analisa, resiko, sistim, kwartal, dan managemen."
   },
   {
     "id": 31,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah mobil patroli logistik bencana melaju dari kota A ke kota B dengan kecepatan rata-rata 60 km/jam selama 2,5 jam. Saat pulang melalui rute sama, waktu tempuh berkurang 30 menit. Berapakah kecepatan rata-rata saat pulang?",
     "image": null,
     "options": [
@@ -1081,12 +1078,12 @@
         "score": 0
       }
     ],
-    "explanation": "Jarak = 60 x 2,5 = 150 km. Waktu pulang = 2,5 - 0,5 = 2 jam. Kecepatan = 150 / 2 = 75 km/jam.",
-    "subCategory": "TIU"
+    "explanation": "Jarak = 60 x 2,5 = 150 km. Waktu pulang = 2,5 - 0,5 = 2 jam. Kecepatan = 150 / 2 = 75 km/jam."
   },
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "DOKTER : STETOSKOP = ASTRONOM : ...",
     "image": null,
     "options": [
@@ -1116,12 +1113,12 @@
         "score": 0
       }
     ],
-    "explanation": "Stetoskop alat kerja dokter, teleskop alat kerja astronom.",
-    "subCategory": "TIU"
+    "explanation": "Stetoskop alat kerja dokter, teleskop alat kerja astronom."
   },
   {
     "id": 33,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "4, 7, 9, 14, 16, 21, 25, 28, ..., ...",
     "image": null,
     "options": [
@@ -1151,12 +1148,12 @@
         "score": 0
       }
     ],
-    "explanation": "Dua larik berselang-seling: Larik 1 (kuadrat bilangan): 4, 9, 16, 25, 36. Larik 2 (kelipatan 7): 7, 14, 21, 28, 35.",
-    "subCategory": "TIU"
+    "explanation": "Dua larik berselang-seling: Larik 1 (kuadrat bilangan): 4, 9, 16, 25, 36. Larik 2 (kelipatan 7): 7, 14, 21, 28, 35."
   },
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "PEMERIKSAAN : PELANGGARAN = PEMADAMAN : ...",
     "image": null,
     "options": [
@@ -1186,12 +1183,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pemeriksaan dilakukan untuk menindak/menangani pelanggaran; pemadaman dilakukan untuk menangani kebakaran.",
-    "subCategory": "TIU"
+    "explanation": "Pemeriksaan dilakukan untuk menindak/menangani pelanggaran; pemadaman dilakukan untuk menangani kebakaran."
   },
   {
     "id": 35,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "3, 6, 8, 16, 18, 36, ...",
     "image": null,
     "options": [
@@ -1221,12 +1218,12 @@
         "score": 5
       }
     ],
-    "explanation": "Operasi selang-seling: dikali 2, ditambah 2. Pola: x2, +2, x2, +2, x2, +2. 36 + 2 = 38.",
-    "subCategory": "TIU"
+    "explanation": "Operasi selang-seling: dikali 2, ditambah 2. Pola: x2, +2, x2, +2, x2, +2. 36 + 2 = 38."
   },
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah kemeja berharga Rp150.000,00 didiskon 20%. Berapakah harga kemeja tersebut setelah dipotong diskon?",
     "image": null,
     "options": [
@@ -1256,12 +1253,12 @@
         "score": 0
       }
     ],
-    "explanation": "Diskon = 20% x 150.000 = 30.000. Harga bayar = 150.000 - 30.000 = 120.000.",
-    "subCategory": "TIU"
+    "explanation": "Diskon = 20% x 150.000 = 30.000. Harga bayar = 150.000 - 30.000 = 120.000."
   },
   {
     "id": 37,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "4, 7, 12, 19, 28, ...",
     "image": null,
     "options": [
@@ -1291,12 +1288,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pola selisih bilangan ganjil bertingkat: +3, +5, +7, +9, +11. 28 + 11 = 39.",
-    "subCategory": "TIU"
+    "explanation": "Pola selisih bilangan ganjil bertingkat: +3, +5, +7, +9, +11. 28 + 11 = 39."
   },
   {
     "id": 38,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua pengawas internal wajib mematuhi kode etik. Beberapa pegawai kejaksaan bertugas sebagai pengawas internal. Simpulan yang benar adalah...",
     "image": null,
     "options": [
@@ -1326,12 +1323,12 @@
         "score": 0
       }
     ],
-    "explanation": "Silogisme kategori sebagian A adalah B, dan semua B adalah C; maka sebagian A adalah C.",
-    "subCategory": "TIU"
+    "explanation": "Silogisme kategori sebagian A adalah B, dan semua B adalah C; maka sebagian A adalah C."
   },
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Jika suatu unit kerja mengalami defisit anggaran, maka kegiatan pemantauan ditunda. Pemantauan tidak ditunda atau koordinasi antarlembaga berjalan lancar. Koordinasi antarlembaga terhambat. Simpulan yang sah adalah...",
     "image": null,
     "options": [
@@ -1361,12 +1358,12 @@
         "score": 5
       }
     ],
-    "explanation": "P1: Defisit -> Tunda. P2: ~Tunda v Lancar. P3: ~Lancar. Dari P2 dan P3 diperoleh ~Tunda (silogisme disjungtif). Dari P1 dan ~Tunda diperoleh ~Defisit (modus tollens).",
-    "subCategory": "TIU"
+    "explanation": "P1: Defisit -> Tunda. P2: ~Tunda v Lancar. P3: ~Lancar. Dari P2 dan P3 diperoleh ~Tunda (silogisme disjungtif). Dari P1 dan ~Tunda diperoleh ~Defisit (modus tollens)."
   },
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua atlet olimpiade lolos kualifikasi nasional. Sebagian perenang kontingen X tidak lolos kualifikasi nasional. Kesimpulan yang tepat adalah ...",
     "image": null,
     "options": [
@@ -1396,12 +1393,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pembahasan: Premis 1: Semua atlet olimpiade lolos kualifikasi nasional (Semua O adalah K). Premis 2: Sebagian perenang kontingen X tidak lolos kualifikasi (Sebagian P bukan K). Kesimpulan logis: Sebagian perenang kontingen X bukan atlet olimpiade (Sebagian P bukan O), sesuai opsi D. Opsi A, B, C, E tidak valid secara logis.",
-    "subCategory": "TIU"
+    "explanation": "Pembahasan: Premis 1: Semua atlet olimpiade lolos kualifikasi nasional (Semua O adalah K). Premis 2: Sebagian perenang kontingen X tidak lolos kualifikasi (Sebagian P bukan K). Kesimpulan logis: Sebagian perenang kontingen X bukan atlet olimpiade (Sebagian P bukan O), sesuai opsi D. Opsi A, B, C, E tidak valid secara logis."
   },
   {
     "id": 41,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "2, 3, 6, 15, 42, ...",
     "image": null,
     "options": [
@@ -1431,12 +1428,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pola selisih pangkat 3: +1 (3^0), +3 (3^1), +9 (3^2), +27 (3^3), berikutnya +81 (3^4). 42 + 81 = 123.",
-    "subCategory": "TIU"
+    "explanation": "Pola selisih pangkat 3: +1 (3^0), +3 (3^1), +9 (3^2), +27 (3^3), berikutnya +81 (3^4). 42 + 81 = 123."
   },
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "JAKSA : HUKUM = AGRONOM : ...",
     "image": null,
     "options": [
@@ -1466,12 +1463,12 @@
         "score": 0
       }
     ],
-    "explanation": "Jaksa ahli dalam bidang hukum; agronom ahli dalam bidang tanaman/budidaya pertanian.",
-    "subCategory": "TIU"
+    "explanation": "Jaksa ahli dalam bidang hukum; agronom ahli dalam bidang tanaman/budidaya pertanian."
   },
   {
     "id": 43,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah kanal irigasi sepanjang 1.200 meter dikerjakan 15 pekerja dalam 8 hari. Jika pekerjaan ingin diselesaikan dalam 5 hari, berapa pekerja tambahan yang diperlukan?",
     "image": null,
     "options": [
@@ -1501,12 +1498,12 @@
         "score": 5
       }
     ],
-    "explanation": "Perbandingan berbalik nilai: 15 x 8 = X x 5. X = 120 / 5 = 24 pekerja. Tambahan = 24 - 15 = 9 pekerja.",
-    "subCategory": "TIU"
+    "explanation": "Perbandingan berbalik nilai: 15 x 8 = X x 5. X = 120 / 5 = 24 pekerja. Tambahan = 24 - 15 = 9 pekerja."
   },
   {
     "id": 44,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Tiga bidang (Konstruksi, Pertanahan, Keuangan) merekrut 12 pegawai baru. Kuota Keuangan adalah dua kali kuota Pertanahan. Kuota Konstruksi lebih banyak 2 orang dibanding kuota Pertanahan. Berapa jumlah formasi bidang Pertanahan?",
     "image": null,
     "options": [
@@ -1536,12 +1533,12 @@
         "score": 5
       }
     ],
-    "explanation": "Pembahasan: Misalkan formasi Pertanahan = P. Maka Keuangan = 2P, Konstruksi = P + 2. Total: P + 2P + (P + 2) = 12 → 4P + 2 = 12 → 4P = 10 → P = 2,5. Hasil bukan bilangan bulat, mustahil untuk jumlah orang. Kunci (C) 2 hanya benar jika total soal 10 (4P+2=10 → P=2).",
-    "subCategory": "TIU"
+    "explanation": "Pembahasan: Misalkan formasi Pertanahan = P. Maka Keuangan = 2P, Konstruksi = P + 2. Total: P + 2P + (P + 2) = 12 → 4P + 2 = 12 → 4P = 10 → P = 2,5. Hasil bukan bilangan bulat, mustahil untuk jumlah orang. Kunci (C) 2 hanya benar jika total soal 10 (4P+2=10 → P=2)."
   },
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Enam analis (A, B, C, D, E, F) duduk mengelilingi meja bundar. A duduk berhadapan langsung dengan D. B duduk tepat di sebelah kanan A. C duduk berseberangan dengan B. E duduk di antara D dan B. Siapakah yang duduk tepat di sebelah kiri D?",
     "image": null,
     "options": [
@@ -1571,12 +1568,12 @@
         "score": 0
       }
     ],
-    "explanation": "Posisi searah jarum jam: A (pos 1), B (pos 2), E (pos 3), D (pos 4, berhadapan A), C (pos 5, berhadapan B). Sisa posisi 6 ditempati F. Menghadap pusat: sebelah kiri D adalah posisi 6, yaitu F.",
-    "subCategory": "TIU"
+    "explanation": "Posisi searah jarum jam: A (pos 1), B (pos 2), E (pos 3), D (pos 4, berhadapan A), C (pos 5, berhadapan B). Sisa posisi 6 ditempati F. Menghadap pusat: sebelah kiri D adalah posisi 6, yaitu F."
   },
   {
     "id": 46,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua mamalia menyusui anaknya. Kucing adalah mamalia. Kesimpulan yang tepat adalah ...",
     "image": null,
     "options": [
@@ -1606,12 +1603,12 @@
         "score": 5
       }
     ],
-    "explanation": "Silogisme kategorik standar: Semua M adalah P; S adalah M; maka S adalah P.",
-    "subCategory": "TIU"
+    "explanation": "Silogisme kategorik standar: Semua M adalah P; S adalah M; maka S adalah P."
   },
   {
     "id": 47,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "3, 6, 12, 24, 48, ...",
     "image": null,
     "options": [
@@ -1641,12 +1638,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pola perkalian 2: 48 x 2 = 96.",
-    "subCategory": "TIU"
+    "explanation": "Pola perkalian 2: 48 x 2 = 96."
   },
   {
     "id": 48,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Tiga divisi (K, P, W) membagi 10 formasi. Kuota W dua kali lipat kuota P. Kuota K dua orang lebih banyak dari kuota P. Berapakah alokasi formasi untuk divisi W?",
     "image": null,
     "options": [
@@ -1676,12 +1673,12 @@
         "score": 5
       }
     ],
-    "explanation": "Persamaan: K + P + W = 10. Diketahui W = 2P, K = P + 2. Maka (P + 2) + P + 2P = 10 -> 4P + 2 = 10 -> 4P = 8 -> P = 2. Formasi W = 2P = 4.",
-    "subCategory": "TIU"
+    "explanation": "Persamaan: K + P + W = 10. Diketahui W = 2P, K = P + 2. Maka (P + 2) + P + 2P = 10 -> 4P + 2 = 10 -> 4P = 8 -> P = 2. Formasi W = 2P = 4."
   },
   {
     "id": 49,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "1, 2, 6, 24, 120, ...",
     "image": null,
     "options": [
@@ -1711,12 +1708,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pola faktorial/perkalian berurut: x2, x3, x4, x5, x6. 120 x 6 = 720.",
-    "subCategory": "TIU"
+    "explanation": "Pola faktorial/perkalian berurut: x2, x3, x4, x5, x6. 120 x 6 = 720."
   },
   {
     "id": 50,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah proyek dapat dirampungkan 15 pekerja dalam 24 hari. Jika proyek ditargetkan selesai dalam 18 hari, berapa tambahan pekerja yang harus didatangkan?",
     "image": null,
     "options": [
@@ -1746,12 +1743,12 @@
         "score": 5
       }
     ],
-    "explanation": "Beban kerja = 15 x 24 = 360 orang-hari. Kebutuhan = 360 / 18 = 20 orang. Tambahan = 20 - 15 = 5 orang.",
-    "subCategory": "TIU"
+    "explanation": "Beban kerja = 15 x 24 = 360 orang-hari. Kebutuhan = 360 / 18 = 20 orang. Tambahan = 20 - 15 = 5 orang."
   },
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Kran A dapat mengisi bak air hingga penuh dalam 4 jam, kran B dalam 6 jam. Pipa pembuangan C dapat mengosongkan bak tersebut dalam 12 jam. Jika kran A, B, dan pipa C dibuka bersama-sama dari bak kosong, berapa jam bak akan terisi penuh?",
     "image": null,
     "options": [
@@ -1781,12 +1778,12 @@
         "score": 0
       }
     ],
-    "explanation": "Laju kerja per jam: (1/4) + (1/6) - (1/12) = 3/12 + 2/12 - 1/12 = 4/12 = 1/3 bagian/jam. Waktu = 3 jam.",
-    "subCategory": "TIU"
+    "explanation": "Laju kerja per jam: (1/4) + (1/6) - (1/12) = 3/12 + 2/12 - 1/12 = 4/12 = 1/3 bagian/jam. Waktu = 3 jam."
   },
   {
     "id": 52,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Jika cuaca mendung dan angin kencang, penerbangan ditunda. Hari ini penerbangan tidak ditunda. Simpulan yang sah adalah ...",
     "image": null,
     "options": [
@@ -1816,12 +1813,12 @@
         "score": 0
       }
     ],
-    "explanation": "Modus tollens: ~(P dan Q) ekuivalen dengan ~P atau ~Q (Hukum De Morgan).",
-    "subCategory": "TIU"
+    "explanation": "Modus tollens: ~(P dan Q) ekuivalen dengan ~P atau ~Q (Hukum De Morgan)."
   },
   {
     "id": 53,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Toni lebih tinggi daripada Budi, namun lebih pendek daripada Doni. Riko lebih tinggi daripada Doni. Siapakah yang paling tinggi?",
     "image": null,
     "options": [
@@ -1851,12 +1848,12 @@
         "score": 0
       }
     ],
-    "explanation": "Urutan tinggi: Riko > Doni > Toni > Budi.",
-    "subCategory": "TIU"
+    "explanation": "Urutan tinggi: Riko > Doni > Toni > Budi."
   },
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "64, 32, 16, 20, 10, 5, 9, ...",
     "image": null,
     "options": [
@@ -1886,12 +1883,12 @@
         "score": 0
       }
     ],
-    "explanation": "Pola perulangan: bagi 2, bagi 2, tambah 4. 64/2=32, 32/2=16, 16+4=20, 20/2=10, 10/2=5, 5+4=9, 9/2=4,5.",
-    "subCategory": "TIU"
+    "explanation": "Pola perulangan: bagi 2, bagi 2, tambah 4. 64/2=32, 32/2=16, 16+4=20, 20/2=10, 10/2=5, 5+4=9, 9/2=4,5."
   },
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Dinas Sumber Daya Air memiliki kuota 5 formasi, Badan Bencana 3 formasi, Dinas Perkebunan 2 formasi, dan Badan Penghubung 4 formasi. Berapa persentase kuota Dinas Bencana dari total seluruh alokasi formasi tersebut?",
     "image": null,
     "options": [
@@ -1921,12 +1918,12 @@
         "score": 0
       }
     ],
-    "explanation": "Total formasi = 5 + 3 + 2 + 4 = 14. Persentase = 3/14 x 100% = 21,43%.",
-    "subCategory": "TIU"
+    "explanation": "Total formasi = 5 + 3 + 2 + 4 = 14. Persentase = 3/14 x 100% = 21,43%."
   },
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Empat berkas perkara (K, L, M, N) diperiksa satu per satu. Berkas K diperiksa sebelum L. Berkas M diperiksa setelah N. Jika Berkas L diperiksa lebih dulu daripada N, berkas manakah yang diperiksa pada urutan ketiga?",
     "image": null,
     "options": [
@@ -1956,12 +1953,12 @@
         "score": 0
       }
     ],
-    "explanation": "K < L, N < M, L < N. Urutan lengkap: K, L, N, M. Urutan ketiga adalah berkas N.",
-    "subCategory": "TIU"
+    "explanation": "K < L, N < M, L < N. Urutan lengkap: K, L, N, M. Urutan ketiga adalah berkas N."
   },
   {
     "id": 57,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "IRIGASI : SAWAH = BENDUNGAN : ...",
     "image": null,
     "options": [
@@ -1991,12 +1988,12 @@
         "score": 0
       }
     ],
-    "explanation": "Irigasi mengalirkan air ke sawah; bendungan menampung air di waduk.",
-    "subCategory": "TIU"
+    "explanation": "Irigasi mengalirkan air ke sawah; bendungan menampung air di waduk."
   },
   {
     "id": 58,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Lima pelari A, B, C, D, dan E masuk finis satu per satu. B finis sebelum C namun setelah A. D finis tepat sebelum E. C finis tepat sebelum D. Siapakah pelari yang finis di urutan kedua?",
     "image": null,
     "options": [
@@ -2026,8 +2023,7 @@
         "score": 0
       }
     ],
-    "explanation": "Urutan masuk finis dari awal: A, B, C, D, E. Urutan kedua adalah B.",
-    "subCategory": "TIU"
+    "explanation": "Urutan masuk finis dari awal: A, B, C, D, E. Urutan kedua adalah B."
   },
   {
     "id": 59,
@@ -2061,12 +2057,12 @@
         "score": 0
       }
     ],
-    "explanation": "S urutan 1. T tepat sebelum P. Q setelah P. R setelah S. Kombinasi valid tanpa tumpang-tindih: S, R, T, P, Q.",
-    "subCategory": "TIU"
+    "explanation": "S urutan 1. T tepat sebelum P. Q setelah P. R setelah S. Kombinasi valid tanpa tumpang-tindih: S, R, T, P, Q."
   },
   {
     "id": 60,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "KRONIK : AKUT = INSIDENTAL : ...",
     "image": null,
     "options": [
@@ -2096,12 +2092,12 @@
         "score": 0
       }
     ],
-    "explanation": "Kronik berantonim dengan akut, insidental berantonim dengan rutin.",
-    "subCategory": "TIU"
+    "explanation": "Kronik berantonim dengan akut, insidental berantonim dengan rutin."
   },
   {
     "id": 61,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "5, 8, 14, 23, 35, ...",
     "image": null,
     "options": [
@@ -2131,12 +2127,12 @@
         "score": 5
       }
     ],
-    "explanation": "Pola selisih bertingkat kelipatan 3: +3, +6, +9, +12, berikutnya +15 (35 + 15 = 50).",
-    "subCategory": "TIU"
+    "explanation": "Pola selisih bertingkat kelipatan 3: +3, +6, +9, +12, berikutnya +15 (35 + 15 = 50)."
   },
   {
     "id": 62,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Enam meja berjejer urut 1 sampai 6 dari kiri ke kanan. Meja F di posisi 1, Meja C di posisi 6. Meja B tepat di sebelah kanan Meja A. Meja D berada di antara Meja B dan E. Di nomor berapakah Meja E berada?",
     "image": null,
     "options": [
@@ -2166,12 +2162,12 @@
         "score": 0
       }
     ],
-    "explanation": "Urutan posisi 1-6: F - A - B - D - E - C. Meja E berada di posisi 5.",
-    "subCategory": "TIU"
+    "explanation": "Urutan posisi 1-6: F - A - B - D - E - C. Meja E berada di posisi 5."
   },
   {
     "id": 63,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "KULIT : SENTUHAN = LIDAH : ...",
     "image": null,
     "options": [
@@ -2201,12 +2197,12 @@
         "score": 0
       }
     ],
-    "explanation": "Kulit alat indra sentuhan, lidah alat indra pengecapan.",
-    "subCategory": "TIU"
+    "explanation": "Kulit alat indra sentuhan, lidah alat indra pengecapan."
   },
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua berkas yang memenuhi syarat diverifikasi oleh tim hukum. Sebagian berkas sengketa lahan tidak diverifikasi oleh tim hukum. Simpulan yang tepat adalah...",
     "image": null,
     "options": [
@@ -2236,12 +2232,12 @@
         "score": 0
       }
     ],
-    "explanation": "Karena jika memenuhi syarat pasti diverifikasi, yang tidak diverifikasi pasti tidak memenuhi syarat.",
-    "subCategory": "TIU"
+    "explanation": "Karena jika memenuhi syarat pasti diverifikasi, yang tidak diverifikasi pasti tidak memenuhi syarat."
   },
   {
     "id": 65,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah kendaraan melaju sejauh 180 km dalam waktu 3 jam. Berapa jam waktu tempuh untuk jarak 300 km dengan kecepatan konstan yang sama?",
     "image": null,
     "options": [
@@ -2271,8 +2267,7 @@
         "score": 0
       }
     ],
-    "explanation": "Kecepatan = 180 / 3 = 60 km/jam. Waktu = 300 / 60 = 5 jam.",
-    "subCategory": "TIU"
+    "explanation": "Kecepatan = 180 / 3 = 60 km/jam. Waktu = 300 / 60 = 5 jam."
   },
   {
     "id": 66,
@@ -2306,8 +2301,7 @@
         "score": 2
       }
     ],
-    "explanation": "Pembahasan: Opsi D (skor 5) tepat karena memprioritaskan keselamatan pasien dengan menunda sesi dan memfasilitasi koordinasi langsung dokter-perawat untuk menyelaraskan rencana terapi. Opsi B (skor 4) mendengarkan perawat tapi mengabaikan anjuran tertulis dokter spesialis. Opsi C (skor 3) mengikuti dokter tapi mengabaikan catatan pemantauan harian perawat. Opsi A (skor 1) beraksi sendiri tanpa koordinasi, berbahaya. Opsi E (skor 2) mengeluh ke media sosial, tidak profesional.",
-    "subCategory": "TKP"
+    "explanation": "Pembahasan: Opsi D (skor 5) tepat karena memprioritaskan keselamatan pasien dengan menunda sesi dan memfasilitasi koordinasi langsung dokter-perawat untuk menyelaraskan rencana terapi. Opsi B (skor 4) mendengarkan perawat tapi mengabaikan anjuran tertulis dokter spesialis. Opsi C (skor 3) mengikuti dokter tapi mengabaikan catatan pemantauan harian perawat. Opsi A (skor 1) beraksi sendiri tanpa koordinasi, berbahaya. Opsi E (skor 2) mengeluh ke media sosial, tidak profesional."
   },
   {
     "id": 67,
@@ -2341,12 +2335,12 @@
         "score": 5
       }
     ],
-    "explanation": "Pembahasan: Opsi E (skor 5) tepat karena mengajak tim farmasi menyusun SOP batas waktu terpadu yang realistis, solusi kolaboratif jangka panjang. Opsi A (skor 4) membuat laporan keluhan berkala, cukup konstruktif tapi bersifat adversarial. Opsi D (skor 3) mengirim formula tanpa verifikasi farmasi, melanggar protokol keamanan. Opsi C (skor 2) menyalahkan farmasi sepihak, tidak profesional. Opsi B (skor 1) menutup komunikasi dan menyerahkan ke pimpinan, pasif.",
-    "subCategory": "TKP"
+    "explanation": "Pembahasan: Opsi E (skor 5) tepat karena mengajak tim farmasi menyusun SOP batas waktu terpadu yang realistis, solusi kolaboratif jangka panjang. Opsi A (skor 4) membuat laporan keluhan berkala, cukup konstruktif tapi bersifat adversarial. Opsi D (skor 3) mengirim formula tanpa verifikasi farmasi, melanggar protokol keamanan. Opsi C (skor 2) menyalahkan farmasi sepihak, tidak profesional. Opsi B (skor 1) menutup komunikasi dan menyerahkan ke pimpinan, pasif."
   },
   {
     "id": 68,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Proyek integrasi basis data lintas dinas mengalami kebuntuan karena perwakilan dinas mitra bersikap tertutup dan enggan membagikan skema basis data dengan alasan kerahasiaan sektoral. Sebagai koordinator tim pengembang, langkah Anda adalah...",
     "image": null,
     "options": [
@@ -2376,8 +2370,7 @@
         "score": 5
       }
     ],
-    "explanation": "Membangun jejaring kerja membutuhkan jembatan formal, perumusan batasan tanggung jawab, regulasi keamanan bersama, dan penyelarasan kepentingan antarlembaga.",
-    "subCategory": "TKP"
+    "explanation": "Membangun jejaring kerja membutuhkan jembatan formal, perumusan batasan tanggung jawab, regulasi keamanan bersama, dan penyelarasan kepentingan antarlembaga."
   },
   {
     "id": 69,
@@ -2411,8 +2404,7 @@
         "score": 2
       }
     ],
-    "explanation": "Menghormati keragaman budaya pasien tanpa mengorbankan pemenuhan kebutuhan nutrisi medis.",
-    "subCategory": "TKP"
+    "explanation": "Menghormati keragaman budaya pasien tanpa mengorbankan pemenuhan kebutuhan nutrisi medis."
   },
   {
     "id": 70,
@@ -2446,12 +2438,12 @@
         "score": 2
       }
     ],
-    "explanation": "Kepemimpinan sosio-kultural bertumpu pada kemampuan mengelola keberagaman (diversity management), merajut persatuan, dan menciptakan solusi harmoni yang inklusif.",
-    "subCategory": "TKP"
+    "explanation": "Kepemimpinan sosio-kultural bertumpu pada kemampuan mengelola keberagaman (diversity management), merajut persatuan, dan menciptakan solusi harmoni yang inklusif."
   },
   {
     "id": 71,
     "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Anda menemukan indikasi sebuah akun staf admin kantor digunakan oleh pihak luar untuk mengunduh pangkalan data kependudukan secara tidak wajar melalui koneksi VPN terenkripsi. Langkah Anda adalah...",
     "image": null,
     "options": [
@@ -2481,12 +2473,12 @@
         "score": 4
       }
     ],
-    "explanation": "Kompetensi keamanan siber mensyaratkan tindakan mitigasi insiden terukur (isolasi akun, preservasi bukti log sistem, pelaporan rantai komando teknis) untuk mencegah eskalasi kebocoran data.",
-    "subCategory": "TKP"
+    "explanation": "Kompetensi keamanan siber mensyaratkan tindakan mitigasi insiden terukur (isolasi akun, preservasi bukti log sistem, pelaporan rantai komando teknis) untuk mencegah eskalasi kebocoran data."
   },
   {
     "id": 72,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Seorang warga lansia mendatangi kantor pelayanan publik Anda dengan kebingungan karena sistem pendaftaran telah beralih ke aplikasi online berbasis smartphone yang tidak ia miliki. Antrean loket sedang padat. Sikap Anda adalah...",
     "image": null,
     "options": [
@@ -2516,8 +2508,7 @@
         "score": 3
       }
     ],
-    "explanation": "Memberikan pendampingan langsung melalui fasilitas layanan afirmatif/meja bantuan memastikan pelayanan inklusif dan mematuhi asas kepastian pelayanan publik tanpa melanggar regulasi.",
-    "subCategory": "TKP"
+    "explanation": "Memberikan pendampingan langsung melalui fasilitas layanan afirmatif/meja bantuan memastikan pelayanan inklusif dan mematuhi asas kepastian pelayanan publik tanpa melanggar regulasi."
   },
   {
     "id": 73,
@@ -2551,8 +2542,7 @@
         "score": 2
       }
     ],
-    "explanation": "Menjaga integritas profesional, etika ASN, serta mencegah konflik kepentingan dan gratifikasi.",
-    "subCategory": "TKP"
+    "explanation": "Menjaga integritas profesional, etika ASN, serta mencegah konflik kepentingan dan gratifikasi."
   },
   {
     "id": 74,
@@ -2586,12 +2576,12 @@
         "score": 4
       }
     ],
-    "explanation": "Integritas dan profesionalisme auditor/pengawas menuntut pelaporan berbasis bukti secara berjenjang melalui jalur resmi tanpa kompromi konflik kepentingan.",
-    "subCategory": "TKP"
+    "explanation": "Integritas dan profesionalisme auditor/pengawas menuntut pelaporan berbasis bukti secara berjenjang melalui jalur resmi tanpa kompromi konflik kepentingan."
   },
   {
     "id": 75,
     "category": "TKP",
+    "subCategory": "Sosial Budaya",
     "text": "Anda baru saja dipindahtugaskan ke kantor perwakilan di wilayah pelosok yang memiliki norma adat ketat mengenai larangan berbicara keras di tempat umum dan kewajiban mengenakan kain khas saat hari pasar. Langkah penyesuaian Anda adalah...",
     "image": null,
     "options": [
@@ -2621,8 +2611,7 @@
         "score": 1
       }
     ],
-    "explanation": "Kesadaran sosio-kultural menuntut kepekaan, kemauan beradaptasi, dan rasa hormat yang tulus terhadap kearifan lokal tempat pengabdian.",
-    "subCategory": "TKP"
+    "explanation": "Kesadaran sosio-kultural menuntut kepekaan, kemauan beradaptasi, dan rasa hormat yang tulus terhadap kearifan lokal tempat pengabdian."
   },
   {
     "id": 76,
@@ -2656,12 +2645,12 @@
         "score": 5
       }
     ],
-    "explanation": "Mengedepankan kelangsungan layanan publik secara tanggap dan solutif di tengah gangguan operasional.",
-    "subCategory": "TKP"
+    "explanation": "Mengedepankan kelangsungan layanan publik secara tanggap dan solutif di tengah gangguan operasional."
   },
   {
     "id": 77,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Di grup WhatsApp resmi rumah sakit, seorang rekan kerja sering membagikan tautan video kajian radikal yang mengajak staf menolak upacara bendera dan membenci aparatur pemerintah. Sikap Anda adalah...",
     "image": null,
     "options": [
@@ -2691,8 +2680,7 @@
         "score": 4
       }
     ],
-    "explanation": "Menunjukkan komitmen pencegahan radikalisme secara tegas, terukur, dan sesuai hierarki instansi.",
-    "subCategory": "TKP"
+    "explanation": "Menunjukkan komitmen pencegahan radikalisme secara tegas, terukur, dan sesuai hierarki instansi."
   },
   {
     "id": 78,
@@ -2726,8 +2714,7 @@
         "score": 3
       }
     ],
-    "explanation": "Pelayanan prima menuntut perbaikan berkelanjutan (continuous improvement) dengan mendengarkan feedback pengguna layanan dan memangkas inefisiensi birokrasi.",
-    "subCategory": "TKP"
+    "explanation": "Pelayanan prima menuntut perbaikan berkelanjutan (continuous improvement) dengan mendengarkan feedback pengguna layanan dan memangkas inefisiensi birokrasi."
   },
   {
     "id": 79,
@@ -2761,8 +2748,7 @@
         "score": 4
       }
     ],
-    "explanation": "Kompetensi sosio-kultural menuntut kepekaan menghargai kearifan lokal sekaligus menjembataninya dengan norma aturan formal secara harmonis.",
-    "subCategory": "TKP"
+    "explanation": "Kompetensi sosio-kultural menuntut kepekaan menghargai kearifan lokal sekaligus menjembataninya dengan norma aturan formal secara harmonis."
   },
   {
     "id": 80,
@@ -2796,8 +2782,7 @@
         "score": 3
       }
     ],
-    "explanation": "Pemanfaatan TIK yang efektif mengedepankan inovasi praktis berdaya guna tinggi (low-cost, high-impact), kolaboratif, dan menyederhanakan birokrasi operasional instansi.",
-    "subCategory": "TKP"
+    "explanation": "Pemanfaatan TIK yang efektif mengedepankan inovasi praktis berdaya guna tinggi (low-cost, high-impact), kolaboratif, dan menyederhanakan birokrasi operasional instansi."
   },
   {
     "id": 81,
@@ -2831,8 +2816,7 @@
         "score": 3
       }
     ],
-    "explanation": "Literasi dan kompetensi TIK ditunjukkan dengan mitigasi cepat (failover mechanism) memanfaatkan perangkat alternatif yang mudah diakses pengguna saat server inti bermasalah.",
-    "subCategory": "TKP"
+    "explanation": "Literasi dan kompetensi TIK ditunjukkan dengan mitigasi cepat (failover mechanism) memanfaatkan perangkat alternatif yang mudah diakses pengguna saat server inti bermasalah."
   },
   {
     "id": 82,
@@ -2866,8 +2850,7 @@
         "score": 5
       }
     ],
-    "explanation": "Efisiensi manajemen waktu dan ketahanan kerja dalam mengelola multi-penugasan bertekanan waktu.",
-    "subCategory": "TKP"
+    "explanation": "Efisiensi manajemen waktu dan ketahanan kerja dalam mengelola multi-penugasan bertekanan waktu."
   },
   {
     "id": 83,
@@ -2901,8 +2884,7 @@
         "score": 3
       }
     ],
-    "explanation": "Menunjukkan adaptasi digital sekaligus memfasilitasi rekan kerja bertransisi ke sistem TIK baru.",
-    "subCategory": "TKP"
+    "explanation": "Menunjukkan adaptasi digital sekaligus memfasilitasi rekan kerja bertransisi ke sistem TIK baru."
   },
   {
     "id": 84,
@@ -2936,8 +2918,7 @@
         "score": 3
       }
     ],
-    "explanation": "Sensitivitas sosial budaya melalui pendekatan kultural persuasif guna keberhasilan program layanan publik.",
-    "subCategory": "TKP"
+    "explanation": "Sensitivitas sosial budaya melalui pendekatan kultural persuasif guna keberhasilan program layanan publik."
   },
   {
     "id": 85,
@@ -2971,8 +2952,7 @@
         "score": 2
       }
     ],
-    "explanation": "Jejaring kerja audit internal mengutamakan koordinasi persuasif, komunikasi legal-normatif, dan kolaborasi konstruktif sebelum eskalasi paksaan.",
-    "subCategory": "TKP"
+    "explanation": "Jejaring kerja audit internal mengutamakan koordinasi persuasif, komunikasi legal-normatif, dan kolaborasi konstruktif sebelum eskalasi paksaan."
   },
   {
     "id": 86,
@@ -3006,8 +2986,7 @@
         "score": 2
       }
     ],
-    "explanation": "Penguasaan TIK mencakup literasi teknologi dan kemampuan memfasilitasi transformasi digital bagi lingkungan sekitar secara persuasif dan solutif.",
-    "subCategory": "TKP"
+    "explanation": "Penguasaan TIK mencakup literasi teknologi dan kemampuan memfasilitasi transformasi digital bagi lingkungan sekitar secara persuasif dan solutif."
   },
   {
     "id": 87,
@@ -3041,8 +3020,7 @@
         "score": 2
       }
     ],
-    "explanation": "Tanggung jawab integritas dan keselamatan pasien membutuhkan tindakan cepat penuntasan kalibrasi tanpa penundaan.",
-    "subCategory": "TKP"
+    "explanation": "Tanggung jawab integritas dan keselamatan pasien membutuhkan tindakan cepat penuntasan kalibrasi tanpa penundaan."
   },
   {
     "id": 88,
@@ -3076,12 +3054,12 @@
         "score": 4
       }
     ],
-    "explanation": "Hambatan sosio-kultural dalam kesehatan publik diselesaikan efektif melalui pendekatan modal sosial: pelibatan tokoh adat/agama dalam komunikasi persuasif.",
-    "subCategory": "TKP"
+    "explanation": "Hambatan sosio-kultural dalam kesehatan publik diselesaikan efektif melalui pendekatan modal sosial: pelibatan tokoh adat/agama dalam komunikasi persuasif."
   },
   {
     "id": 89,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Seorang bawahan Anda yang kinerjanya unggul mulai menarik diri dari pergaulan kantor, sering menolak berjabat tangan dengan rekan lawan jenis secara ekstrem, dan melarang rekannya menghormati bendera merah putih saat upacara. Tindakan Anda adalah...",
     "image": null,
     "options": [
@@ -3111,8 +3089,7 @@
         "score": 5
       }
     ],
-    "explanation": "Penanganan dini radikalisme membutuhkan pembinaan terarah, klarifikasi persuasif, penguatan wawasan kebangsaan, dan kepatuhan pada mekanisme regulasi disiplin ASN.",
-    "subCategory": "TKP"
+    "explanation": "Penanganan dini radikalisme membutuhkan pembinaan terarah, klarifikasi persuasif, penguatan wawasan kebangsaan, dan kepatuhan pada mekanisme regulasi disiplin ASN."
   },
   {
     "id": 90,
@@ -3146,8 +3123,7 @@
         "score": 2
       }
     ],
-    "explanation": "Menjaga kesetaraan layanan publik dan mengeliminasi bibit intoleransi atau ekstremisme di lingkungan instansi.",
-    "subCategory": "TKP"
+    "explanation": "Menjaga kesetaraan layanan publik dan mengeliminasi bibit intoleransi atau ekstremisme di lingkungan instansi."
   },
   {
     "id": 91,
@@ -3181,12 +3157,12 @@
         "score": 5
       }
     ],
-    "explanation": "Profesionalisme di bidang kesehatan mengutamakan keselamatan kerja dan pencegahan infeksi (K3) melalui koreksi langsung yang solutif dan asertif.",
-    "subCategory": "TKP"
+    "explanation": "Profesionalisme di bidang kesehatan mengutamakan keselamatan kerja dan pencegahan infeksi (K3) melalui koreksi langsung yang solutif dan asertif."
   },
   {
     "id": 92,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Server basis data pusat perizinan padam total akibat gangguan jaringan nasional, menyebabkan puluhan pemohon izin usaha mengamuk di lobi kantor pelayanan. Sebagai staf loket, tindakan Anda adalah...",
     "image": null,
     "options": [
@@ -3216,12 +3192,12 @@
         "score": 1
       }
     ],
-    "explanation": "Pelayanan prima dalam kondisi krisis berfokus pada empati, transparansi komunikasi, deeskalasi emosi masyarakat, dan penyediaan prosedur darurat operasional.",
-    "subCategory": "TKP"
+    "explanation": "Pelayanan prima dalam kondisi krisis berfokus pada empati, transparansi komunikasi, deeskalasi emosi masyarakat, dan penyediaan prosedur darurat operasional."
   },
   {
     "id": 93,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Unit Anda dipercaya menjalankan inisiatif pengentasan kemiskinan perkotaan namun anggaran dinas sangat terbatas. Ada beberapa komunitas filantropi dan lembaga riset kampus yang memiliki program sejenis. Strategi Anda adalah...",
     "image": null,
     "options": [
@@ -3251,8 +3227,7 @@
         "score": 5
       }
     ],
-    "explanation": "Jejaring kerja efektif terwujud melalui kolaborasi strategis (pentahelix), penyelarasan sasaran bersama, dan efisiensi alokasi sumber daya antar-lembaga.",
-    "subCategory": "TKP"
+    "explanation": "Jejaring kerja efektif terwujud melalui kolaborasi strategis (pentahelix), penyelarasan sasaran bersama, dan efisiensi alokasi sumber daya antar-lembaga."
   },
   {
     "id": 94,
@@ -3286,8 +3261,7 @@
         "score": 2
       }
     ],
-    "explanation": "Deteksi dini radikalisme dalam tata kelola keuangan negara memerlukan ketegasan dokumentasi formal dan koordinasi cepat berjenjang dengan pihak intelijen/keamanan.",
-    "subCategory": "TKP"
+    "explanation": "Deteksi dini radikalisme dalam tata kelola keuangan negara memerlukan ketegasan dokumentasi formal dan koordinasi cepat berjenjang dengan pihak intelijen/keamanan."
   },
   {
     "id": 95,
@@ -3321,12 +3295,12 @@
         "score": 4
       }
     ],
-    "explanation": "Pengendalian diri matang tercermin dari ketenangan emosional, komunikasi asertif berlandaskan bukti empiris, dan komitmen penyelesaian sengketa kinerja secara konstruktif.",
-    "subCategory": "TKP"
+    "explanation": "Pengendalian diri matang tercermin dari ketenangan emosional, komunikasi asertif berlandaskan bukti empiris, dan komitmen penyelesaian sengketa kinerja secara konstruktif."
   },
   {
     "id": 96,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Di grup percakapan internal unit kerja, seorang rekan mengunggah materi propaganda yang mendiskreditkan ideologi Pancasila dan menyerukan pembangkangan terhadap konstitusi negara demi sistem alternatif. Respons Anda adalah...",
     "image": null,
     "options": [
@@ -3356,12 +3330,12 @@
         "score": 4
       }
     ],
-    "explanation": "Aparatur Sipil Negara berkewajiban aktif menjaga ideologi Pancasila, berani bersikap lugas melawan radikalisme, dan menempuh jalur pelaporan resmi.",
-    "subCategory": "TKP"
+    "explanation": "Aparatur Sipil Negara berkewajiban aktif menjaga ideologi Pancasila, berani bersikap lugas melawan radikalisme, dan menempuh jalur pelaporan resmi."
   },
   {
     "id": 97,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Menjelang tenggat pelaporan triwulan, dua rekan setim Anda mendadak izin sakit akibat kecelakaan. Beban kompilasi data bertambah tiga kali lipat, sementara target penyerahan tinggal dua hari lagi. Langkah Anda adalah...",
     "image": null,
     "options": [
@@ -3391,8 +3365,7 @@
         "score": 4
       }
     ],
-    "explanation": "Manajemen diri diukur dari kemampuan mengelola stres, menetapkan strategi pemecahan masalah berbasis skala prioritas, dan ketahanan dalam kondisi krisis.",
-    "subCategory": "TKP"
+    "explanation": "Manajemen diri diukur dari kemampuan mengelola stres, menetapkan strategi pemecahan masalah berbasis skala prioritas, dan ketahanan dalam kondisi krisis."
   },
   {
     "id": 98,
@@ -3426,8 +3399,7 @@
         "score": 1
       }
     ],
-    "explanation": "Jejaring kerja efektif menyelesaikan friksi lintas instansi melalui pelembagaan SOP formal kolaboratif dan saluran komunikasi berkala.",
-    "subCategory": "TKP"
+    "explanation": "Jejaring kerja efektif menyelesaikan friksi lintas instansi melalui pelembagaan SOP formal kolaboratif dan saluran komunikasi berkala."
   },
   {
     "id": 99,
@@ -3461,8 +3433,7 @@
         "score": 5
       }
     ],
-    "explanation": "Pemanfaatan TIK yang adaptif mencakup kesiapan kontinjensi manual saat infrastruktur digital down tanpa memutus akses layanan publik dasar.",
-    "subCategory": "TKP"
+    "explanation": "Pemanfaatan TIK yang adaptif mencakup kesiapan kontinjensi manual saat infrastruktur digital down tanpa memutus akses layanan publik dasar."
   },
   {
     "id": 100,
@@ -3496,8 +3467,7 @@
         "score": 4
       }
     ],
-    "explanation": "Pelayanan publik dalam pengawasan mutu berorientasi pada perlindungan keselamatan konsumen segera yang dibarengi edukasi perbaikan sistem mutu.",
-    "subCategory": "TKP"
+    "explanation": "Pelayanan publik dalam pengawasan mutu berorientasi pada perlindungan keselamatan konsumen segera yang dibarengi edukasi perbaikan sistem mutu."
   },
   {
     "id": 101,
@@ -3531,8 +3501,7 @@
         "score": 2
       }
     ],
-    "explanation": "Prinsip non-diskriminasi dan akuntabilitas komunikasi dalam melayani penerima layanan publik.",
-    "subCategory": "TKP"
+    "explanation": "Prinsip non-diskriminasi dan akuntabilitas komunikasi dalam melayani penerima layanan publik."
   },
   {
     "id": 102,
@@ -3566,12 +3535,12 @@
         "score": 2
       }
     ],
-    "explanation": "Manajemen diri dan kecerdasan emosional tingkat tinggi menuntut ASN mampu mengendalikan stres kerja fisik/psikis dan tetap menyajikan respon profesional serta solutif.",
-    "subCategory": "TKP"
+    "explanation": "Manajemen diri dan kecerdasan emosional tingkat tinggi menuntut ASN mampu mengendalikan stres kerja fisik/psikis dan tetap menyajikan respon profesional serta solutif."
   },
   {
     "id": 103,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Menjelang penetapan pemenang lelang proyek pengadaan barang, perwakilan dari salah satu vendor mendatangi rumah Anda pada malam hari untuk mengirimkan parsel mewah berisi barang elektronik bermerek atas nama silaturahmi. Tindakan Anda adalah...",
     "image": null,
     "options": [
@@ -3601,12 +3570,12 @@
         "score": 2
       }
     ],
-    "explanation": "Integritas tinggi menuntut penolakan tegas terhadap potensi gratifikasi/suap dan pelaporan resmi sesuai mekanisme tata kelola pemerintahan yang bersih.",
-    "subCategory": "TKP"
+    "explanation": "Integritas tinggi menuntut penolakan tegas terhadap potensi gratifikasi/suap dan pelaporan resmi sesuai mekanisme tata kelola pemerintahan yang bersih."
   },
   {
     "id": 104,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Seorang rekan kerja di kantor pengawasan sering membagikan narasi intoleran yang merendahkan suku dan agama tertentu serta menolak Pancasila di grup WhatsApp resmi kedinasan. Respons Anda...",
     "image": null,
     "options": [
@@ -3636,8 +3605,7 @@
         "score": 2
       }
     ],
-    "explanation": "ASN wajib menjaga komitmen kebangsaan, bertindak tegas dan terukur dengan saluran pelaporan resmi saat radikalisme/intoleransi menyusup ke sarana kedinasan.",
-    "subCategory": "TKP"
+    "explanation": "ASN wajib menjaga komitmen kebangsaan, bertindak tegas dan terukur dengan saluran pelaporan resmi saat radikalisme/intoleransi menyusup ke sarana kedinasan."
   },
   {
     "id": 105,
@@ -3671,8 +3639,7 @@
         "score": 3
       }
     ],
-    "explanation": "Profesionalisme ASN mensyaratkan ketaatan pada asas kepatuhan hukum dan objektivitas di atas loyalitas personal/atasan, dibuktikan dengan argumentasi formal yang akuntabel.",
-    "subCategory": "TKP"
+    "explanation": "Profesionalisme ASN mensyaratkan ketaatan pada asas kepatuhan hukum dan objektivitas di atas loyalitas personal/atasan, dibuktikan dengan argumentasi formal yang akuntabel."
   },
   {
     "id": 106,
@@ -3706,8 +3673,7 @@
         "score": 3
       }
     ],
-    "explanation": "Sebagai penata keprotokolan, tuntutan utama adalah ketanggapan dan kepatuhan terhadap hierarki keprotokolan resmi secara cepat tanpa menimbulkan kekacauan seremonial.",
-    "subCategory": "TKP"
+    "explanation": "Sebagai penata keprotokolan, tuntutan utama adalah ketanggapan dan kepatuhan terhadap hierarki keprotokolan resmi secara cepat tanpa menimbulkan kekacauan seremonial."
   },
   {
     "id": 107,
@@ -3741,8 +3707,7 @@
         "score": 4
       }
     ],
-    "explanation": "Menjaga keamanan data, integritas akses sistem informasi, dan kepatuhan prosedur TIK pemerintah.",
-    "subCategory": "TKP"
+    "explanation": "Menjaga keamanan data, integritas akses sistem informasi, dan kepatuhan prosedur TIK pemerintah."
   },
   {
     "id": 108,
@@ -3776,8 +3741,7 @@
         "score": 2
       }
     ],
-    "explanation": "Inisiatif cepat dan kepedulian tinggi terhadap pasien berkebutuhan khusus saat fasilitas fisik mengalami hambatan.",
-    "subCategory": "TKP"
+    "explanation": "Inisiatif cepat dan kepedulian tinggi terhadap pasien berkebutuhan khusus saat fasilitas fisik mengalami hambatan."
   },
   {
     "id": 109,
@@ -3811,8 +3775,7 @@
         "score": 1
       }
     ],
-    "explanation": "Manajemen diri tercermin dari kemampuan mengatur skala prioritas, pembagian beban kerja tim, serta komitmen menyelesaikan tugas tepat waktu tanpa mengorbankan penugasan mendadak.",
-    "subCategory": "TKP"
+    "explanation": "Manajemen diri tercermin dari kemampuan mengatur skala prioritas, pembagian beban kerja tim, serta komitmen menyelesaikan tugas tepat waktu tanpa mengorbankan penugasan mendadak."
   },
   {
     "id": 110,
@@ -3846,7 +3809,6 @@
         "score": 5
       }
     ],
-    "explanation": "Mampu mengelola prioritas tugas kedinasan di atas kepentingan urusan pribadi non-urgensi.",
-    "subCategory": "TKP"
+    "explanation": "Mampu mengelola prioritas tugas kedinasan di atas kepentingan urusan pribadi non-urgensi."
   }
 ]

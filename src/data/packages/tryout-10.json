@@ -2,7 +2,6 @@
   {
     "id": 1,
     "category": "TWK",
-    "subCategory": "Nasionalisme",
     "text": "Apa yang diatur dalam UU No. 32 Tahun 2004 tentang Pemerintahan Daerah?",
     "options": [
       {
@@ -37,7 +36,6 @@
   {
     "id": 2,
     "category": "TWK",
-    "subCategory": "Integritas",
     "text": "Burung : Terbang = Ikan : ...",
     "options": [
       {
@@ -72,7 +70,6 @@
   {
     "id": 3,
     "category": "TWK",
-    "subCategory": "Bela Negara",
     "text": "Program apa yang diinisiasi untuk meningkatkan kemandirian industri pertahanan di Indonesia?",
     "options": [
       {
@@ -107,7 +104,6 @@
   {
     "id": 4,
     "category": "TWK",
-    "subCategory": "Pilar Negara",
     "text": "Siapakah perdana menteri Indonesia pada saat terbentuknya Kabinet Pembangunan II?",
     "options": [
       {
@@ -142,7 +138,6 @@
   {
     "id": 5,
     "category": "TWK",
-    "subCategory": "Bahasa Indonesia",
     "text": "Seorang individu tidak boleh disiksa atau diperlakukan dengan cara yang kejam, tidak manusiawi, atau merendahkan martabat manusiPrinsip HAM ini mencakup...",
     "options": [
       {
@@ -177,7 +172,6 @@
   {
     "id": 6,
     "category": "TWK",
-    "subCategory": "Nasionalisme",
     "text": "Krona : Swedia = Lira : ...",
     "options": [
       {
@@ -212,7 +206,6 @@
   {
     "id": 7,
     "category": "TWK",
-    "subCategory": "Integritas",
     "text": "Salah satu peristiwa penting yang terjadi pada tahun 1999 di Indonesia adalah…",
     "options": [
       {
@@ -247,7 +240,6 @@
   {
     "id": 8,
     "category": "TWK",
-    "subCategory": "Bela Negara",
     "text": "Seorang siswa membeli 2 buah pensil dan 3 buah pulpen seharga total Rp 12.500. Jika harga 1 buah pensil adalah Rp 2.000 lebih mahal dari harga 1 buah pulpen, berapa harga 1 buah pulpen?",
     "options": [
       {
@@ -282,7 +274,6 @@
   {
     "id": 9,
     "category": "TWK",
-    "subCategory": "Pilar Negara",
     "text": "Bagaimana implementasi Pancasila dalam kebijakan pemerintah dapat mengarah pada pembangunan nasional yang berkelanjutan?",
     "options": [
       {
@@ -317,7 +308,7 @@
   {
     "id": 10,
     "category": "TWK",
-    "subCategory": "Bahasa Indonesia",
+    "subCategory": "Pilar Negara",
     "text": "Mengapa pentingnya pelestarian asas daerah di Indonesia sesuai dengan semangat Bhinneka Tunggal Ika?",
     "options": [
       {
@@ -352,7 +343,6 @@
   {
     "id": 11,
     "category": "TWK",
-    "subCategory": "Nasionalisme",
     "text": "Organisasi internasional yang memiliki mandat untuk memantau dan melaporkan pelanggaran HAM di seluruh dunia adalah...",
     "options": [
       {
@@ -387,7 +377,6 @@
   {
     "id": 12,
     "category": "TWK",
-    "subCategory": "Integritas",
     "text": "Siapakah yang memimpin Gerakan 30 September (G30S) di Jakarta?",
     "options": [
       {
@@ -422,7 +411,6 @@
   {
     "id": 13,
     "category": "TWK",
-    "subCategory": "Bela Negara",
     "text": "Berdasarkan Piagam Jakarta, kapan Indonesia merdeka?",
     "options": [
       {
@@ -457,7 +445,6 @@
   {
     "id": 14,
     "category": "TWK",
-    "subCategory": "Pilar Negara",
     "text": "Sila keempat Pancasila mengandung prinsip...",
     "options": [
       {
@@ -492,7 +479,7 @@
   {
     "id": 15,
     "category": "TWK",
-    "subCategory": "Bahasa Indonesia",
+    "subCategory": "Pilar Negara",
     "text": "Mengapa penting untuk menerapkan sila kelima dalam kebijakan publik?",
     "options": [
       {
@@ -527,7 +514,6 @@
   {
     "id": 16,
     "category": "TWK",
-    "subCategory": "Nasionalisme",
     "text": "Apa yang menjadi penyebab utama pembubaran Republik Indonesia Serikat?",
     "options": [
       {
@@ -562,7 +548,6 @@
   {
     "id": 17,
     "category": "TWK",
-    "subCategory": "Integritas",
     "text": "Tentukan hasil dari 4 * 16 * 64 * 256 * 1024",
     "options": [
       {
@@ -597,7 +582,6 @@
   {
     "id": 18,
     "category": "TWK",
-    "subCategory": "Bela Negara",
     "text": "DEPARTEMEN",
     "options": [
       {
@@ -632,7 +616,6 @@
   {
     "id": 19,
     "category": "TWK",
-    "subCategory": "Pilar Negara",
     "text": "Apa nama kerajaan Jepang yang mengadakan ekspedisi ke Jawa pada abad ke- 16?",
     "options": [
       {
@@ -667,7 +650,6 @@
   {
     "id": 20,
     "category": "TWK",
-    "subCategory": "Bahasa Indonesia",
     "text": "Mengapa inklusi sosial penting dalam budaya organisasi?",
     "options": [
       {
@@ -702,7 +684,6 @@
   {
     "id": 21,
     "category": "TWK",
-    "subCategory": "Nasionalisme",
     "text": "Bagaimana pengaturan tentang pengelolaan danau dan waduk dalam Peraturan Pemerintah No. 10 Tahun 2014?",
     "options": [
       {
@@ -737,7 +718,7 @@
   {
     "id": 22,
     "category": "TWK",
-    "subCategory": "Integritas",
+    "subCategory": "Pilar Negara",
     "text": "Dekrit presiden dikeluarkan pada tanggal...",
     "options": [
       {
@@ -772,7 +753,6 @@
   {
     "id": 23,
     "category": "TWK",
-    "subCategory": "Bela Negara",
     "text": "Organisasi internasional yang berfokus pada perlindungan HAM di seluruh dunia adalah...",
     "options": [
       {
@@ -807,7 +787,6 @@
   {
     "id": 24,
     "category": "TWK",
-    "subCategory": "Pilar Negara",
     "text": "Berdasarkan Peraturan Presiden No. 20 Tahun 2023, apa yang diatur tentang peningkatan kualitas pendidikan di Indonesia?",
     "options": [
       {
@@ -842,7 +821,7 @@
   {
     "id": 25,
     "category": "TWK",
-    "subCategory": "Bahasa Indonesia",
+    "subCategory": "Pilar Negara",
     "text": "Mengapa Pancasila dijadikan sebagai dasar negara Indonesia?",
     "options": [
       {
@@ -877,7 +856,7 @@
   {
     "id": 26,
     "category": "TWK",
-    "subCategory": "Nasionalisme",
+    "subCategory": "Pilar Negara",
     "text": "Apa yang dimaksud dengan Bhinneka Tunggal Ika dalam konteks keberagaman budaya di Indonesia?",
     "options": [
       {
@@ -912,7 +891,6 @@
   {
     "id": 27,
     "category": "TWK",
-    "subCategory": "Integritas",
     "text": "Tahun ini diperingati sebagai Hari Pahlawan Nasional?",
     "options": [
       {
@@ -947,7 +925,6 @@
   {
     "id": 28,
     "category": "TWK",
-    "subCategory": "Bela Negara",
     "text": "Siapakah yang menjabat sebagai Gubernur Jenderal Indonesia yang terakhir di bawah pendudukan Jepang?",
     "options": [
       {
@@ -982,7 +959,6 @@
   {
     "id": 29,
     "category": "TWK",
-    "subCategory": "Pilar Negara",
     "text": "Kelelawar : Malam = Ayam : ...",
     "options": [
       {
@@ -1017,7 +993,6 @@
   {
     "id": 30,
     "category": "TWK",
-    "subCategory": "Bahasa Indonesia",
     "text": "Kapal Selam : Bawah Laut = Balon Udara : ...",
     "options": [
       {
@@ -1052,7 +1027,7 @@
   {
     "id": 31,
     "category": "TIU",
-    "subCategory": "Verbal Analogi",
+    "subCategory": "Deret Angka",
     "text": "Tentukan jumlah total angka di deret 2, 4, 6, 8, ... sampai 20 angka.",
     "options": [
       {
@@ -1087,7 +1062,7 @@
   {
     "id": 32,
     "category": "TIU",
-    "subCategory": "Verbal Silogisme",
+    "subCategory": "Deret Angka",
     "text": "Deret huruf yang benar dari: C, G, L, R, ...",
     "options": [
       {
@@ -1122,7 +1097,7 @@
   {
     "id": 33,
     "category": "TIU",
-    "subCategory": "Verbal Analitis",
+    "subCategory": "Analogi Verbal",
     "text": "TOKYO : JEPANG =",
     "options": [
       {
@@ -1157,7 +1132,7 @@
   {
     "id": 34,
     "category": "TIU",
-    "subCategory": "Numerik Berhitung",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah tangga panjang 6,5 meter disandarkan pada sebuah dinding tembok. Bagian paling bawah tangga berjarak 2,5 meter dari dinding. Jika bagian paling atas tangga digeser ke bawah sepanjang 0,8 meter, berapa meter bagian paling bawah tangga tersebut akan digeser dari posisi semula?",
     "options": [
       {
@@ -1192,7 +1167,7 @@
   {
     "id": 35,
     "category": "TIU",
-    "subCategory": "Numerik Deret Angka",
+    "subCategory": "Deret Angka",
     "text": "Jika deret 4^1, 4^2, 4^3, 4^4 melanjutkan polanya, berikutnya adalah:",
     "options": [
       {
@@ -1227,7 +1202,7 @@
   {
     "id": 36,
     "category": "TIU",
-    "subCategory": "Numerik Perbandingan Kuantitatif",
+    "subCategory": "Deret Angka",
     "text": "Deret angka 4, 12, 36, 108, ... merupakan deret:",
     "options": [
       {
@@ -1262,7 +1237,7 @@
   {
     "id": 37,
     "category": "TIU",
-    "subCategory": "Numerik Soal Cerita",
+    "subCategory": "Analogi Verbal",
     "text": "SAYUR : MAYUR =",
     "options": [
       {
@@ -1297,7 +1272,7 @@
   {
     "id": 38,
     "category": "TIU",
-    "subCategory": "Verbal Analogi",
+    "subCategory": "Soal Cerita",
     "text": "X dan Y adalah bilangan bulat positif. Jika X dibagi 5 maka sisanya adalah 2, sedangkan bila Y dibagi 5 sisanya adalah 3. Berapakah sisanya apabila XY dibagi 8?",
     "options": [
       {
@@ -1332,7 +1307,7 @@
   {
     "id": 39,
     "category": "TIU",
-    "subCategory": "Verbal Silogisme",
+    "subCategory": "Deret Angka",
     "text": "3, 8, 5, 10, 7, 12, ...., ....",
     "options": [
       {
@@ -1367,7 +1342,7 @@
   {
     "id": 40,
     "category": "TIU",
-    "subCategory": "Verbal Analitis",
+    "subCategory": "Deret Angka",
     "text": "Jika deret 4D, 12L, 36T, 108Z, ... melanjutkan polanya, berikutnya adalah:",
     "options": [
       {
@@ -1402,7 +1377,6 @@
   {
     "id": 41,
     "category": "TIU",
-    "subCategory": "Numerik Berhitung",
     "text": "Seseorang mengendarai motor dari titik x ke titik y. berangkat dari titik x menuju ke timur sepanjang 20 km, lalu belok ke utara 20 km, lalu belok ke timur 10 km, lalu belok ke utara 10 km, dan terakhir belok ke timur 10 km sampai titik y. berapa km jauh dari titik x ke titik y?",
     "options": [
       {
@@ -1437,7 +1411,6 @@
   {
     "id": 42,
     "category": "TIU",
-    "subCategory": "Numerik Deret Angka",
     "text": "Politik luar negeri Indonesia bersifat bebas aktif, artinya...",
     "options": [
       {
@@ -1472,7 +1445,7 @@
   {
     "id": 43,
     "category": "TIU",
-    "subCategory": "Numerik Perbandingan Kuantitatif",
+    "subCategory": "Deret Angka",
     "text": "Deret 1, 1, 2, 3, 5, 8, ... merupakan deret:",
     "options": [
       {
@@ -1507,7 +1480,6 @@
   {
     "id": 44,
     "category": "TIU",
-    "subCategory": "Numerik Soal Cerita",
     "text": "Hitunglah luas pada gambar di bawah ini!",
     "options": [
       {
@@ -1542,7 +1514,7 @@
   {
     "id": 45,
     "category": "TIU",
-    "subCategory": "Verbal Analogi",
+    "subCategory": "Silogisme",
     "text": "Pernyataan “ Jika plastik adalah nonlogam, maka plastik adalah isolator. “,jika kita konversikan dalam bentuk-bentuk logika matematika, di antaranya . . .",
     "options": [
       {
@@ -1577,7 +1549,7 @@
   {
     "id": 46,
     "category": "TIU",
-    "subCategory": "Verbal Silogisme",
+    "subCategory": "Deret Angka",
     "text": "Jika deret 2, 4, 6, 8, ... melanjutkan polanya, angka ke-20 adalah:",
     "options": [
       {
@@ -1612,7 +1584,7 @@
   {
     "id": 47,
     "category": "TIU",
-    "subCategory": "Verbal Analitis",
+    "subCategory": "Silogisme",
     "text": "Semua kertas HVS sangat berguna. Sebagian kertas yang sangat berguna harganya murah",
     "options": [
       {
@@ -1647,7 +1619,6 @@
   {
     "id": 48,
     "category": "TIU",
-    "subCategory": "Numerik Berhitung",
     "text": "Urutan manakah yang sesuai dengan kondisi jadwal konsultasi di atas dari urutan 1 sampai 7?",
     "options": [
       {
@@ -1682,7 +1653,6 @@
   {
     "id": 49,
     "category": "TIU",
-    "subCategory": "Numerik Deret Angka",
     "text": "Jika yang pertama kali dikerjakan adalah L, maka yang mungkin dikerjakan pada urutan kedua adalah ...",
     "options": [
       {
@@ -1717,7 +1687,6 @@
   {
     "id": 50,
     "category": "TIU",
-    "subCategory": "Numerik Perbandingan Kuantitatif",
     "text": "INDIVIDUAL",
     "options": [
       {
@@ -1752,7 +1721,7 @@
   {
     "id": 51,
     "category": "TIU",
-    "subCategory": "Numerik Soal Cerita",
+    "subCategory": "Silogisme",
     "text": "Jika diketahui 55% mahasiswa yang telah lulus pernah mengikuti ujian CPNS kementerian dan lembaga, 60% pernah mengikuti ujian CPNS Pemda, dan setiap mahasiswa yang telah lulus minimal pernah mengikuti salah satunya. Berapa persentase mahasiswa yang pernah mengikuti kedua tes tersebut?",
     "options": [
       {
@@ -1787,7 +1756,7 @@
   {
     "id": 52,
     "category": "TIU",
-    "subCategory": "Verbal Analogi",
+    "subCategory": "Soal Cerita",
     "text": "Budi berjalan ke taman dengan kecepatan 4 km/jam. Temannya mengejar dengan sepeda 15 menit kemudian dengan kecepatan 16 km/jam. Berapa kilometer temannya menyusul Budi?",
     "options": [
       {
@@ -1822,7 +1791,7 @@
   {
     "id": 53,
     "category": "TIU",
-    "subCategory": "Verbal Silogisme",
+    "subCategory": "Analogi Verbal",
     "text": "Kecelakaan lalu lintas : Kecepatan = Pemanasan global : ...",
     "options": [
       {
@@ -2289,7 +2258,6 @@
   {
     "id": 66,
     "category": "TKP",
-    "subCategory": "Pelayanan Publik",
     "text": "Jika anak buah anda bersikap kurang sopan terhadap tamu, yang akan anda lakukan adalah...",
     "options": [
       {
@@ -2324,7 +2292,6 @@
   {
     "id": 67,
     "category": "TKP",
-    "subCategory": "Jejaring Kerja",
     "text": "Sebagai seorang pegawai negeri, Anda bertanggung jawab untuk membuat laporan bulanan tentang kinerja unit kerja AndLangkah pertama yang harus Anda ambil adalah:",
     "options": [
       {
@@ -2359,7 +2326,6 @@
   {
     "id": 68,
     "category": "TKP",
-    "subCategory": "Sosial Budaya",
     "text": "Saya dipercayakan mengelola kegiatan yang belum dipublikasikan dan masih harus dijaga kerahasiaannya. Ketika saya berada di antara teman-teman dekat di kantor, saya..",
     "options": [
       {
@@ -2394,7 +2360,6 @@
   {
     "id": 69,
     "category": "TKP",
-    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Anda sudah terbiasa bekerja di belakang meja. Pada suatu hari, Anda mendapat tawaran untuk melakukan tugas lapangan. Bagaimana Anda menyikapi hal tersebut?",
     "options": [
       {
@@ -2429,7 +2394,6 @@
   {
     "id": 70,
     "category": "TKP",
-    "subCategory": "Profesionalisme",
     "text": "Kamera : Foto = Proyektor : ...",
     "options": [
       {
@@ -2464,7 +2428,6 @@
   {
     "id": 71,
     "category": "TKP",
-    "subCategory": "Anti Radikalisme",
     "text": "instansi anda terpilih menjadi tuan rumah penyelenggaraan pekan olahraga. Untuk mensukseskan acara tersebut yang akan anda lakukan adalah...",
     "options": [
       {
@@ -2499,7 +2462,6 @@
   {
     "id": 72,
     "category": "TKP",
-    "subCategory": "Pelayanan Publik",
     "text": "Saat ditugaskan untuk menilai kinerja seorang kolega, Anda menemukan bahwa beberapa data yang diberikan tidak akurat. Sikap yang paling tepat adalah...",
     "options": [
       {
@@ -2534,7 +2496,6 @@
   {
     "id": 73,
     "category": "TKP",
-    "subCategory": "Jejaring Kerja",
     "text": "Bagaimana sikap Anda ketika menghadapi tugas yang sulit di tempat kerja?",
     "options": [
       {
@@ -2569,7 +2530,6 @@
   {
     "id": 74,
     "category": "TKP",
-    "subCategory": "Sosial Budaya",
     "text": "Anda ditugaskan untuk mengelola anggaran proyek yang besar. Setelah selesai, Anda menemukan adanya dugaan penyimpangan anggaran yang tidak disengajSikap yang paling tepat adalah...",
     "options": [
       {
@@ -2604,7 +2564,6 @@
   {
     "id": 75,
     "category": "TKP",
-    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Siapa yang bertanggung jawab untuk menyusun dan melaksanakan kebijakan ekonomi untuk meningkatkan kesejahteraan masyarakat miskin menurut UUD 1945?",
     "options": [
       {
@@ -2639,7 +2598,6 @@
   {
     "id": 76,
     "category": "TKP",
-    "subCategory": "Profesionalisme",
     "text": "Anda memiliki keinginan agar setiap anggota keluarga Anda menjad orang yang...",
     "options": [
       {
@@ -2674,7 +2632,6 @@
   {
     "id": 77,
     "category": "TKP",
-    "subCategory": "Anti Radikalisme",
     "text": "Menurut Anda, PNS yang baik itu adalah PNS yang...",
     "options": [
       {
@@ -2709,7 +2666,6 @@
   {
     "id": 78,
     "category": "TKP",
-    "subCategory": "Pelayanan Publik",
     "text": "Peran media massa dalam masyarakat yang berkaitan dengan perlindungan HAM adalah...",
     "options": [
       {
@@ -2744,7 +2700,6 @@
   {
     "id": 79,
     "category": "TKP",
-    "subCategory": "Jejaring Kerja",
     "text": "Seorang pekerja sering mendapat perlakuan tidak adil dan diskriminatif dari atasan atau rekan kerjanya di tempat kerjTindakan ini mengancam hak pekerja untuk...",
     "options": [
       {
@@ -2779,7 +2734,6 @@
   {
     "id": 80,
     "category": "TKP",
-    "subCategory": "Sosial Budaya",
     "text": "Pada saat harus memecahkan suatu persoalan, maka pikiran saya..",
     "options": [
       {
@@ -2814,7 +2768,6 @@
   {
     "id": 81,
     "category": "TKP",
-    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Anda diberi kesempatan untuk menyeleksi kandidat untuk sebuah posisi, dan seorang teman dekat Anda melamar. Sikap yang paling tepat adalah...",
     "options": [
       {
@@ -2849,7 +2802,6 @@
   {
     "id": 82,
     "category": "TKP",
-    "subCategory": "Profesionalisme",
     "text": "Saat diminta pendapat, bagaimana Anda menyatakannya?",
     "options": [
       {
@@ -2884,7 +2836,6 @@
   {
     "id": 83,
     "category": "TKP",
-    "subCategory": "Anti Radikalisme",
     "text": "Saat menerima umpan balik negatif dari atasan, sikap Anda biasanya akan:",
     "options": [
       {
@@ -2919,7 +2870,6 @@
   {
     "id": 84,
     "category": "TKP",
-    "subCategory": "Pelayanan Publik",
     "text": "Anda sedang sangat butuh istirahat namun pada hari itu banyak sekali klien yang datang ke kantor untuk menemui Anda, maka Anda akan...",
     "options": [
       {
@@ -2954,7 +2904,6 @@
   {
     "id": 85,
     "category": "TKP",
-    "subCategory": "Jejaring Kerja",
     "text": "Saat bekerja dengan klien dari latar belakang budaya yang berbeda, Anda menyadari bahwa norma komunikasi mereka sangat berbeda dengan budaya AndBagaimana Anda menyesuaikan pendekatan komunikasi?",
     "options": [
       {
@@ -2989,7 +2938,6 @@
   {
     "id": 86,
     "category": "TKP",
-    "subCategory": "Sosial Budaya",
     "text": "Orang yang berpendidikan tinggi menurut Anda harusnya dapat menjadi...",
     "options": [
       {
@@ -3024,7 +2972,6 @@
   {
     "id": 87,
     "category": "TKP",
-    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Anda adalah pemimpin tim proyek dan proyek tersebut mengalami penundaan besar yang membutuhkan pekerjaan tambahan. Sikap yang paling tepat adalah...",
     "options": [
       {
@@ -3059,7 +3006,6 @@
   {
     "id": 88,
     "category": "TKP",
-    "subCategory": "Profesionalisme",
     "text": "Sebagai ketua dalam pentas seni anda mendapat laporan bahwa bintang tamu acara tersebut mengundurkan diri 1 hari sebelum hari H, anda bingung karena tiket terjual habis. Agar acara tersebut terselenggara dengan baik, yang akan anda lakukan adalah...",
     "options": [
       {
@@ -3094,7 +3040,6 @@
   {
     "id": 89,
     "category": "TKP",
-    "subCategory": "Anti Radikalisme",
     "text": "Dalam pertandingan antar kantor, tim tempat kerja saya tampak lemah dan diperkirakan akan kalah. Dalam situasi tersebut saya..",
     "options": [
       {
@@ -3129,7 +3074,6 @@
   {
     "id": 90,
     "category": "TKP",
-    "subCategory": "Pelayanan Publik",
     "text": "Bagaimana pengaturan tentang kewajiban daerah untuk menyelenggarakan pemerintahan yang bersih menurut UU No. 25 Tahun 2009 tentang Pelayanan Publik?",
     "options": [
       {
@@ -3164,7 +3108,6 @@
   {
     "id": 91,
     "category": "TKP",
-    "subCategory": "Jejaring Kerja",
     "text": "Jika Anda berkeinginan untuk menjadi orang yang besar, maka Anda harus…",
     "options": [
       {
@@ -3199,7 +3142,6 @@
   {
     "id": 92,
     "category": "TKP",
-    "subCategory": "Sosial Budaya",
     "text": "Kreatif bukan berarti, kecuali...",
     "options": [
       {
@@ -3234,7 +3176,6 @@
   {
     "id": 93,
     "category": "TKP",
-    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Dalam proses penyelesaian laporan penilaian, ada hal yang membuat tim Anda berselisih pendapat. Sikap Anda...",
     "options": [
       {
@@ -3269,7 +3210,6 @@
   {
     "id": 94,
     "category": "TKP",
-    "subCategory": "Profesionalisme",
     "text": "Saat menghadapi kesulitan besar dalam proyek, Anda cenderung untuk:",
     "options": [
       {
@@ -3304,7 +3244,6 @@
   {
     "id": 95,
     "category": "TKP",
-    "subCategory": "Anti Radikalisme",
     "text": "Anda mendapat tugas bekerja dalam tim yang memiliki budaya kerja yang berbeda dengan budaya kerja Anda sendiri. Sikap yang paling tepat adalah...",
     "options": [
       {
@@ -3339,7 +3278,6 @@
   {
     "id": 96,
     "category": "TKP",
-    "subCategory": "Pelayanan Publik",
     "text": "Anda mengetahui bahwa seorang bawahan Anda telah menggunakan waktu kerja untuk kegiatan pribadi yang tidak terkait dengan tugasnySikap yang paling tepat adalah...",
     "options": [
       {
@@ -3374,7 +3312,6 @@
   {
     "id": 97,
     "category": "TKP",
-    "subCategory": "Jejaring Kerja",
     "text": "Tahun ini tim anda terpilih menjadi tim terbaik, sebagai wujud syukur yang akan anda lakukan adalah...",
     "options": [
       {
@@ -3409,7 +3346,6 @@
   {
     "id": 98,
     "category": "TKP",
-    "subCategory": "Sosial Budaya",
     "text": "Seorang pelanggan mengeluh tentang layanan yang diterimanya saat ini dibandingkan dengan layanan sebelumnya yang lebih baik. Bagaimana Anda merespon?",
     "options": [
       {
@@ -3444,7 +3380,6 @@
   {
     "id": 99,
     "category": "TKP",
-    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Anda mengetahui bahwa ada perilaku tidak etis yang dilakukan oleh atasan langsung AndBagaimana Anda menangani situasi ini?",
     "options": [
       {
@@ -3479,7 +3414,6 @@
   {
     "id": 100,
     "category": "TKP",
-    "subCategory": "Profesionalisme",
     "text": "C, D, D ,E, E, F, . . . .",
     "options": [
       {
@@ -3514,7 +3448,6 @@
   {
     "id": 101,
     "category": "TKP",
-    "subCategory": "Anti Radikalisme",
     "text": "Ketika tim Anda mengalami kegagalan, apa yang Anda lakukan sebagai pemimpin?",
     "options": [
       {
@@ -3549,7 +3482,6 @@
   {
     "id": 102,
     "category": "TKP",
-    "subCategory": "Pelayanan Publik",
     "text": "Bagaimana Anda merespon jika rekan kerja Anda mendapatkan beban kerja yang tidak seimbang?",
     "options": [
       {
@@ -3584,7 +3516,6 @@
   {
     "id": 103,
     "category": "TKP",
-    "subCategory": "Jejaring Kerja",
     "text": "Perlindungan HAM dalam konteks masyarakat meliputi...",
     "options": [
       {
@@ -3619,7 +3550,6 @@
   {
     "id": 104,
     "category": "TKP",
-    "subCategory": "Sosial Budaya",
     "text": "Anda berada dalam tim proyek yang tengah mengalami kendala besar. Sikap yang paling tepat adalah...",
     "options": [
       {
@@ -3654,7 +3584,6 @@
   {
     "id": 105,
     "category": "TKP",
-    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Apakah Anda menginformasikan tentang perubahan strategi kepada tim Anda?",
     "options": [
       {
@@ -3689,7 +3618,6 @@
   {
     "id": 106,
     "category": "TKP",
-    "subCategory": "Profesionalisme",
     "text": "Saat bekerja di bawah tekanan yang tinggi, sikap Anda cenderung untuk:",
     "options": [
       {
@@ -3724,7 +3652,6 @@
   {
     "id": 107,
     "category": "TKP",
-    "subCategory": "Anti Radikalisme",
     "text": "Anda bekerja di sebuah proyek besar dan mendapatkan informasi bahwa salah satu vendor menawarkan komisi kepada Anda untuk memilih produk merekSikap yang paling tepat adalah...",
     "options": [
       {
@@ -3759,7 +3686,6 @@
   {
     "id": 108,
     "category": "TKP",
-    "subCategory": "Pelayanan Publik",
     "text": "Anda adalah seorang anggota unit biasa. Saat ini unit anda dihadapkan pada situasi rumit yang membutuhkan pengambilan keputusan saat ini juga dari pimpinan unit, padahal pimpinan unit baru tiba di kantor 4 jam lagi. Sikap anda adalah....",
     "options": [
       {
@@ -3794,7 +3720,6 @@
   {
     "id": 109,
     "category": "TKP",
-    "subCategory": "Jejaring Kerja",
     "text": "Saat bekerja dalam tim internasional, terjadi ketegangan karena perbedaan nilai budaya yang mendasar. Bagaimana Anda mengelola ketegangan ini?",
     "options": [
       {
@@ -3829,7 +3754,6 @@
   {
     "id": 110,
     "category": "TKP",
-    "subCategory": "Sosial Budaya",
     "text": "Anda menghadapi kritik keras atas pekerjaan Anda dari atasan. Bagaimana Anda meresponnya?",
     "options": [
       {

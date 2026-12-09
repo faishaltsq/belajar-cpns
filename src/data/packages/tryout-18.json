@@ -261,6 +261,7 @@
   {
     "id": 8,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Struktur NKRI terbagi menjadi sejumlah provinsi yang membawahi kabupaten beserta kota, dengan tata kelola pemerintahan yang diatur tersendiri lewat regulasi perundang-undangan. Ketentuan tersebut diatur dalam UUD 1945...",
     "image": null,
     "options": [
@@ -335,6 +336,7 @@
   {
     "id": 10,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Struktur sistematika UUD NRI Tahun 1945 pascaperubahan keempat ditandai oleh...",
     "image": null,
     "options": [
@@ -446,6 +448,7 @@
   {
     "id": 13,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Implikasi perubahan yuridis pada amandemen ke-... menetapkan bahwa bagian ... secara resmi dicabut statusnya dari struktur naskah UUD 1945.",
     "image": null,
     "options": [
@@ -520,6 +523,7 @@
   {
     "id": 15,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan ketentuan yuridis Pasal 1 ayat (1) UUD 1945, bangun susunan negara Indonesia ialah kesatuan dengan bentuk...",
     "image": null,
     "options": [
@@ -631,6 +635,7 @@
   {
     "id": 18,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Pengibaran bendera Merah Putih secara resmi berdampingan dengan panji Perserikatan Bangsa-Bangsa di Irian Barat pada pengujung Desember 1962 merupakan wujud implementasi dari...",
     "image": null,
     "options": [
@@ -705,6 +710,7 @@
   {
     "id": 20,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Di bawah ini yang tergolong sebagai undang-undang operasional turunan dari mandat langsung UUD 1945 adalah...",
     "image": null,
     "options": [
@@ -853,6 +859,7 @@
   {
     "id": 24,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Penerapan nilai-nilai Bhinneka Tunggal Ika menuntut pemahaman terhadap pilar-pilar dasarnya. Yang bukan termasuk prinsip penopang semboyan tersebut adalah...",
     "image": null,
     "options": [
@@ -1038,6 +1045,7 @@
   {
     "id": 29,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Manifestasi demokrasi ekonomi Indonesia ditandai dengan berbagai prinsip positif, kecuali...",
     "image": null,
     "options": [
@@ -1112,6 +1120,7 @@
   {
     "id": 31,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Padanan kata yang tepat untuk CUAK adalah ....",
     "image": null,
     "options": [
@@ -1149,6 +1158,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah sanggar seni mencatat ada 46 peserta yang berpartisipasi dalam ajang perlombaan. Sebanyak 23 peserta mengikuti kompetisi membaca puisi, sedangkan 12 peserta terdaftar pada kompetisi membaca puisi sekaligus menulis cerita pendek. Jika setiap peserta memilih sekurang-kurangnya satu cabang perlombaan, berapakah total peserta yang mengikuti kompetisi menulis cerita pendek?",
     "image": null,
     "options": [
@@ -1186,6 +1196,7 @@
   {
     "id": 33,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "BUKU : PERPUSTAKAAN = LUKISAN : .....",
     "image": null,
     "options": [
@@ -1223,6 +1234,7 @@
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan dua alfabet yang tepat guna melengkapi deret berikut: F, E, D, L, K, J, …, …, G.",
     "image": null,
     "options": [
@@ -1297,6 +1309,7 @@
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Nilai pengganti titik-titik pada barisan 13, 6, 6, 15, 12, 18, ..., ..., ..., 19, 48 adalah ....",
     "image": null,
     "options": [
@@ -1334,6 +1347,7 @@
   {
     "id": 37,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "AUTENTIK ><",
     "image": null,
     "options": [
@@ -1371,6 +1385,7 @@
   {
     "id": 38,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Perhatikan barisan bilangan: 3, 4, 5, 9, 16, 25, …, …, …, … Nilai empat suku berikutnya adalah ....",
     "image": null,
     "options": [
@@ -1408,6 +1423,7 @@
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tiga suku berikutnya untuk melengkapi barisan bilangan 116, 94, 108, 86, 96, 74, ..., ..., ... adalah ....",
     "image": null,
     "options": [
@@ -1482,6 +1498,7 @@
   {
     "id": 41,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Dua huruf pengganti titik-titik pada barisan H, K, J, L, O, ..., ..., S, R berturut-turut adalah ....",
     "image": null,
     "options": [
@@ -1630,6 +1647,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Temukan nilai tiga angka paling awal dari deret terbuka berikut: …, …, …, 30, 21, 90, 26, 270, 31.",
     "image": null,
     "options": [
@@ -1704,6 +1722,7 @@
   {
     "id": 47,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Pembangunan sarana jembatan diagendakan selesai dalam kurun waktu 40 hari dengan dukungan 24 orang tukang. Memasuki hari ke-10, aktivitas konstruksi terpaksa terhenti sepanjang 6 hari akibat kendala cuaca. Bila kecepatan tiap pekerja konstan dan proyek ditargetkan tuntas sesuai rencana semula, kebutuhan tenaga kerja ekstra adalah ....",
     "image": null,
     "options": [
@@ -1778,6 +1797,7 @@
   {
     "id": 49,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Lawan kata yang sepadan untuk QUASI adalah ....",
     "image": null,
     "options": [
@@ -1815,6 +1835,7 @@
   {
     "id": 50,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Empat bilangan berikutnya untuk melengkapi susunan deret 9, 85, 14, 79, 21, 71, ..., ..., ..., ... adalah ....",
     "image": null,
     "options": [
@@ -1852,6 +1873,7 @@
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim yang paling tepat untuk kata LECO adalah ....",
     "image": null,
     "options": [
@@ -1926,6 +1948,7 @@
   {
     "id": 53,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Angka yang tepat untuk mengisi titik-titik pada seri: 60, 9, 51, 27, 42, …, …, …, … secara berurutan adalah ....",
     "image": null,
     "options": [
@@ -1963,6 +1986,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Isian yang tepat untuk melengkapi deret I, J, J, N, O, O, ..., ..., T adalah ....",
     "image": null,
     "options": [
@@ -2000,6 +2024,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Pedagang kulakan gandum sebanyak 40 kg dengan total biaya Rp340.000,00. Seluruh gandum hendak dijual dengan target profit 12%. Berapakah ketetapan harga jual setiap kilogram gandum tersebut?",
     "image": null,
     "options": [
@@ -2037,6 +2062,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "MIE : TERIGU = .... : .....",
     "image": null,
     "options": [
@@ -2074,6 +2100,7 @@
   {
     "id": 57,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Seorang pedagang kulakan satu buah melon seharga Rp30.000,00. Ia menjualnya kembali dan menginginkan persentase keuntungan sebesar 30%. Harga jual melon tersebut adalah ….",
     "image": null,
     "options": [
@@ -2111,6 +2138,7 @@
   {
     "id": 58,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "PAMUNGKAS ><",
     "image": null,
     "options": [
@@ -2148,6 +2176,7 @@
   {
     "id": 59,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah toko alat tulis membeli 4 lusin buku bergaris dengan harga Rp36.000,00 per lusin. Jika pemilik toko menginginkan laba bersih sebesar Rp48.000,00 dari penjualan seluruh buku, harga jual tiap satuan buku adalah ….",
     "image": null,
     "options": [
@@ -2222,6 +2251,7 @@
   {
     "id": 61,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata ZOOLOGI adalah ...",
     "image": null,
     "options": [
@@ -2259,6 +2289,7 @@
   {
     "id": 62,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Rudi menyimpan uang Rp650,00 setiap hari. Saldo tabungan Rudi saat ini Rp12.500,00. Jumlah uang tabungan Rudi setelah menabung rutin selama 13 hari ke depan adalah ….",
     "image": null,
     "options": [
@@ -2296,6 +2327,7 @@
   {
     "id": 63,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan dua huruf yang tepat untuk melengkapi barisan berikut:\nJ, K, L, M, Q, P, O, ..., ..., T, S, R",
     "image": null,
     "options": [
@@ -2333,6 +2365,7 @@
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari 'ANGGARA' adalah ...",
     "image": null,
     "options": [
@@ -2370,6 +2403,7 @@
   {
     "id": 65,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "ENTITAS =",
     "image": null,
     "options": [
@@ -2555,6 +2589,7 @@
   {
     "id": 70,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Manajemen memutuskan merotasi pimpinan unit kerja Anda demi pembaruan struktur, padahal relasi profesional Anda dengannya sudah sangat lekat. Respons Anda...",
     "image": null,
     "options": [
@@ -2962,6 +2997,7 @@
   {
     "id": 81,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Tenggat pengumpulan draf laporan akhir yang sedang Anda susun adalah esok hari. Saat Anda berfokus menyelesaikan tugas tersebut, seorang kawan akrab menghampiri dengan raut murung guna berkeluh kesah. Tindakan Anda adalah...",
     "image": null,
     "options": [
@@ -3221,6 +3257,7 @@
   {
     "id": 88,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Unit kerja saya sukses meraih gelar juara pada turnamen internal instansi berkat kerja keras kolektif. Strategi paling tepat untuk menjaga status juara tersebut ke depan adalah...",
     "image": null,
     "options": [

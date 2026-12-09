@@ -113,6 +113,7 @@
   {
     "id": 4,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Pergerakan kebangsaan tidak hanya digerakkan oleh partai politik, melainkan turut melibatkan pelajar dan kaum muda yang menyatukan diri dalam wadah...",
     "image": null,
     "options": [
@@ -150,6 +151,7 @@
   {
     "id": 5,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan amanat UUD 1945, wewenang presiden untuk memberikan amnesti dan abolisi, menyatakan perang, serta mengangkat dan menerima duta wajib memperoleh persetujuan dari...",
     "image": null,
     "options": [
@@ -261,6 +263,7 @@
   {
     "id": 8,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Perhatikan kalimat berikut: \"Prof.DR.Muhammad Nuh,Menteri PendidikanNasionalmengatakan, hasilUjianNasional tahun ini belum dapatdigunakansebagaipenentu penerimaan mahasiswa baru melalui SNMPTN.\" Kalimat tersebut tidak efektif dan dapat diperbaiki melalui langkah-langkah berikut, kecuali...",
     "image": null,
     "options": [
@@ -446,6 +449,7 @@
   {
     "id": 13,
     "category": "TWK",
+    "subCategory": "Bela Negara",
     "text": "Berikut ini yang bukan merupakan lembaga peradilan di dalam lingkungan peradilan militer adalah...",
     "image": null,
     "options": [
@@ -520,6 +524,7 @@
   {
     "id": 15,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Cermati kalimat berikut: \"BelajardiLuarNegeritidakharus selalu kePerguruan Tinggi diAmerika Serikat,atau ke negara-negara di Eropa karena kualitasperguruan tinggi tidak ditentukanolehlokasitetapioleh academicperformance.\" Perbaikan ejaan yang tepat sesuai kaidah bahasa Indonesia adalah...",
     "image": null,
     "options": [
@@ -631,6 +636,7 @@
   {
     "id": 18,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Sistematika naskah UUD 1945 yang disahkan PPKI pada 18 Agustus 1945 mencakup...",
     "image": null,
     "options": [
@@ -705,6 +711,7 @@
   {
     "id": 20,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Langkah amandemen UUD 1945 pada hakikatnya menitikberatkan pada pemangkasan porsi dominasi kekuasaan pada lembaga...",
     "image": null,
     "options": [
@@ -779,6 +786,7 @@
   {
     "id": 22,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "ASEAN terbentuk atas dasar kesamaan nasib pernah mengalami penjajahan oleh bangsa Barat serta Jepang. Satu-satunya anggota ASEAN yang tidak pernah dijajah oleh kekuatan asing adalah ....",
     "image": null,
     "options": [
@@ -1001,6 +1009,7 @@
   {
     "id": 28,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Di wilayah transmigrasi, timbul potensi gesekan sosial antara penduduk asli dan pendatang akibat perbedaan adat istiadat dalam pemanfaatan ruang publik. Kepala desa membentuk forum musyawarah berkala lintas kelompok guna merumuskan kesepakatan bersama mengenai tata tertib desa. Tindakan kepala desa tersebut mencerminkan implementasi prinsip Bhinneka Tunggal Ika berupa...",
     "image": null,
     "options": [
@@ -1112,6 +1121,7 @@
   {
     "id": 31,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "DETENSI =",
     "image": null,
     "options": [
@@ -1149,6 +1159,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata NISKALA adalah ...",
     "image": null,
     "options": [
@@ -1297,6 +1308,7 @@
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua makhluk hidup akan mati. Seluruh hewan tergolong makhluk hidup. Badak adalah hewan bertanduk. Tidak semua hewan bertanduk memakan rumput.",
     "image": null,
     "options": [
@@ -1334,6 +1346,7 @@
   {
     "id": 37,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "KOMPAS : ARAH = ... : ...",
     "image": null,
     "options": [
@@ -1371,6 +1384,7 @@
   {
     "id": 38,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Delapan pohon (mangga, jambu, pepaya, delima, lemon, pisang, rasberi, dan apel) ditanam sejajar dalam dua baris, masing-masing empat pohon di sisi utara dan selatan. Lemon diapit oleh mangga dan apel serta berhadapan langsung dengan jambu. Pisang terletak di salah satu ujung baris tepat di kanan jambu. Rasberi berada di ujung baris lain dan berseberangan secara diagonal dengan mangga. Manakah pernyataan berikut yang pasti benar?",
     "image": null,
     "options": [
@@ -1408,6 +1422,7 @@
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Lengkapi bagian rumpang pada barisan angka berikut: 3, 5, 5, 7, 7, 7, ..., ..., ..., 11",
     "image": null,
     "options": [
@@ -1445,6 +1460,7 @@
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata NYALANG adalah ...",
     "image": null,
     "options": [
@@ -1519,6 +1535,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "ARKEOLOGI : PURBAKALA = METEOROLOGI : ...",
     "image": null,
     "options": [
@@ -1556,6 +1573,7 @@
   {
     "id": 43,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan dua huruf lanjutan dari pola berikut: C, F, J, F, F, J, I, F, J, ..., ..., J",
     "image": null,
     "options": [
@@ -1593,6 +1611,7 @@
   {
     "id": 44,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Tentukan hasil dari operasi hitung (88 × 88 × 88 + 37 × 37 × 37) / (88 × 88 + 37 × 37 - 88 × 37).",
     "image": null,
     "options": [
@@ -1630,6 +1649,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua seniman memiliki daya kreativitas tinggi. Sebagian ilmuwan tidak memiliki daya kreativitas.",
     "image": null,
     "options": [
@@ -1667,6 +1687,7 @@
   {
     "id": 46,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah bak air dapat diisi penuh oleh pipa A dalam 4 jam dan oleh pipa B dalam 6 jam. Pipa C dapat mengosongkan bak tersebut dalam 12 jam. Jika ketiga pipa dibuka bersamaan saat bak kosong, waktu pengisian hingga penuh adalah...",
     "image": null,
     "options": [
@@ -1704,6 +1725,7 @@
   {
     "id": 47,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Jika 0 < a < b dan a² + b² = -4ab, tentukan nilai dari (b - a) / (a + b).",
     "image": null,
     "options": [
@@ -1815,6 +1837,7 @@
   {
     "id": 50,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim dari kata GALIB adalah ...",
     "image": null,
     "options": [
@@ -1889,6 +1912,7 @@
   {
     "id": 52,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan angka berikutnya pada deret bilangan: 7869, 6758, 5647, 4536, ...",
     "image": null,
     "options": [
@@ -1963,6 +1987,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Berapakah nilai dari 66 2/3% × (0,165 : 0,22)?",
     "image": null,
     "options": [
@@ -2037,6 +2062,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "TENDENSIUS >< ...",
     "image": null,
     "options": [
@@ -2074,6 +2100,7 @@
   {
     "id": 57,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Setiap orang yang melakukan korupsi pasti dijatuhi hukuman. Sebagian pejabat terbukti melakukan tindak pidana korupsi.",
     "image": null,
     "options": [
@@ -2111,6 +2138,7 @@
   {
     "id": 58,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua peserta pelatihan yang lulus ujian sertifikasi mendapatkan promosi jabatan. Sebagian staf administrasi tidak mendapatkan promosi jabatan. Simpulan yang tepat adalah...",
     "image": null,
     "options": [
@@ -2148,6 +2176,7 @@
   {
     "id": 59,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Jika (3x - 2y) / (2x + 5y) = 3/5 dan 2x + 5y ≠ 0, maka perbandingan nilai x dan y yang tepat adalah ...",
     "image": null,
     "options": [
@@ -2185,6 +2214,7 @@
   {
     "id": 60,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "PAILIT : BANGKRUT = SYAK : ...",
     "image": null,
     "options": [
@@ -2259,6 +2289,7 @@
   {
     "id": 62,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "SEHAT : SAKIT = OTENTIK : ...",
     "image": null,
     "options": [
@@ -2333,6 +2364,7 @@
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan dua angka pengisi titik-titik pada pola berikut: 3, 2, 5, 6, 11, ..., ..., 330",
     "image": null,
     "options": [
@@ -2370,6 +2402,7 @@
   {
     "id": 65,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Jumlah uang milik Ari Rp20.000 lebih banyak daripada jumlah uang Budi ditambah tiga kali uang Carli. Total uang Ari, Budi, dan Carli adalah Rp100.000, dengan selisih uang Budi dan Carli sebesar Rp5.000. Berapakah jumlah uang milik Ari?",
     "image": null,
     "options": [
@@ -2888,6 +2921,7 @@
   {
     "id": 79,
     "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Kantor mengimplementasikan aplikasi manajemen arsip berbasis cloud baru. Beberapa pegawai senior merasa kesulitan menggunakannya dan berniat kembali memakai pencatatan manual. Sikap Anda:",
     "image": null,
     "options": [
@@ -3443,6 +3477,7 @@
   {
     "id": 94,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Anda sedang menyelesaikan laporan anggaran prioritas tinggi yang harus diserahkan ke pimpinan sore ini. Tiba-tiba seorang teman dekat meminta bantuan Anda untuk mengurus urusan non-dinas yang mendesak. Sikap Anda:",
     "image": null,
     "options": [

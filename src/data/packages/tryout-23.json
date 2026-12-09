@@ -298,6 +298,7 @@
   {
     "id": 9,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Motivasi mendasar diterimanya Indonesia sebagai anggota ke-60 Perserikatan Bangsa-Bangsa pada tahun 1950 adalah...",
     "image": null,
     "options": [
@@ -335,6 +336,7 @@
   {
     "id": 10,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Ketentuan Pasal 27 ayat (1) UUD NRI Tahun 1945 secara eksplisit menegaskan tentang...",
     "image": null,
     "options": [
@@ -557,6 +559,7 @@
   {
     "id": 16,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Implikasi ketatanegaraan pascapencabutan TAP MPR No. II/MPR/1978 terhadap eksistensi dasar negara adalah...",
     "image": null,
     "options": [
@@ -631,6 +634,7 @@
   {
     "id": 18,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Bagian Pembukaan UUD 1945 yang secara struktural terpisah tanpa ikatan kausal organis terhadap pasal-pasal batang tubuh meliputi...",
     "image": null,
     "options": [
@@ -742,6 +746,7 @@
   {
     "id": 21,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan regulasi perimbangan keuangan daerah (UU No. 33/2004 Pasal 11 ayat 2), sektor pajak yang dialokasikan ke dalam skema Dana Bagi Hasil (DBH) mencakup...",
     "image": null,
     "options": [
@@ -779,6 +784,7 @@
   {
     "id": 22,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Masa pengabdian para anggota Majelis Permusyawaratan Rakyat berlangsung sepanjang lima tahun terhitung sejak pelantikan dan berakhir secara sah ... anggota MPR terpilih periode berikutnya mengucapkan sumpah atau janji jabatan.",
     "image": null,
     "options": [
@@ -853,6 +859,7 @@
   {
     "id": 24,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Prinsip kemajemukan dan multikulturalisme dalam semboyan Bhinneka Tunggal Ika mempromosikan nilai-nilai berikut, kecuali...",
     "image": null,
     "options": [
@@ -927,6 +934,7 @@
   {
     "id": 26,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pengejawantahan nilai yang selaras dengan amanat sila keempat Pancasila tecermin melalui sikap...",
     "image": null,
     "options": [
@@ -1001,6 +1009,7 @@
   {
     "id": 28,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan regulasi konstitusi hasil amendemen, penentuan keterwakilan anggota dewan legislatif daerah (DPRD) di tingkat provinsi, kabupaten, maupun kota ditetapkan melalui jalur...",
     "image": null,
     "options": [
@@ -1149,6 +1158,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Angka yang memenuhi titik-titik pada deret 13, 4, 18, 12, 23, 36, ..., ..., ..., 324 berturut-turut adalah ....",
     "image": null,
     "options": [
@@ -1186,6 +1196,7 @@
   {
     "id": 33,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Lawan kata 'HUTANG' adalah ...",
     "image": null,
     "options": [
@@ -1223,6 +1234,7 @@
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Karakteristik bidang KONKAF bersinonim dengan kondisi ....",
     "image": null,
     "options": [
@@ -1297,6 +1309,7 @@
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Dua huruf yang melengkapi urutan C, D, H, G, K, …, P, … adalah ....",
     "image": null,
     "options": [
@@ -1408,6 +1421,7 @@
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Pak Budi kulakan 3 kodi kaus oblong seharga Rp2.100.000,00. Seluruh kaus tersebut dipasarkan kembali secara grosir dengan harga Rp500.000,00 per lusin. Hasil transaksi penjualan Pak Budi adalah ….",
     "image": null,
     "options": [
@@ -1445,6 +1459,7 @@
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Lawan kata yang tepat untuk 'RIVAL' adalah ...",
     "image": null,
     "options": [
@@ -1519,6 +1534,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "BERKAS : MAP = EMAS : .....",
     "image": null,
     "options": [
@@ -1593,6 +1609,7 @@
   {
     "id": 44,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Dina mendapatkan upah bulanan sebesar Rp4.000.000,00. Dina memutuskan mengalokasikan zakat profesi sebesar 2,5% langsung dari total penerimaan tersebut. Besaran nominal penghasilan bersih yang tersisa untuk Dina adalah ....",
     "image": null,
     "options": [
@@ -1667,6 +1684,7 @@
   {
     "id": 46,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tiga angka yang tepat untuk mengisi bagian rumpang pada pola 28, 30, 47, 25, 33, 50, ..., ..., ..., 19, 39 adalah ....",
     "image": null,
     "options": [
@@ -1704,6 +1722,7 @@
   {
     "id": 47,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Huruf yang paling tepat untuk melengkapi barisan C, G, K, O, …, W adalah ….",
     "image": null,
     "options": [
@@ -1741,6 +1760,7 @@
   {
     "id": 48,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Kelanjutan yang logis untuk barisan angka 3, 5, 9, 17, 33, …, …, … adalah …",
     "image": null,
     "options": [
@@ -1815,6 +1835,7 @@
   {
     "id": 50,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata TAMBUN adalah ...",
     "image": null,
     "options": [
@@ -1926,6 +1947,7 @@
   {
     "id": 53,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Nilai pengganti titik-titik pada barisan bilangan 80, 78, 74, 68, 60, …, …, … adalah …",
     "image": null,
     "options": [
@@ -1963,6 +1985,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Nilai tiga suku berikutnya pada barisan 16, 18, 21, 25, ..., ..., ... adalah ...",
     "image": null,
     "options": [
@@ -2000,6 +2023,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "ANGGUN ><",
     "image": null,
     "options": [
@@ -2037,6 +2061,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata KONFIRMASI adalah ...",
     "image": null,
     "options": [
@@ -2111,6 +2136,7 @@
   {
     "id": 58,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Kelanjutan dari seri abjad J, M, P, S, … adalah ….",
     "image": null,
     "options": [
@@ -2148,6 +2174,7 @@
   {
     "id": 59,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Angka yang tepat untuk mengisi tiga titik pada deret 5, 13, 15, 26, 45, 52, ..., ..., ... adalah ...",
     "image": null,
     "options": [
@@ -2222,6 +2249,7 @@
   {
     "id": 61,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "SEPATU : TALI = JENDELA : .....",
     "image": null,
     "options": [
@@ -2333,6 +2361,7 @@
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Pak Dani mengulak 40 kg buah sawo seharga Rp360.000,00. Dari stok tersebut, 25 kg berhasil dilepas dengan tarif Rp10.000,00 per kg, dan sisanya laku seharga Rp9.000,00 per kg. Nilai keuntungan yang dihimpun Pak Dani adalah ....",
     "image": null,
     "options": [
@@ -2555,6 +2584,7 @@
   {
     "id": 70,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Seorang warga lansia bingung mengisi formulir pelayanan digital mandiri di gerai pelayanan instansi Anda. Sikap Anda:",
     "image": null,
     "options": [
@@ -2925,6 +2955,7 @@
   {
     "id": 80,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Sebagai ketua tim proyek baru, dua anggota tim Anda berselisih paham mengenai metode eksekusi pekerjaan. Sikap Anda:",
     "image": null,
     "options": [
@@ -2962,6 +2993,7 @@
   {
     "id": 81,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Seorang pemohon izin meluapkan kemarahan di ruang tunggu karena sistem antrean elektronik salah mencetak nomor. Sikap Anda:",
     "image": null,
     "options": [
@@ -3221,6 +3253,7 @@
   {
     "id": 88,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Saat menghadiri forum koordinasi lintas kementerian, Anda bertemu pejabat dari instansi yang program kerjanya berhubungan erat dengan unit Anda. Sikap Anda:",
     "image": null,
     "options": [
@@ -3443,6 +3476,7 @@
   {
     "id": 94,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Vendor rekanan proyek pengadaan memberikan parsel mewah ke rumah Anda menjelang hari raya. Sikap Anda:",
     "image": null,
     "options": [
@@ -3702,6 +3736,7 @@
   {
     "id": 101,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Waktu istirahat siang tersisa 5 menit ketika seorang warga datang tergesa-gesa membutuhkan surat keterangan darurat medis. Sikap Anda:",
     "image": null,
     "options": [
@@ -3887,6 +3922,7 @@
   {
     "id": 106,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Saat menghadiri forum koordinasi lintas kementerian, Anda bertemu pejabat dari instansi yang program kerjanya berhubungan erat dengan unit Anda. Sikap Anda:",
     "image": null,
     "options": [

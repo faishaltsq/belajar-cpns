@@ -39,6 +39,7 @@
   {
     "id": 2,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Nilai luhur utama yang menjadi inti penegasan pada sila kelima Pancasila adalah...",
     "image": null,
     "options": [
@@ -261,6 +262,7 @@
   {
     "id": 8,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan kerangka yuridis UUDS 1950, sistem pemerintahan yang diterapkan di Indonesia adalah...",
     "image": null,
     "options": [
@@ -372,6 +374,7 @@
   {
     "id": 11,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Hakikat utama yang melandasi prinsip sila kedua Pancasila tercermin melalui...",
     "image": null,
     "options": [
@@ -483,6 +486,7 @@
   {
     "id": 14,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Perhatikan rumusan dasar negara berikut!\n(1) Peri Kebangsaan\n(2) Peri Kemanusiaan\n(3) Peri Ketuhanan\n(4) Peri Kerakyatan\n(5) Kesejahteraan Rakyat\n\nGagasan dasar negara tersebut dirumuskan oleh....",
     "image": null,
     "options": [
@@ -520,6 +524,7 @@
   {
     "id": 15,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Perhatikan kalimat terakhir paragraf pertama: 'Motif yang ditorehkan pada selembar kain batik selalu terkandung makna yang tersembunyi di dalamnya.' Perbaikan kalimat tersebut agar menjadi kalimat efektif dan baku adalah ....",
     "image": null,
     "options": [
@@ -557,6 +562,7 @@
   {
     "id": 16,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Lembaga tinggi negara yang memegang mandat fungsional dalam mengawasi jalannya undang-undang terkait otonomi daerah sebagaimana diatur pada ketentuan Pasal 22D Ayat (3) adalah...",
     "image": null,
     "options": [
@@ -594,6 +600,7 @@
   {
     "id": 17,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Keputusan Indonesia untuk menarik diri dari keanggotaan Perserikatan Bangsa-Bangsa (PBB) terjadi pada masa pemerintahan Presiden ...",
     "image": null,
     "options": [
@@ -853,6 +860,7 @@
   {
     "id": 24,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Agar membentuk paragraf yang padu dan utuh, kalimat penutup yang paling tepat untuk mengakhiri paragraf ketiga teks batik tersebut adalah ....",
     "image": null,
     "options": [
@@ -927,6 +935,7 @@
   {
     "id": 26,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Gagasan pokok yang mendasari paragraf kedua teks di atas adalah ....",
     "image": null,
     "options": [
@@ -964,6 +973,7 @@
   {
     "id": 27,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Penerbitan Dekret Presiden 5 Juli 1959 mengawali era Demokrasi Terpimpin yang diwarnai sejumlah pembangkangan terhadap konstitusi. Kebijakan berikut yang tidak tergolong penyimpangan atas UUD 1945 adalah...",
     "image": null,
     "options": [
@@ -1001,6 +1011,7 @@
   {
     "id": 28,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Salah satu poin penting dalam Dekret Presiden yang diumumkan oleh Presiden Soekarno pada 5 Juli 1959 adalah pembubaran lembaga ...",
     "image": null,
     "options": [
@@ -1038,6 +1049,7 @@
   {
     "id": 29,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Arah kebijakan luar negeri Indonesia berlandaskan pada prinsip bebas dan aktif. Konsep ini pertama kali dirumuskan oleh...",
     "image": null,
     "options": [
@@ -1149,6 +1161,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim kata TANGSI adalah ...",
     "image": null,
     "options": [
@@ -1186,6 +1199,7 @@
   {
     "id": 33,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Apabila 41x - 164y = -123, berapakah nilai dari 12y - 3x?",
     "image": null,
     "options": [
@@ -1260,6 +1274,7 @@
   {
     "id": 35,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "KILOGRAM : MASSA = ... : ...",
     "image": null,
     "options": [
@@ -1334,6 +1349,7 @@
   {
     "id": 37,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Berapakah hasil dari 6/7 dari 87,5%?",
     "image": null,
     "options": [
@@ -1371,6 +1387,7 @@
   {
     "id": 38,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Kelanjutan pola kombinasi 9D, 8E, 7F, 6G, 5H, ..., ... adalah...",
     "image": null,
     "options": [
@@ -1445,6 +1462,7 @@
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim dari kata HIPOKRIT adalah ...",
     "image": null,
     "options": [
@@ -1519,6 +1537,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "2, 6, 12, 20, 30, ...",
     "image": null,
     "options": [
@@ -1593,6 +1612,7 @@
   {
     "id": 44,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Diketahui X = 3,113 + 4,771 + 5,939 dan Y = 13,923. Hubungan yang tepat antara X dan Y adalah ....",
     "image": null,
     "options": [
@@ -1630,6 +1650,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua analis data menguasai SQL. Sebagian analis data menguasai Python. Kesimpulan yang sah adalah ...",
     "image": null,
     "options": [
@@ -1667,6 +1688,7 @@
   {
     "id": 46,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "MARS : JUPITER = ARES : ...",
     "image": null,
     "options": [
@@ -1704,6 +1726,7 @@
   {
     "id": 47,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata EPILOG adalah ...",
     "image": null,
     "options": [
@@ -1741,6 +1764,7 @@
   {
     "id": 48,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "KILOGRAM : MASSA = ... : ...",
     "image": null,
     "options": [
@@ -1815,6 +1839,7 @@
   {
     "id": 50,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata INFERIOR adalah ...",
     "image": null,
     "options": [
@@ -1852,6 +1877,7 @@
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Proyek selesai dalam 20 hari oleh 12 pekerja. Setelah 5 hari bekerja, proyek terhenti 3 hari. Berapa tambahan pekerja agar proyek selesai tepat waktu?",
     "image": null,
     "options": [
@@ -1889,6 +1915,7 @@
   {
     "id": 52,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Seluruh mahasiswa diwajibkan mengikuti tes IQ. Sebagian calon mahasiswa perempuan mengikuti tes EQ.",
     "image": null,
     "options": [
@@ -1926,6 +1953,7 @@
   {
     "id": 53,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "2, 6, 12, 20, 30, ...",
     "image": null,
     "options": [
@@ -1963,6 +1991,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "Dangdut : ... = Drama : ...",
     "image": null,
     "options": [
@@ -2000,6 +2029,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim dari kata ALEGORI adalah ...",
     "image": null,
     "options": [
@@ -2074,6 +2104,7 @@
   {
     "id": 57,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Nilai berikutnya pada barisan angka 1664, 832, 416, 208, ... adalah...",
     "image": null,
     "options": [
@@ -2111,6 +2142,7 @@
   {
     "id": 58,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim kata TANGSI adalah ...",
     "image": null,
     "options": [
@@ -2148,6 +2180,7 @@
   {
     "id": 59,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua analis data menguasai SQL. Sebagian analis data menguasai Python. Kesimpulan yang sah adalah ...",
     "image": null,
     "options": [
@@ -2185,6 +2218,7 @@
   {
     "id": 60,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Kelanjutan dari deret huruf B, C, A, D, E, B, F, G, C, ... adalah...",
     "image": null,
     "options": [
@@ -2259,6 +2293,7 @@
   {
     "id": 62,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tiga bilangan penerus barisan 1, 1, 2, 3, 5, 8, 13, ... adalah...",
     "image": null,
     "options": [
@@ -2370,6 +2405,7 @@
   {
     "id": 65,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Seluruh peserta ujian dilarang membawa kalkulator. Sebagian peserta ujian memakai jam tangan.",
     "image": null,
     "options": [
@@ -2814,6 +2850,7 @@
   {
     "id": 77,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Saat melihat tim kerja lain memperoleh beban tugas yang jauh lebih banyak daripada tim Anda, reaksi Anda adalah...",
     "image": null,
     "options": [
@@ -3554,6 +3591,7 @@
   {
     "id": 97,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Anda ditugaskan menyelesaikan laporan strategis dengan tenggat waktu hari ini pukul 17.00. Pukul 15.00, sistem penyimpanan cloud kantor mengalami gangguan teknis mendadak dan draf terbaru belum tersinkronisasi. Tindakan Anda:",
     "image": null,
     "options": [
@@ -3702,6 +3740,7 @@
   {
     "id": 101,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Antrean loket pelayanan kantor Anda sangat padat. Seorang lansia datang dengan kebingungan terkait prosedur verifikasi dokumen berbasis aplikasi mandiri dan tampak kelelahan berdiri. Sikap Anda:",
     "image": null,
     "options": [
@@ -4035,6 +4074,7 @@
   {
     "id": 110,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Anda ditugaskan menyelesaikan laporan strategis dengan tenggat waktu hari ini pukul 17.00. Pukul 15.00, sistem penyimpanan cloud kantor mengalami gangguan teknis mendadak dan draf terbaru belum tersinkronisasi. Tindakan Anda:",
     "image": null,
     "options": [

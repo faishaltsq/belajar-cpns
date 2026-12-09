@@ -2,6 +2,7 @@
   {
     "id": 1,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan ketentuan UUD 1945 pasca-amendemen, wewenang yang sah dimiliki oleh MPR adalah...",
     "image": null,
     "options": [
@@ -150,6 +151,7 @@
   {
     "id": 5,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "... Salah satu jenis penyakit kulit adalah jerawat atau Acne vulgaris. Hampir setiap individu pernah mengalaminya. Acne vulgaris merupakan inflamasi folikel sebasea yang lazim dialami para remaja dan umumnya dapat pulih dengan sendirinya. Kalimat yang paling tepat guna melengkapi rintisan paragraf tersebut adalah...",
     "image": null,
     "options": [
@@ -187,6 +189,7 @@
   {
     "id": 6,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Penyelenggaraan pembangunan nasional yang menjadikan nilai-nilai Pancasila sebagai acuan dan tolok ukur merupakan pengertian dari...",
     "image": null,
     "options": [
@@ -372,6 +375,7 @@
   {
     "id": 11,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Baru-baruinisebuahlembaga daripada surveipendidikan tinggidiseluruh duniatidakberapalamainitelah mengeluarkan daftarperingkattentang perguruan tinggi yang berkualitas di seluruh dunia. Format perbaikan kalimat tersebut agar menjadi kalimat efektif adalah...",
     "image": null,
     "options": [
@@ -409,6 +413,7 @@
   {
     "id": 12,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Perhatikan data bibliografi berikut:\n1. Judul: Horizon Manusia | Penulis: Yusuf Anas | Tahun: 2006\n2. Judul: Kalimat Efektif | Penulis: Ida Bagus Putrayasa | Tahun: 2007\n3. Judul: Retorika Modern | Penulis: Jalaludin Rakhmat | Tahun: 2006\nTata cara penulisan daftar pustaka yang sesuai standar adalah...",
     "image": null,
     "options": [
@@ -964,6 +969,7 @@
   {
     "id": 27,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pancasila difungsikan sebagai penuntun arah dan pedoman hidup dalam kehidupan berbangsa serta bernegara. Hal ini menunjukkan peran Pancasila sebagai...",
     "image": null,
     "options": [
@@ -1038,6 +1044,7 @@
   {
     "id": 29,
     "category": "TWK",
+    "subCategory": "Integritas",
     "text": "Lembaga negara independen yang dibentuk untuk menjamin integritas peradilan agar bebas dari intervensi kekuasaan maupun pihak lain adalah....",
     "image": null,
     "options": [
@@ -1149,6 +1156,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Lawan kata (antonim) dari kata ANTONIM adalah ...",
     "image": null,
     "options": [
@@ -1186,6 +1194,7 @@
   {
     "id": 33,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan dua angka lanjutan pada deret bilangan berikut:\n17, 18, 19, 36, 21, ..., ..., 144",
     "image": null,
     "options": [
@@ -1223,6 +1232,7 @@
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Nilai yang tepat untuk mengisi bagian rumpang pada deret 2475, 2463, 2451, 2439, ..., ..., 2403 adalah ...",
     "image": null,
     "options": [
@@ -1260,6 +1270,7 @@
   {
     "id": 35,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata ESOTERIK adalah...",
     "image": null,
     "options": [
@@ -1334,6 +1345,7 @@
   {
     "id": 37,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Lima tahun mendatang, usia adik setara dengan 3/4 usia kakak. Jika tiga tahun lalu usia adik adalah 1/2 usia kakak, berapa tahun usia adik saat ini?",
     "image": null,
     "options": [
@@ -1408,6 +1420,7 @@
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Berapakah hasil dari 3 gros + 13 lusin + 23 kodi + 330 buah?",
     "image": null,
     "options": [
@@ -1445,6 +1458,7 @@
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "KUMAN : ANTISEPTIK = RUSA : ...",
     "image": null,
     "options": [
@@ -1482,6 +1496,7 @@
   {
     "id": 41,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Jika 3x / 6 = 6y, tentukan nilai dari (3x - y) / y!",
     "image": null,
     "options": [
@@ -1519,6 +1534,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "MEMBAL =",
     "image": null,
     "options": [
@@ -1593,6 +1609,7 @@
   {
     "id": 44,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim dari kata MEMBRAN adalah ...",
     "image": null,
     "options": [
@@ -1630,6 +1647,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Lawan kata (antonim) dari kata TENTATIF adalah ...",
     "image": null,
     "options": [
@@ -1667,6 +1685,7 @@
   {
     "id": 46,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Angka yang tepat untuk melengkapi deret 2, 5, 14, 41, 122, ..., ... adalah ...",
     "image": null,
     "options": [
@@ -1741,6 +1760,7 @@
   {
     "id": 48,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "3, 5, 9, 17, 33, ...",
     "image": null,
     "options": [
@@ -1778,6 +1798,7 @@
   {
     "id": 49,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Kelanjutan susunan huruf dari barisan DEE, EFD, FGC, GHB, ... adalah ...",
     "image": null,
     "options": [
@@ -1815,6 +1836,7 @@
   {
     "id": 50,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Sejumlah dokter tergabung dalam tim sepak bola. Tidak ada satu pun pemain sepak bola yang menjadi atlet tenis.",
     "image": null,
     "options": [
@@ -1852,6 +1874,7 @@
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua insinyur menguasai matematika dasar. Beberapa pekerja proyek bukan insinyur. Simpulan yang tepat adalah...",
     "image": null,
     "options": [
@@ -1889,6 +1912,7 @@
   {
     "id": 52,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "ANGIN : KIPAS = ... : DINAMO",
     "image": null,
     "options": [
@@ -2000,6 +2024,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Ingkaran dari pernyataan \"Jika ada Ujian Semester, maka seluruh mahasiswa belajar dengan rajin\" adalah ...",
     "image": null,
     "options": [
@@ -2111,6 +2136,7 @@
   {
     "id": 58,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Petunjuk relasi posisi: A # B berarti B berada 1 meter di kanan A; A $ B berarti B berada 1 meter di utara A; A * B berarti B berada 1 meter di kiri A; A @ B berarti B berada 1 meter di selatan A. Setiap orang pertama menghadap utara. Apabila berlaku formasi M # N $ T, di manakah arah posisi T relatif terhadap M?",
     "image": null,
     "options": [
@@ -2148,6 +2174,7 @@
   {
     "id": 59,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Andi memiliki persediaan 48 karung gula dengan bobot seragam. Sebanyak 3/8 bagian dikirim ke Toko Cibinong dan 2/5 bagian dikirim ke Toko Cimahi. Bila sisa persediaan gula adalah 1.728 kg, berapa bobot tiap karung pada awalnya?",
     "image": null,
     "options": [
@@ -2185,6 +2212,7 @@
   {
     "id": 60,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "BODOH : ILMU = PENGANGGURAN : ...",
     "image": null,
     "options": [
@@ -2222,6 +2250,7 @@
   {
     "id": 61,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Jika diketahui nilai a = 7, b = 5, dan c = (2a - b) / ab, maka berapakah nilai dari abc?",
     "image": null,
     "options": [
@@ -2333,6 +2362,7 @@
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "PISAU : JURU MASAK = TIMBANGAN : ...",
     "image": null,
     "options": [
@@ -2555,6 +2585,7 @@
   {
     "id": 70,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Tepat pada jam operasional kantor berakhir, seorang warga lansia datang terengah-engah dari wilayah pelosok untuk mengurus dokumen berobat darurat keluarganya. Respon Anda...",
     "image": null,
     "options": [
@@ -2592,6 +2623,7 @@
   {
     "id": 71,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Sebagai ketua tim, Anda menghadapi dua anggota yang berselisih paham mengenai metode kerja hingga menolak berkoordinasi dan menyebabkan target tim tertunda. Anda akan...",
     "image": null,
     "options": [
@@ -2703,6 +2735,7 @@
   {
     "id": 74,
     "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Instansi Anda beralih penuh ke sistem kerja digital baru. Mayoritas pegawai senior mengeluh kesulitan operasional dan meminta kembali ke sistem manual. Sebagai staf yang menguasai teknologi, Anda...",
     "image": null,
     "options": [
@@ -2777,6 +2810,7 @@
   {
     "id": 76,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Rekan kerja satu tim mendadak cuti sakit saat tenggat proyek strategis tinggal tiga hari. Pimpinan menugaskan Anda menyelesaikan bagian krusial rekan tersebut, sementara pekerjaan Anda sendiri belum tuntas. Sikap Anda...",
     "image": null,
     "options": [
@@ -3924,6 +3958,7 @@
   {
     "id": 107,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Seorang rekanan penyedia jasa pengadaan barang memberikan amplop uang tunai sebagai 'ucapan terima kasih' setelah kontrak kerja sama resmi ditandatangani. Tindakan Anda...",
     "image": null,
     "options": [

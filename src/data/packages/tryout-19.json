@@ -2,6 +2,7 @@
   {
     "id": 1,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pengejawantahan Pancasila pada tataran subjektif dalam konteks kehidupan bermasyarakat dan bernegara mengandung arti...",
     "image": null,
     "options": [
@@ -76,6 +77,7 @@
   {
     "id": 3,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Ketetapan MPR mengenai Pedoman Penghayatan dan Pengamalan Pancasila (Ekaprasetya Pancakarsa) disahkan pada...",
     "image": null,
     "options": [
@@ -298,6 +300,7 @@
   {
     "id": 9,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Di tengah gencarnya perlawanan gerilya di berbagai daerah, jalur diplomasi terus diupayakan melalui peran UNCI. Merespons mandat DK PBB, UNCI memfasilitasi perundingan bilateral delegasi Indonesia dan Belanda pada rentang 17 April hingga 7 Mei 1949. Forum diplomasi bersejarah tersebut dikenal sebagai Perjanjian...",
     "image": null,
     "options": [
@@ -409,6 +412,7 @@
   {
     "id": 12,
     "category": "TWK",
+    "subCategory": "Integritas",
     "text": "Pedoman yuridis yang menetapkan asas langsung, umum, bebas, rahasia, jujur, dan adil dalam Pemilu diatur pada...",
     "image": null,
     "options": [
@@ -520,6 +524,7 @@
   {
     "id": 15,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Era pemilihan umum secara langsung oleh warga negara untuk memilih pasangan Presiden dan Wakil Presiden di Indonesia dimulai pada perhelatan...",
     "image": null,
     "options": [
@@ -557,6 +562,7 @@
   {
     "id": 16,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Keterikatan kausal organis antara Pancasila, Pembukaan UUD NRI 1945, serta Batang Tubuh UUD NRI 1945 menghasilkan konsekuensi yuridis bahwa...",
     "image": null,
     "options": [
@@ -742,6 +748,7 @@
   {
     "id": 21,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Rujukan yuridis yang menjadi tonggak penataan ulang arah politik luar negeri Republik Indonesia bebas aktif pada awal era Orde Baru tertuang dalam...",
     "image": null,
     "options": [
@@ -779,6 +786,7 @@
   {
     "id": 22,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Perhatikan poin-poin berikut!\n1) Penetapan identitas simbol kedaulatan negara\n2) Berlaku secara yuridis formal namun implementasinya belum murni dan konsekuen\n3) Instrumen penegakan hak asasi manusia\n4) Berstatus sah secara hukum tetapi pada kenyataannya hanya dimanfaatkan demi kepentingan penguasa\n5) Penegasan prosedur tata cara amendemen pasal-pasal konstitusi\n\nNomor yang merujuk pada konsep penilaian berlakunya suatu konstitusi (nilai konstitusi) adalah…",
     "image": null,
     "options": [
@@ -816,6 +824,7 @@
   {
     "id": 23,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Perubahan ketiga konstitusi pada Sidang Tahunan MPR tahun 2001 memunculkan ketentuan baru dalam rumpun yudikatif (Pasal 24), yakni disisipkannya...",
     "image": null,
     "options": [
@@ -890,6 +899,7 @@
   {
     "id": 25,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Berdasarkan amanat konstitusi, kuorum kehadiran rapat paripurna MPR guna memutuskan usul pemberhentian Presiden dan/atau Wakil Presiden minimal...",
     "image": null,
     "options": [
@@ -927,6 +937,7 @@
   {
     "id": 26,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Substansi pokok yang diatur secara spesifik dalam ketentuan Bab V UUD NRI Tahun 1945 berkaitan dengan...",
     "image": null,
     "options": [
@@ -1075,6 +1086,7 @@
   {
     "id": 30,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Sesuai ketentuan Pasal 14 ayat (1) UUD 1945, lembaga yang berwenang memberikan pertimbangan yuridis atas pemberian grasi dan rehabilitasi oleh Presiden adalah...",
     "image": null,
     "options": [
@@ -1149,6 +1161,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Huruf pengganti tanda rumpang pada urutan abjad A, C, E, F, …, …, M adalah ....",
     "image": null,
     "options": [
@@ -1223,6 +1236,7 @@
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tiga suku selanjutnya yang tepat guna melengkapi susunan angka 24, 33, 42, 51, …, …, … adalah ....",
     "image": null,
     "options": [
@@ -1297,6 +1311,7 @@
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Bu Titin memborong 3 lusin piring keramik dengan total biaya Rp234.000,00. Apabila peranti tersebut dilepas kembali dengan tarif eceran Rp7.000,00 per buah, dampak finansial yang dialami Bu Titin adalah ....",
     "image": null,
     "options": [
@@ -1371,6 +1386,7 @@
   {
     "id": 38,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim kata TOBANG adalah ...",
     "image": null,
     "options": [
@@ -1408,6 +1424,7 @@
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Nilai yang tepat untuk melengkapi titik-titik pada barisan: 19, 6, 11, 21, 12, 33, 23, …, …, …, … adalah ....",
     "image": null,
     "options": [
@@ -1445,6 +1462,7 @@
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Seorang distributor membeli 50 kg tepung terigu seharga Rp10.000,00 per kg. Seluruh pasokan terigu tersebut berhasil terjual habis, namun ia mengalami kerugian sebesar 10%. Penerimaan bruto yang didapatkan dari penjualan tepung terigu tersebut adalah ....",
     "image": null,
     "options": [
@@ -1482,6 +1500,7 @@
   {
     "id": 41,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Seorang pedagang mendatangkan 40 kg jeruk dengan modal Rp320.000,00. Jeruk tersebut dijual kembali seharga Rp10.000,00 per kg. Saat diperiksa, terdapat 2 kg jeruk yang membusuk sehingga tidak dapat dipasarkan. Dari penjualan tersebut, pedagang mengalami ….",
     "image": null,
     "options": [
@@ -1519,6 +1538,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Karakteristik pola bilangan berikut: 100, 89, 78, 67, 56, …, …, … memiliki kelanjutan berturut-turut, yaitu ....",
     "image": null,
     "options": [
@@ -1630,6 +1650,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "Sinonim yang paling tepat untuk kata TAKSA adalah ....",
     "image": null,
     "options": [
@@ -1704,6 +1725,7 @@
   {
     "id": 47,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Huruf yang paling logis untuk mengisi bagian kosong pada O, O, M, N, …, L ialah …",
     "image": null,
     "options": [
@@ -1852,6 +1874,7 @@
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Lawan kata dari 'FARIK' adalah ...",
     "image": null,
     "options": [
@@ -1926,6 +1949,7 @@
   {
     "id": 53,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan empat bilangan berikutnya pada barisan: 16, 480, 36, 240, 56, 120, ..., ..., ..., ...",
     "image": null,
     "options": [
@@ -1963,6 +1987,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "POLIANTUS =",
     "image": null,
     "options": [
@@ -2000,6 +2025,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata LANCUNG adalah ....",
     "image": null,
     "options": [
@@ -2037,6 +2063,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Isian yang tepat guna melengkapi deret O, N, Y, M, L, ..., ..., J yakni ....",
     "image": null,
     "options": [
@@ -2148,6 +2175,7 @@
   {
     "id": 59,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Bilangan-bilangan pengisi kelanjutan barisan 14, 30, 20, 18, 25, 20, …, …, …, … adalah ....",
     "image": null,
     "options": [
@@ -2259,6 +2287,7 @@
   {
     "id": 62,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Panitia donasi menghimpun sumbangan beras dari tiga pihak seberat 22 1/4 kg, 27 1/2 kg, dan 25 1/4 kg. Seluruh beras tersebut dibungkus ulang masing-masing seberat 2 1/2 kg untuk disalurkan ke kepala keluarga. Jumlah kepala keluarga yang memperoleh bantuan adalah ....",
     "image": null,
     "options": [
@@ -2296,6 +2325,7 @@
   {
     "id": 63,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "BIOSKOP : VISUAL = PODCAST : ...",
     "image": null,
     "options": [
@@ -2333,6 +2363,7 @@
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "DAIM =",
     "image": null,
     "options": [
@@ -2481,6 +2512,7 @@
   {
     "id": 68,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Seorang rekan kerja membagikan artikel daring di grup WhatsApp internal yang mengajak memboikot upacara bendera karena alasan ideologi tertentu. Sikap Anda:",
     "image": null,
     "options": [
@@ -2592,6 +2624,7 @@
   {
     "id": 71,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Sebagai ketua tim proyek baru, dua anggota tim Anda berselisih paham mengenai metode eksekusi pekerjaan. Sikap Anda:",
     "image": null,
     "options": [
@@ -2962,6 +2995,7 @@
   {
     "id": 81,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Seorang penceramah dalam acara halalbihalal kantor menyelipkan ujaran kebencian terhadap kelompok minoritas. Sikap Anda:",
     "image": null,
     "options": [
@@ -3147,6 +3181,7 @@
   {
     "id": 86,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Vendor rekanan proyek pengadaan memberikan parsel mewah ke rumah Anda menjelang hari raya. Sikap Anda:",
     "image": null,
     "options": [
@@ -3443,6 +3478,7 @@
   {
     "id": 94,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Seorang warga lansia bingung mengisi formulir pelayanan digital mandiri di gerai pelayanan instansi Anda. Sikap Anda:",
     "image": null,
     "options": [
@@ -3517,6 +3553,7 @@
   {
     "id": 96,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Waktu istirahat siang tersisa 5 menit ketika seorang warga datang tergesa-gesa membutuhkan surat keterangan darurat medis. Sikap Anda:",
     "image": null,
     "options": [
@@ -3665,6 +3702,7 @@
   {
     "id": 100,
     "category": "TKP",
+    "subCategory": "Pelayanan Publik",
     "text": "Seorang pemohon izin meluapkan kemarahan di ruang tunggu karena sistem antrean elektronik salah mencetak nomor. Sikap Anda:",
     "image": null,
     "options": [
@@ -3924,6 +3962,7 @@
   {
     "id": 107,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Saat menghadiri forum koordinasi lintas kementerian, Anda bertemu pejabat dari instansi yang program kerjanya berhubungan erat dengan unit Anda. Sikap Anda:",
     "image": null,
     "options": [

@@ -113,6 +113,7 @@
   {
     "id": 4,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Ketentuan dalam UUD 1945 yang secara tegas melarang perubahan terhadap bentuk Negara Kesatuan Republik Indonesia maupun aturan terkait amandemen termuat pada ....",
     "image": null,
     "options": [
@@ -224,6 +225,7 @@
   {
     "id": 7,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "(1) Para peneliti mengungkapkan bahwa pusat kendali bernyanyi pada otak terpisah dari area untuk berbicara. (2) Hasil studi tersebut dipaparkan dalam forum American Association for the Advancement of Science di San Diego. (3) Ketika fungsi bicara penderita stroke terganggu, pasien dapat melatih pemanfaatan area bernyanyinya. (4) Melalui pengujian klinis, tim riset menunjukkan mekanisme otak merespons terapi intonasi melodi. (5) Uji coba ini dipimpin oleh Gottfried Schlaug, guru besar neurologi dari Beth Israel Deaconess Medical Center dan Harvard Medical School. (6) Riset tersebut membuktikan pasien stroke dengan kelumpuhan fungsi bicara tetap mampu melantunkan lagu.\n\nKalimat utama pada paragraf di atas adalah...",
     "image": null,
     "options": [
@@ -261,6 +263,7 @@
   {
     "id": 8,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Kedudukan Pancasila yang termaktub secara tegas pada Pembukaan UUD 1945 alinea keempat berfungsi sebagai ...",
     "image": null,
     "options": [
@@ -372,6 +375,7 @@
   {
     "id": 11,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Sikap mengutamakan kepentingan sesama tanpa memandang latar belakang sosial, kedudukan, suku, ras, maupun agama merupakan perwujudan dari nilai Pancasila, khususnya prinsip ...",
     "image": null,
     "options": [
@@ -483,6 +487,7 @@
   {
     "id": 14,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Ketentuan mengenai pelaksanaan fungsi DPR RI dalam sistem ketatanegaraan diatur dalam UUD 1945 pada ....",
     "image": null,
     "options": [
@@ -631,6 +636,7 @@
   {
     "id": 18,
     "category": "TWK",
+    "subCategory": "Integritas",
     "text": "Berdasarkan UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara, pegawai ASN wajib menjaga asas netralitas. Pelanggaran terhadap netralitas ASN berupa keterlibatan aktif dalam kampanye politik praktis berpotensi merusak integritas birokrasi, terutama karena bertentangan dengan tujuan utama asas tersebut, yaitu...",
     "image": null,
     "options": [
@@ -705,6 +711,7 @@
   {
     "id": 20,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pemilihan presiden serta wakil presiden Indonesia untuk kali pertama oleh PPKI berpedoman pada ketentuan Aturan Peralihan ...",
     "image": null,
     "options": [
@@ -816,6 +823,7 @@
   {
     "id": 23,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Sejumlah pelaku usaha kecil dan menengah sektor alas kaki di Kabupaten Mojokerto kesulitan bersaing akibat berlakunya Free Trade Agreement (FTA) ASEAN-China. Mereka mengaku menderita kerugian sejak isu kebijakan tersebut bergulir awal Januari silam. Para perajin menanggung imbas buruk regulasi itu, bahkan omzet sektor usaha sepatu anjlok hingga 50 persen. \"Pesanan kami merosot separuhnya, sehingga kapasitas produksi otomatis terpangkas,\" tutur Budi Utomo, pengurus Gabungan Pengusaha Sepatu (GPS) Kabupaten Mojokerto. Penurunan pesanan dipicu oleh sikap konsumen yang menunda pembelian seraya menanti produk impor berharga lebih terjangkau membanjiri pasar lokal. Pernyataan yang bertentangan dengan isi bacaan tersebut adalah ...",
     "image": null,
     "options": [
@@ -853,6 +861,7 @@
   {
     "id": 24,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Bentuk penerapan nilai-nilai persatuan yang selaras dengan sila ketiga Pancasila ditunjukkan melalui tindakan ...",
     "image": null,
     "options": [
@@ -927,6 +936,7 @@
   {
     "id": 26,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Ketetapan MPR mengenai Pedoman Penghayatan dan Pengamalan Pancasila (Ekaprasetia Pancakarsa) disahkan pada tanggal ...",
     "image": null,
     "options": [
@@ -1112,6 +1122,7 @@
   {
     "id": 31,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Lengkapi bagian rumpang pada deret huruf berikut: YXW, FGH, VUT, IJK, SRQ, LMN, ..., OPQ",
     "image": null,
     "options": [
@@ -1149,6 +1160,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan bilangan berikutnya pada deret: 1; 1,5; 2; 2,5; 3; 3,5; 4; ...",
     "image": null,
     "options": [
@@ -1186,6 +1198,7 @@
   {
     "id": 33,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Jika 35% dari x adalah 42 dan 5/6 dari y adalah 25, maka nilai dari x + y adalah...",
     "image": null,
     "options": [
@@ -1260,6 +1273,7 @@
   {
     "id": 35,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Perhatikan pola deret angka berikut: 3, 5, 9, 17, 33, ... Angka berikutnya adalah...",
     "image": null,
     "options": [
@@ -1334,6 +1348,7 @@
   {
     "id": 37,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "BUNGLON : MIMIKRI = ... : AUTOTOMI",
     "image": null,
     "options": [
@@ -1408,6 +1423,7 @@
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua peserta seleksi CPNS wajib membawa kartu ujian. Sebagian peserta seleksi CPNS mengenakan kemeja putih. Kesimpulan yang sah adalah...",
     "image": null,
     "options": [
@@ -1445,6 +1461,7 @@
   {
     "id": 40,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Seluruh pengunjung museum dilarang mengambil foto. Sebagian mahasiswa menghabiskan waktu libur dengan mendatangi museum tersebut.",
     "image": null,
     "options": [
@@ -1519,6 +1536,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Enam kamar (K, L, M, N, O, dan P) berada pada dua baris yang saling berhadapan ke arah Utara dan Selatan. L menghadap Utara dan tidak bersebelahan dengan N. N dan P berada pada posisi diagonal berseberangan. M terletak di samping P dan menghadap Selatan, sedangkan O menghadap Utara. Jika posisi kamar K dan O saling bertukar, kamar yang terletak di sebelah P adalah...",
     "image": null,
     "options": [
@@ -1556,6 +1574,7 @@
   {
     "id": 43,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "DEPUTI = ...",
     "image": null,
     "options": [
@@ -1593,6 +1612,7 @@
   {
     "id": 44,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "BUKU : NOVEL : DETEKTIF =",
     "image": null,
     "options": [
@@ -1630,6 +1650,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "DELUSI >< ...",
     "image": null,
     "options": [
@@ -1741,6 +1762,7 @@
   {
     "id": 48,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "EKUATOR =",
     "image": null,
     "options": [
@@ -1815,6 +1837,7 @@
   {
     "id": 50,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "SUNGAI : NIL = GUNUNG : ...",
     "image": null,
     "options": [
@@ -1889,6 +1912,7 @@
   {
     "id": 52,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan tiga huruf lanjutan dari deret berikut: A, A, B, C, C, E, D, G, E, I, ..., ..., ...",
     "image": null,
     "options": [
@@ -1926,6 +1950,7 @@
   {
     "id": 53,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "DETERIORASI >< ...",
     "image": null,
     "options": [
@@ -1963,6 +1988,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan dua angka lanjutan dari deret bilangan berikut: 153, 158, 156, 161, 159, 164, 162, ..., ...",
     "image": null,
     "options": [
@@ -2000,6 +2026,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Hasil dari operasi hitung (17,7 × 8) + (13,3 × 8) adalah...",
     "image": null,
     "options": [
@@ -2037,6 +2064,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Sebuah toko memberikan diskon ganda 20% kemudian tambahan 10% untuk kemeja seharga Rp250.000. Berapa harga kemeja setelah kedua diskon diaplikasikan?",
     "image": null,
     "options": [
@@ -2111,6 +2139,7 @@
   {
     "id": 58,
     "category": "TIU",
+    "subCategory": "Soal Cerita",
     "text": "Jika x = 3/8 dari 64 dan y = akar pangkat tiga dari 13.824, tentukan hubungan yang benar antara x dan y.",
     "image": null,
     "options": [
@@ -2185,6 +2214,7 @@
   {
     "id": 60,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Nilai dari 4,5% dari 455 adalah...",
     "image": null,
     "options": [
@@ -2259,6 +2289,7 @@
   {
     "id": 62,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Setiap pengendara sepeda motor yang melintasi jalan raya wajib mengenakan helm. Sebagian karyawan yang mengendarai sepeda motor tidak memiliki helm.",
     "image": null,
     "options": [
@@ -2296,6 +2327,7 @@
   {
     "id": 63,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Lima orang (A, B, C, D, E) duduk berderet pada lima kursi berdampingan. E berada di ujung paling kiri. C berada di antara A dan D. B berada tepat di sebelah kanan D. Urutan posisi duduk dari kiri ke kanan adalah...",
     "image": null,
     "options": [
@@ -2814,6 +2846,7 @@
   {
     "id": 77,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Anda ditugaskan mewakili instansi menghadiri seminar nasional lintas kementerian. Upaya optimal Anda dalam membangun jejaring kerja adalah...",
     "image": null,
     "options": [
@@ -2888,6 +2921,7 @@
   {
     "id": 79,
     "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
     "text": "Saat menggunakan komputer inventaris kantor, sistem tiba-tiba mengalami gangguan akibat terinfeksi virus dari diska lepas (flashdisk) pribadi yang Anda pasang. Tindakan yang Anda ambil adalah...",
     "image": null,
     "options": [
@@ -3184,6 +3218,7 @@
   {
     "id": 87,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Sebagai panitia pengadaan barang, vendor pemenang tender yang prosesnya telah selesai secara sah menawarkan bingkisan mewah sebagai ungkapan terima kasih pribadi. Sikap Anda adalah...",
     "image": null,
     "options": [
@@ -3443,6 +3478,7 @@
   {
     "id": 94,
     "category": "TKP",
+    "subCategory": "Anti Radikalisme",
     "text": "Rekan kerja satu unit menyebarkan tautan artikel bermuatan narasi intoleran yang menentang Pancasila di grup perpesanan resmi kantor. Sikap Anda adalah...",
     "image": null,
     "options": [
@@ -3591,6 +3627,7 @@
   {
     "id": 98,
     "category": "TKP",
+    "subCategory": "Sosial Budaya",
     "text": "Anda baru saja dipindahtugaskan ke daerah terpencil yang memiliki norma adat istiadat sangat kental dan berbeda jauh dari latar belakang Anda. Sikap Anda adalah...",
     "image": null,
     "options": [

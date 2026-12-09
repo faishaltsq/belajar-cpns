@@ -39,6 +39,7 @@
   {
     "id": 2,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Publik menanti perwujudan komitmen pemerintah dalam menaikkan mutu pendidikan lewat alokasi bujet 20% dari APBN serta APBD. Namun kenyataannya, baru segelintir pemerintah daerah yang memenuhi standar mandatory spending tersebut. Padahal pembenahan sektor edukasi dan kesehatan masuk agenda prioritas nasional. Realisasi komitmen ini di lapangan dinilai masih sangat mengecewakan. Pernyataan yang tidak selaras dengan wacana di atas adalah...",
     "image": null,
     "options": [
@@ -261,6 +262,7 @@
   {
     "id": 8,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pembatasan masa jabatan Presiden Republik Indonesia setelah amendemen UUD 1945 tertuang dalam pasal ....",
     "image": null,
     "options": [
@@ -298,6 +300,7 @@
   {
     "id": 9,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Menurut Pembukaan UUD 1945, keberhasilan meraih kemerdekaan merupakan anugerah yang diberkati oleh Tuhan Yang Maha Esa karena...",
     "image": null,
     "options": [
@@ -335,6 +338,7 @@
   {
     "id": 10,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pasal dalam UUD 1945 berikut yang tidak mengalami perubahan pada Amendemen Kedua adalah ....",
     "image": null,
     "options": [
@@ -446,6 +450,7 @@
   {
     "id": 13,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "(1) Kawanan anjing laut utara (Mirounga angustirostris) tengah berganti kulit di pesisir pantai sekitar San Simeon, California. (2) Lokasi pesisir ini telah lama menjadi tempat berkumpul primadona bagi satwa tersebut. (3) Ketika musim panas tiba, anjing laut melalui fase perontokan kulit besar-besaran selama kurang lebih sebulan. (4) Sepanjang periode tersebut, bulu dan lapisan epidermis mereka luruh sepenuhnya. (5) Guna mempertahankan panas tubuh selama pergantian berlangsung, mereka berkerumun di bibir pantai seraya menanti bulu dan kulit baru tumbuh sempurna.\n\nGagasan utama paragraf di atas terletak pada kalimat nomor....",
     "image": null,
     "options": [
@@ -520,6 +525,7 @@
   {
     "id": 15,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Sebelum dilakukan amandemen, ketentuan UUD 1945 menetapkan bahwa kedaulatan berada di tangan rakyat dan dijalankan sepenuhnya oleh...",
     "image": null,
     "options": [
@@ -594,6 +600,7 @@
   {
     "id": 17,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Pernyataan berikut yang bukan merupakan poin penting dalam Dekrit Presiden 5 Juli 1959 adalah ....",
     "image": null,
     "options": [
@@ -668,6 +675,7 @@
   {
     "id": 19,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "Upaya memelihara persatuan dan kesatuan yang selaras dengan hakikat Bhinneka Tunggal Ika tercermin dari sikap...",
     "image": null,
     "options": [
@@ -890,6 +898,7 @@
   {
     "id": 25,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Manakah pernyataan di bawah ini yang tergolong ke dalam kalimat efektif?",
     "image": null,
     "options": [
@@ -964,6 +973,7 @@
   {
     "id": 27,
     "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
     "text": "Kementerian Agama semestinya mampu menyelenggarakan ibadah haji secara jauh lebih prima. Sesuai regulasi termutakhir, instansi ini tetap mengemban peran ganda sebagai regulator sekaligus operator, bahkan ikut memilah keanggotaan komisi pengawas. Transformasi manajerial diharapkan mampu mendongkrak mutu pelayanan publik. Kendati demikian, keluhan jemaah terus mencuat lantaran belum tampak pembenahan mendasar. Baru-baru ini tercatat 89 calon jemaah asal Jakarta terjangkit diare setibanya di Madinah, disinyalir akibat menyantap konsumsi basi atau tidak higienis. Petaka higienitas ini semestinya dapat dicegah jika pihak katering konsisten menjaga mutu hidangan dan tim medis rutin memantau kelayakan makanan jemaah secara berkala.\n\nPernyataan berikut yang bukan merupakan opini dari teks di atas adalah...",
     "image": null,
     "options": [
@@ -1001,6 +1011,7 @@
   {
     "id": 28,
     "category": "TWK",
+    "subCategory": "Nasionalisme",
     "text": "Organisasi pergerakan nasional Budi Utomo yang didirikan pada tanggal 20 Mei 1908 diprakarsai oleh...",
     "image": null,
     "options": [
@@ -1075,6 +1086,7 @@
   {
     "id": 30,
     "category": "TWK",
+    "subCategory": "Pilar Negara",
     "text": "BPUPKI membentuk Panitia Sembilan pada 22 Juni 1945 untuk merumuskan dasar negara. Tokoh berikut yang bukan merupakan anggota Panitia Sembilan adalah...",
     "image": null,
     "options": [
@@ -1149,6 +1161,7 @@
   {
     "id": 32,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "NISBI >< ...",
     "image": null,
     "options": [
@@ -1223,6 +1236,7 @@
   {
     "id": 34,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata GULITA adalah ....",
     "image": null,
     "options": [
@@ -1260,6 +1274,7 @@
   {
     "id": 35,
     "category": "TIU",
+    "subCategory": "Perbandingan Kuantitatif",
     "text": "Jika x = 24% dari 150 dan y = 15% dari 240, maka hubungan antara x dan y adalah...",
     "image": null,
     "options": [
@@ -1297,6 +1312,7 @@
   {
     "id": 36,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Apabila Fransen mengenakan baju hitam, ia pasti memakai celana cokelat. Apabila Fransen memakai celana cokelat, Krisna akan memakai celana hitam. Faktanya, Indah mengenakan celana perak. Simpulan yang benar adalah ...",
     "image": null,
     "options": [
@@ -1334,6 +1350,7 @@
   {
     "id": 37,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Berapakah angka kelanjutan dari deret 12, 24, 18, 36, 30, ...?",
     "image": null,
     "options": [
@@ -1371,6 +1388,7 @@
   {
     "id": 38,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "CHIKUNGUNYA : NYAMUK = PES : ....",
     "image": null,
     "options": [
@@ -1408,6 +1426,7 @@
   {
     "id": 39,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Jika diketahui 17a - 13b = 27, maka berapakah nilai dari 273b - 357a?",
     "image": null,
     "options": [
@@ -1482,6 +1501,7 @@
   {
     "id": 41,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Apabila diketahui 2ak + 2 = 10 dan 4bk + 4 = 6, berapakah nilai dari a/b?",
     "image": null,
     "options": [
@@ -1519,6 +1539,7 @@
   {
     "id": 42,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "BERGEGAS =",
     "image": null,
     "options": [
@@ -1556,6 +1577,7 @@
   {
     "id": 43,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Berdasarkan pembagian posisi parkir para eksekutif tersebut, apa warna kendaraan yang digunakan oleh wakil presiden?",
     "image": null,
     "options": [
@@ -1630,6 +1652,7 @@
   {
     "id": 45,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Seluruh pegawai yang bertugas di Kantor Kelurahan wajib memakai dasi. Toni adalah pemuda rajin yang sedang menjalani program magang di Kantor Kelurahan. Kesimpulan yang tepat adalah ...",
     "image": null,
     "options": [
@@ -1667,6 +1690,7 @@
   {
     "id": 46,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan dua bilangan lanjutan pada barisan berikut: 505, 128, 377, 127, 250, 126, ..., ...",
     "image": null,
     "options": [
@@ -1741,6 +1765,7 @@
   {
     "id": 48,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "SENGAT : LEBAH = ... : GAJAH",
     "image": null,
     "options": [
@@ -1852,6 +1877,7 @@
   {
     "id": 51,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "PESAWAT TERBANG : HANGGAR = MOBIL : ....",
     "image": null,
     "options": [
@@ -1889,6 +1915,7 @@
   {
     "id": 52,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "EKSKAVASI = ...",
     "image": null,
     "options": [
@@ -1926,6 +1953,7 @@
   {
     "id": 53,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan huruf lanjutan pada barisan berikut: A, B, D, G, K, ...",
     "image": null,
     "options": [
@@ -1963,6 +1991,7 @@
   {
     "id": 54,
     "category": "TIU",
+    "subCategory": "Antonim",
     "text": "Antonim dari kata ULTIMA adalah ....",
     "image": null,
     "options": [
@@ -2000,6 +2029,7 @@
   {
     "id": 55,
     "category": "TIU",
+    "subCategory": "Silogisme",
     "text": "Semua analis data menguasai SQL. Sebagian staf operasional adalah analis data. Kesimpulan yang tepat adalah...",
     "image": null,
     "options": [
@@ -2037,6 +2067,7 @@
   {
     "id": 56,
     "category": "TIU",
+    "subCategory": "Analogi Verbal",
     "text": "KINCIR : ANGIN = ... : ...",
     "image": null,
     "options": [
@@ -2074,6 +2105,7 @@
   {
     "id": 57,
     "category": "TIU",
+    "subCategory": "Deret Angka",
     "text": "Tentukan dua bilangan yang tepat untuk melengkapi deret berikut: 2, 3, 4, 4, 4, 5, 8, ..., ..., 16, 6.",
     "image": null,
     "options": [
@@ -2111,6 +2143,7 @@
   {
     "id": 58,
     "category": "TIU",
+    "subCategory": "Penalaran Analitis",
     "text": "Informasi berikut digunakan untuk menjawab soal nomor 56—58.\n\nSebuah perusahaan mengatur deretan slot parkir khusus untuk para pejabat eksekutif dengan urutan: CEO, presiden, wakil presiden, sekretaris, dan bendahara. Petugas parkir memastikan posisi mobil berdasarkan warnanya: kuning, hijau, ungu, merah, dan biru. Para pejabat tersebut bernama Alice, Bert, Cheryl, David, dan Enid.\n- Mobil pada posisi pertama berwarna merah.\n- Mobil biru berada tepat di antara mobil merah dan hijau.\n- Mobil di posisi paling akhir berwarna ungu.\n- Sekretaris menggunakan mobil kuning.\n- Mobil Alice berdampingan dengan mobil David.\n- Enid mengendarai mobil hijau.\n- Mobil Bert berada di antara mobil Cheryl dan Enid.\n- Mobil David berada di posisi paling ujung.\n\nBerdasarkan keterangan tersebut, siapakah yang menjabat sebagai CEO?",
     "image": null,
     "options": [
@@ -2185,6 +2218,7 @@
   {
     "id": 60,
     "category": "TIU",
+    "subCategory": "Sinonim",
     "text": "TOLAN =",
     "image": null,
     "options": [
@@ -2222,6 +2256,7 @@
   {
     "id": 61,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Jika x/y = 2/3 dan y/z = 3/4, berapakah nilai dari x/z?",
     "image": null,
     "options": [
@@ -2333,6 +2368,7 @@
   {
     "id": 64,
     "category": "TIU",
+    "subCategory": "Berhitung",
     "text": "Berapakah hasil dari setengah bagian dari 1/9?",
     "image": null,
     "options": [
@@ -2740,6 +2776,7 @@
   {
     "id": 75,
     "category": "TKP",
+    "subCategory": "Jejaring Kerja",
     "text": "Anda ditunjuk memimpin gugus tugas lintas instansi untuk penanganan bencana. Tim Anda berisikan perwakilan dengan rentang usia, kultur kerja instansi, dan tingkat senioritas yang sangat beragam, memicu friksi komunikasi serta progres lambat. Langkah pertama Anda untuk menyatukan tim adalah...",
     "image": null,
     "options": [
@@ -3147,6 +3184,7 @@
   {
     "id": 86,
     "category": "TKP",
+    "subCategory": "Profesionalisme",
     "text": "Sebagai Pejabat Pembuat Komitmen (PPK), Anda mendapati salah satu rekan kerja senior sekaligus kerabat dekat mengajukan dokumen reimbursement perjalanan dinas fiktif senilai belasan juta rupiah. Beliau memohon bantuan Anda menandatanganinya karena sedang terdesak biaya rumah sakit keluarganya. Respons Anda adalah...",
     "image": null,
     "options": [
