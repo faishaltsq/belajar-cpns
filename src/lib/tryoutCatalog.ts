@@ -35,7 +35,7 @@ export const TRYOUT_LIST: PkgItem[] = [
   { id: 'tryout-2', label: 'Tryout 2', desc: 'Fokus Pancasila, analogi verbal, dan TKP integritas', badge: null, section: 'starter', questionCount: 110, durationMin: 100 },
   // ── standard ──
   // ── standard: paket terbaru 2026 (pola soal SKD terbaru, TIU dengan figural bergambar) ──
-  { id: 'tryout-35', label: 'Tryout 35 (Paket 1 2026)', desc: 'Paket terbaru 2026 — 30 TWK, 35 TIU (termasuk figural bergambar), 45 TKP', badge: 'Terbaru 2026', section: 'standard', questionCount: 110, durationMin: 100 },
+  { id: 'tryout-35', label: 'Tryout 35 (Paket 1 2026)', desc: 'Paket terbaru 2026 — 30 TWK, 35 TIU (termasuk figural bergambar), 45 TKP', badge: 'Terbaru 2026', section: 'starter', questionCount: 110, durationMin: 100 },
   { id: 'tryout-36', label: 'Tryout 36 (Paket 2 2026)', desc: 'Paket terbaru 2026 — 30 TWK, 35 TIU (termasuk figural bergambar), 45 TKP', badge: 'Terbaru 2026', section: 'standard', questionCount: 110, durationMin: 100 },
   { id: 'tryout-37', label: 'Tryout 37 (Paket 3 2026)', desc: 'Paket terbaru 2026 — 30 TWK, 35 TIU (termasuk figural bergambar), 45 TKP', badge: 'Terbaru 2026', section: 'standard', questionCount: 110, durationMin: 100 },
   { id: 'tryout-3', label: 'Tryout 3', desc: 'Soal UUD 1945, penalaran induktif, dan bela negara', badge: null, section: 'standard', questionCount: 110, durationMin: 100 },

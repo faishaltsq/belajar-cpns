@@ -8,7 +8,7 @@
 // for packages the caller had never bought. These tests pin the gate itself
 // (the decision table) and the wiring of each route that consumes it.
 //
-// Package fixture: FREE_PACKAGE_IDS is tryout-mini / tryout-1 / tryout-2, so
+// Package fixture: FREE_PACKAGE_IDS is tryout-mini / tryout-1 / tryout-2 / tryout-35, so
 // `tryout-3` is the cheapest paid id that actually exists in src/data/packages.
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { NextRequest } from 'next/server';
@@ -314,5 +314,14 @@ describe('POST /api/drill/check — answer-key oracle', () => {
     expect(body.reason).toBe('login_required');
     expect(body.correctOptionId).toBeUndefined();
     expect(body.explanation).toBeUndefined();
+  });
+});
+
+describe('2026 packages — one free sample', () => {
+  it('opens tryout-35 to guests and keeps tryout-36/37 paid', async () => {
+    await expect(checkPackageAccess('tryout-35')).resolves.toMatchObject({ allowed: true, free: true });
+    for (const id of ['tryout-36', 'tryout-37']) {
+      await expect(checkPackageAccess(id)).resolves.toEqual({ allowed: false, reason: 'login_required' });
+    }
   });
 });

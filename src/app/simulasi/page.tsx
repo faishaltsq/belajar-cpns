@@ -213,7 +213,7 @@ export default function SimulasiPage() {
                 Draft: {draftCount} Soal
               </span>
             )}
-            {pkg.badge && !FREE_IDS.has(pkg.id) && (
+            {pkg.badge && (
               <span className={`badge-pill text-[10px] font-semibold border ${badgeClasses(pkg.badge)}`}>
                 {pkg.badge}
               </span>

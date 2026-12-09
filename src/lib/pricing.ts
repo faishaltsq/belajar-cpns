@@ -45,7 +45,8 @@ export function isOrderType(v: unknown): v is OrderType {
 export const BUNDLE_SIZE = 5;
 
 /** Kept in sync with FREE_IDS in src/app/simulasi/page.tsx:60. */
-export const FREE_PACKAGE_IDS = ['tryout-mini', 'tryout-1', 'tryout-2'] as const;
+// tryout-35 is the free sample of the 2026 packages; tryout-36/37 stay paid.
+export const FREE_PACKAGE_IDS = ['tryout-mini', 'tryout-1', 'tryout-2', 'tryout-35'] as const;
 
 export type BundleValidation =
   | { ok: true; ids: string[] }
