@@ -1,0 +1,4182 @@
+[
+  {
+    "id": 1,
+    "category": "TWK",
+    "subCategory": "Nasionalisme",
+    "text": "Dalam forum ASEAN, delegasi Indonesia mengusulkan agar program hilirisasi mineral di kawasan disertai alih teknologi bagi negara anggota yang industrinya masih berkembang. Usulan itu juga membuka peluang bagi pabrik pengolahan dalam negeri. Sikap delegasi tersebut paling tepat dimaknai sebagai ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menutup diri dari investasi asing agar industri nasional tumbuh mandiri",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Menghindari komitmen kawasan agar kebijakan hilirisasi tidak terikat perjanjian",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Menyesuaikan arah industri nasional dengan negara anggota yang paling maju",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Menempatkan kepentingan negara anggota lain di atas kebutuhan industri nasional",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Memperjuangkan kepentingan nasional melalui kerja sama yang juga menguntungkan negara lain",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Nasionalisme Indonesia bersifat terbuka: kepentingan nasional diperjuangkan tanpa merugikan bangsa lain. Usulan alih teknologi yang menguntungkan industri dalam negeri sekaligus negara anggota lain adalah wujud nasionalisme yang sejalan dengan kerja sama internasional.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 2,
+    "category": "TWK",
+    "subCategory": "Nasionalisme",
+    "text": "Dua rekan sekantor Raka berselisih soal pembagian tugas proyek, dan masing-masing meminta Raka berpihak kepadanya. Jika Raka meneladani prinsip politik luar negeri bebas aktif, sikap yang paling sesuai adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Memihak rekan yang lebih dahulu meminta dukungan",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Meminta atasan memutuskan siapa yang benar tanpa terlibat sama sekali",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Menjauhi keduanya sampai perselisihan mereda dengan sendirinya",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Bersikap netral tetapi aktif menjembatani keduanya mencari jalan keluar",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Mendukung rekan yang lebih senior agar suasana kerja tetap kondusif",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Bebas berarti tidak memihak salah satu blok, sedangkan aktif berarti ikut berperan menciptakan perdamaian. Sikap netral sekaligus aktif menengahi kedua rekan mencerminkan kedua unsur tersebut.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 3,
+    "category": "TWK",
+    "subCategory": "Nasionalisme",
+    "text": "Dalam rapat sebuah organisasi internasional, mayoritas anggota mendesak resolusi yang menurut kajian Indonesia didasarkan pada data yang keliru. Sikap yang paling mencerminkan kemandirian politik luar negeri Indonesia adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengikuti suara mayoritas agar hubungan dengan anggota lain tetap baik",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Menolak resolusi tanpa menyampaikan alasan agar tidak memicu perdebatan",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Menyampaikan data dan argumentasi secara santun sebelum keputusan diambil",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Abstain diam-diam agar tidak dianggap berseberangan dengan mayoritas",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Keluar dari organisasi karena pendapat Indonesia tidak diakomodasi",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Politik luar negeri bebas aktif memberi Indonesia kebebasan menentukan sikap sendiri. Menyampaikan data dan argumen secara santun menunjukkan sikap mandiri tanpa merusak hubungan diplomatik, berbeda dengan ikut mayoritas atau keluar dari organisasi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 4,
+    "category": "TWK",
+    "subCategory": "Nasionalisme",
+    "text": "Sebuah lembaga kemanusiaan resmi membuka donasi untuk korban gempa di negara sahabat. Di media sosial, beredar pula ajakan donasi dari akun pribadi yang tidak jelas pengelolanya. Sikap warga negara yang paling mencerminkan nasionalisme sekaligus solidaritas internasional adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menunggu instruksi pemerintah sebelum memberikan bantuan apa pun",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Menyalurkan bantuan melalui lembaga resmi dan mengajak orang lain ikut sesuai kemampuan",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Mengecam warga yang tidak ikut berdonasi di kolom komentar",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Menolak membantu karena masih banyak warga Indonesia yang membutuhkan",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Menyebarkan semua ajakan donasi agar bantuan terkumpul lebih cepat",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Pembukaan UUD 1945 menegaskan peran Indonesia dalam ketertiban dunia berdasarkan perikemanusiaan. Menyalurkan bantuan lewat lembaga tepercaya dan mengajak orang lain secara sukarela adalah wujud kepedulian yang bertanggung jawab.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 5,
+    "category": "TWK",
+    "subCategory": "Nasionalisme",
+    "text": "Dina memimpin tim lintas daerah dalam pelatihan kepemimpinan. Beberapa anggota hanya mau berdiskusi dengan rekan yang berasal dari provinsi yang sama sehingga tim terpecah menjadi kelompok-kelompok kecil. Langkah Dina yang paling tepat adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menegur keras anggota yang berkelompok di depan seluruh peserta",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Melaporkan anggota tersebut kepada panitia agar dikeluarkan",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Membentuk kelompok kerja campuran dan menegaskan tujuan bersama tim",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Membiarkan kelompok kecil itu bekerja sendiri agar suasana nyaman",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Mengikuti kebiasaan kelompok terbesar supaya kerja tim berjalan",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Semangat persatuan dalam keberagaman menuntut pemimpin merangkul semua anggota. Membentuk kelompok campuran dan menegaskan tujuan bersama mengurangi sekat kedaerahan tanpa mempermalukan siapa pun.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 6,
+    "category": "TWK",
+    "subCategory": "Nasionalisme",
+    "text": "Sebuah usaha kecil di desa Arif memproduksi kain tenun khas daerah. Belakangan, produk tiruan impor yang lebih murah membanjiri pasar setempat. Sebagai konsumen, tindakan Arif yang paling mencerminkan nasionalisme adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Melarang tetangga membeli produk impor apa pun",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Tidak membeli kain sama sekali agar tidak memihak",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Membeli tenun lokal dan ikut mempromosikannya secara daring",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Menuntut pemerintah menutup seluruh impor tekstil",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Membeli produk impor karena harga murah lebih menguntungkan keluarga",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Mencintai dan memakai produk dalam negeri merupakan salah satu wujud nasionalisme dalam bidang ekonomi. Membeli sekaligus mempromosikan tenun lokal membantu pelaku usaha tanpa sikap memaksa atau anti-asing.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 7,
+    "category": "TWK",
+    "subCategory": "Integritas",
+    "text": "Dalam pemilihan ketua RW, salah satu calon adalah paman Sari, tetapi program kerjanya tidak jelas. Calon lainnya tidak dikenal Sari, namun memiliki rekam jejak pelayanan yang baik. Sikap Sari yang paling mencerminkan integritas adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menilai kedua calon secara objektif berdasarkan rekam jejak dan program",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Memilih calon yang menjanjikan bantuan bagi keluarganya",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Mengikuti pilihan mayoritas tetangga agar tidak dikucilkan",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Memilih paman karena hubungan keluarga harus dijaga",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Tidak ikut memilih agar tidak terjadi konflik keluarga",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Integritas berarti bertindak jujur dan konsisten pada nilai yang benar meskipun ada tekanan hubungan pribadi. Penilaian objektif atas rekam jejak dan program kerja adalah dasar pilihan yang berintegritas.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 8,
+    "category": "TWK",
+    "subCategory": "Integritas",
+    "text": "Bayu menjadi panitia seleksi pengurus koperasi. Sepupunya ikut mendaftar dan meminta Bayu membocorkan bahan wawancara. Tindakan Bayu yang paling tepat adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menolak permintaan itu dan menyatakan potensi konflik kepentingan kepada panitia",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Membantu sepupu setelah wawancara selesai agar tidak ketahuan",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Membocorkan bahan kepada semua pendaftar agar terasa adil",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Memberi bocoran sebagian saja karena sepupu masih keluarga dekat",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Mundur dari kepanitiaan tanpa menjelaskan alasan apa pun",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Integritas menuntut penolakan atas penyalahgunaan informasi jabatan. Menyatakan potensi konflik kepentingan kepada panitia menjaga keadilan proses seleksi bagi semua pendaftar.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9,
+    "category": "TWK",
+    "subCategory": "Integritas",
+    "text": "Seorang kepala bidang menyadari bahwa rancangan keputusan yang diminta atasannya berpotensi melanggar peraturan daerah. Sikap yang paling sesuai dengan nilai integritas adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menunda pekerjaan tanpa penjelasan agar atasan lupa",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Menyampaikan keberatan disertai dasar hukum dan usulan perbaikan melalui jalur resmi",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Tetap menandatangani karena tanggung jawab ada pada atasan",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Membocorkan rancangan itu ke media sebelum berbicara dengan atasan",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Menolak semua tugas dari atasan selama sebulan",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Pegawai berintegritas taat pada hukum, bukan sekadar pada perintah. Keberatan yang disampaikan melalui mekanisme resmi dengan dasar hukum dan solusi adalah cara yang tepat sekaligus tetap menghormati struktur organisasi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 10,
+    "category": "TWK",
+    "subCategory": "Integritas",
+    "text": "Pak Hasan kecewa karena jalan di kampungnya belum juga diperbaiki, padahal ia rutin membayar Pajak Bumi dan Bangunan. Sikap yang paling mencerminkan integritas sebagai warga negara adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tetap membayar pajak dan menyampaikan aspirasi melalui saluran resmi",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Menunda pembayaran karena hak lebih utama daripada kewajiban",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Mengajak warga lain memboikot pembayaran pajak",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Membayar pajak hanya jika pemerintah memenuhi tuntutannya",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Berhenti membayar pajak sampai jalan diperbaiki",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Hak dan kewajiban warga negara harus berjalan seimbang. Kewajiban membayar pajak tetap dipenuhi, sedangkan kekecewaan atas layanan disalurkan lewat mekanisme yang sah seperti musrenbang atau kanal pengaduan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 11,
+    "category": "TWK",
+    "subCategory": "Integritas",
+    "text": "Rina bertugas mendata calon penerima bantuan pangan. Seorang tetangga dekatnya yang tergolong mampu meminta namanya dimasukkan ke daftar. Tindakan Rina yang paling tepat adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mencoret nama tetangga dari semua program bantuan lain",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Menolak dengan sopan dan tetap mendata sesuai kriteria yang berlaku",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Memasukkan nama tetangga tetapi dengan jumlah bantuan lebih kecil",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Menyerahkan pendataan kepada rekan agar terhindar dari tekanan",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Memasukkan nama tetangga selama kuota masih tersisa",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Bantuan sosial harus tepat sasaran. Menolak secara sopan dan berpegang pada kriteria menunjukkan kejujuran serta tanggung jawab tanpa merusak hubungan bertetangga.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 12,
+    "category": "TWK",
+    "subCategory": "Integritas",
+    "text": "Saat memeriksa laporan perjalanan dinas, Fajar menemukan beberapa tiket tanpa bukti pembayaran. Atasannya meminta laporan segera disetujui karena batas waktu tinggal sehari. Tindakan Fajar yang paling tepat adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengikuti arahan atasan karena dialah penanggung jawab akhir",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Menyetujui laporan dan meminta bukti menyusul bulan depan",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Mengunggah temuan itu ke media sosial agar menjadi perhatian",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Menunda persetujuan dan meminta bukti pendukung sesuai prosedur",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Menyetujui laporan dan mencatat temuan untuk dirinya sendiri",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Akuntabilitas keuangan menuntut setiap pengeluaran didukung bukti yang sah. Meminta kelengkapan bukti sebelum persetujuan adalah tindakan yang jujur dan prosedural meskipun ada tekanan waktu.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 13,
+    "category": "TWK",
+    "subCategory": "Bela Negara",
+    "text": "Mira adalah perawat di puskesmas yang stok obatnya menipis setelah banjir. Beberapa warga yang mengenal kepala desa meminta dilayani lebih dahulu. Tindakan Mira yang paling tepat adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menutup layanan sampai stok obat kembali normal",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Mendahulukan warga yang dikenal pejabat desa agar hubungan baik terjaga",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Memprioritaskan pasien berdasarkan tingkat kedaruratan dan mengelola obat sesuai prosedur",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Melayani semua pasien sesuai urutan datang tanpa melihat kondisi",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Membagi obat sama banyak kepada semua pasien yang hadir",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Bela negara dalam profesi kesehatan diwujudkan dengan pelayanan yang adil dan profesional. Prioritas berdasarkan kedaruratan medis serta pengelolaan obat yang tertib menyelamatkan paling banyak warga.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 14,
+    "category": "TWK",
+    "subCategory": "Bela Negara",
+    "text": "Andi, pegawai bagian teknologi informasi sebuah dinas, mendeteksi lalu lintas mencurigakan yang mencoba mengunduh data pribadi warga. Atasannya sedang cuti seminggu. Tindakan yang paling tepat sebagai wujud bela negara adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengumumkan kejadian di media sosial agar warga waspada",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Menangani sendiri secara diam-diam tanpa melapor",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Menunggu atasan kembali karena keputusan harus melalui pimpinan",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Mencatat kejadian dan segera menjalankan prosedur penanganan insiden keamanan",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Menghapus seluruh basis data agar tidak bisa dicuri",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Menjaga keamanan data warga dari ancaman siber adalah bentuk bela negara nonmiliter. Prosedur penanganan insiden dibuat agar respons cepat tetap bisa dilakukan meski pimpinan tidak di tempat.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 15,
+    "category": "TWK",
+    "subCategory": "Bela Negara",
+    "text": "Di grup percakapan warga beredar video lama yang diberi narasi baru seolah-olah ada bentrokan antarsuku di kota sebelah. Sikap yang paling tepat untuk menjaga keutuhan NKRI adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Meneruskan video agar warga lain bersiap",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Memeriksa kebenarannya, tidak menyebarkan, dan mengingatkan warga untuk tetap tenang",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Membela suku sendiri di grup sebelum keadaan memburuk",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Keluar dari grup agar tidak terlibat",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Menyerahkan urusan itu sepenuhnya kepada polisi tanpa berbuat apa pun",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Hoaks bernuansa SARA dapat memecah persatuan. Melakukan cek fakta, menghentikan penyebaran, dan menenangkan warga adalah tindakan bela negara di ruang digital.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 16,
+    "category": "TWK",
+    "subCategory": "Bela Negara",
+    "text": "Saat persiapan lomba kebersihan kampung, sebagian warga lama enggan bekerja sama dengan warga pendatang yang berbeda budaya. Akibatnya, persiapan terhambat. Tindakan yang paling mencerminkan upaya menjaga persatuan adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Membagi kegiatan menjadi dua kelompok terpisah agar tidak berselisih",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Menyerahkan semua tugas kepada warga lama sebagai tuan rumah",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Membatalkan keikutsertaan kampung dalam lomba",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Meminta warga pendatang menunggu hingga diterima warga lama",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Mengajak seluruh warga bekerja bersama dengan menekankan manfaat untuk semua",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Bhinneka Tunggal Ika menuntut kerja sama tanpa membedakan asal-usul. Menekankan tujuan dan manfaat bersama mendorong kedua kelompok berbaur, bukan memisahkan mereka.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 17,
+    "category": "TWK",
+    "subCategory": "Bela Negara",
+    "text": "Bu Lestari, guru di sebuah pulau terpencil, mendapat kesempatan mengikuti pelatihan daring tentang metode mengajar baru. Jadwalnya bersamaan dengan jam belajar siswa yang tertinggal pelajaran. Sikap yang paling mencerminkan bela negara melalui profesi adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengikuti pelatihan sambil mengatur jadwal pengganti agar siswa tetap terlayani",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Menolak pelatihan karena siswa lebih penting",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Mengikuti pelatihan dan meliburkan kelas selama pelatihan berlangsung",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Mengurangi materi pelajaran supaya punya waktu luang",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Menitipkan semua siswa kepada orang tua masing-masing",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Bela negara melalui profesi berarti meningkatkan kompetensi tanpa mengabaikan tugas utama. Mengatur jadwal pengganti membuat pengembangan diri dan pelayanan kepada siswa sama-sama terpenuhi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 18,
+    "category": "TWK",
+    "subCategory": "Bela Negara",
+    "text": "Di kantor Yoga, beberapa rekan sering terlambat sehingga antrean layanan menumpuk. Sikap Yoga yang paling tepat adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengunggah foto antrean ke media sosial agar rekan malu",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Langsung melaporkan semua rekan kepada pimpinan tanpa teguran",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Ikut datang terlambat agar tidak dianggap sok rajin",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Membiarkannya karena disiplin adalah urusan pimpinan",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Mengingatkan rekan secara baik dan memberi contoh dengan datang tepat waktu",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Disiplin kerja aparatur adalah bagian dari bela negara di bidang pelayanan publik. Teguran yang santun disertai keteladanan lebih efektif menumbuhkan kesadaran daripada mempermalukan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 19,
+    "category": "TWK",
+    "subCategory": "Pilar Negara",
+    "text": "Pengurus sebuah komunitas berencana memberikan beasiswa hanya kepada kerabat pengurus. Sebagian anggota keberatan. Sebagai anggota, sikap yang paling sesuai dengan nilai Pancasila adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengusulkan seleksi terbuka dengan kriteria yang disepakati melalui musyawarah",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Diam saja karena tidak termasuk calon penerima",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Membagi dana beasiswa sama rata kepada semua anggota",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Menolak rencana itu secara emosional dalam rapat",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Menyetujui rencana itu karena pengurus berhak menentukan",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Seleksi terbuka berdasarkan kriteria bersama mencerminkan sila keempat (musyawarah) dan sila kelima (keadilan sosial). Usulan ini memberi solusi, bukan sekadar menolak.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 20,
+    "category": "TWK",
+    "subCategory": "Pilar Negara",
+    "text": "Sebuah kabupaten menerapkan pendaftaran layanan kependudukan sepenuhnya secara daring. Banyak warga lanjut usia dan penyandang disabilitas kesulitan mengaksesnya. Berdasarkan amanat UUD 1945 tentang pelayanan yang layak, langkah yang paling tepat adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Membiarkan keluarga warga yang mengurus semua dokumen",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Menghentikan layanan daring dan kembali sepenuhnya ke layanan manual",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Menyediakan pendampingan dan loket bantuan tanpa menghentikan layanan digital",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Mewajibkan warga belajar sendiri menggunakan aplikasi",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Menunda layanan bagi warga yang belum memiliki ponsel pintar",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Negara bertanggung jawab menyediakan pelayanan umum yang layak bagi semua warga (Pasal 34 ayat 3 UUD 1945). Pendampingan menjaga inklusivitas tanpa mengorbankan kemajuan layanan digital.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 21,
+    "category": "TWK",
+    "subCategory": "Pilar Negara",
+    "text": "Seorang anak pejabat terlibat kecelakaan lalu lintas. Ia meminta penyidik memperlakukannya secara khusus karena kedudukan orang tuanya. Ketentuan Pasal 27 ayat (1) UUD 1945 menegaskan bahwa ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Perkara keluarga pejabat diselesaikan secara kekeluargaan",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Setiap warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Penyelesaian perkara boleh disesuaikan dengan status sosial",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Penyidik berwenang menentukan perlakuan berdasarkan jabatan",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pejabat dan keluarganya memperoleh perlindungan hukum tambahan",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Pasal 27 ayat (1) menyatakan semua warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan serta wajib menjunjung hukum tanpa kecuali. Status orang tua tidak boleh memengaruhi proses hukum.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 22,
+    "category": "TWK",
+    "subCategory": "Pilar Negara",
+    "text": "Sekelompok guru honorer menilai sebuah pasal dalam undang-undang tentang aparatur bertentangan dengan UUD 1945. Lembaga yang berwenang menguji undang-undang tersebut adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Komisi Yudisial",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Mahkamah Agung",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Mahkamah Konstitusi",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Dewan Perwakilan Rakyat",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Ombudsman Republik Indonesia",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Pasal 24C ayat (1) UUD 1945 memberi Mahkamah Konstitusi kewenangan menguji undang-undang terhadap UUD. Mahkamah Agung menguji peraturan di bawah undang-undang, sedangkan Komisi Yudisial menjaga perilaku hakim.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 23,
+    "category": "TWK",
+    "subCategory": "Pilar Negara",
+    "text": "Ki Hajar Dewantara memperjuangkan pendidikan yang terbuka bagi rakyat pribumi melalui Taman Siswa. Jika nilai perjuangannya diterapkan oleh pegawai dinas pendidikan masa kini, tindakan yang paling tepat adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Meningkatkan kompetensi pribadi agar segera naik jabatan",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Mengembangkan sekolah unggulan khusus di kota besar",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Menyusun program sekadar memenuhi target laporan tahunan",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Memprioritaskan bantuan bagi sekolah dengan nilai ujian tertinggi",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Memperluas akses pendidikan bagi anak dari keluarga kurang mampu dan daerah tertinggal",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Taman Siswa didirikan agar pendidikan dapat dinikmati seluruh rakyat, bukan hanya kalangan tertentu. Memperluas akses bagi kelompok yang tertinggal paling sejalan dengan semangat tersebut.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 24,
+    "category": "TWK",
+    "subCategory": "Pilar Negara",
+    "text": "Panitia penyusun anggaran dasar organisasi pemuda terbelah karena perbedaan pendapat tentang syarat keanggotaan. Nilai perjuangan para anggota BPUPKI yang paling relevan diterapkan adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menunda pembahasan sampai salah satu pihak mengalah",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Mengutamakan musyawarah dan kompromi demi kepentingan bersama",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Membagi organisasi menjadi dua sesuai kubu masing-masing",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Menyerahkan keputusan kepada anggota tertua",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Mengambil suara terbanyak secepatnya tanpa diskusi",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Para anggota BPUPKI berbeda pandangan tentang dasar negara, tetapi mencapai kesepakatan melalui musyawarah dan kompromi, misalnya dalam perumusan Piagam Jakarta. Semangat itulah yang relevan diterapkan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 25,
+    "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
+    "text": "Ibu menjemur pakaian di halaman pagi tadi.\nKalimat yang memiliki pola sama dengan kalimat di atas adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Kucing itu berlari sangat kencang.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Para siswa sedang belajar.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Mereka berangkat setelah hujan reda.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Paman memperbaiki sepeda di garasi kemarin sore.",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Adik tertidur di sofa.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Kalimat contoh berpola S-P-O-K-K (Ibu / menjemur / pakaian / di halaman / pagi tadi). Pola yang sama terdapat pada \"Paman / memperbaiki / sepeda / di garasi / kemarin sore\".",
+    "difficulty": "medium"
+  },
+  {
+    "id": 26,
+    "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
+    "text": "\"Warga desa itu menjadi petani kopi.\"\nPola kalimat tersebut adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "S-P-O",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "S-P-K",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "S-P-Pel",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "S-P-O-K",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "S-P-O-Pel",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "\"Menjadi\" adalah verba kopulatif yang tidak dapat dipasifkan, sehingga \"petani kopi\" berfungsi sebagai pelengkap, bukan objek. Polanya S-P-Pel.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 27,
+    "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
+    "text": "Bacalah paragraf berikut!\nPemanfaatan energi surya di Indonesia terus berkembang dalam lima tahun terakhir. Sejumlah gedung pemerintahan memasang panel surya di atap untuk menekan biaya listrik. Beberapa desa di wilayah timur juga mulai menikmati penerangan dari pembangkit tenaga surya komunal. Meski demikian, harga baterai penyimpan yang mahal dan kurangnya teknisi lokal masih menjadi hambatan. Karena itu, dukungan pembiayaan dan pelatihan tenaga teknis perlu diperluas.\nKalimat utama paragraf tersebut adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Desa di wilayah timur menikmati penerangan dari pembangkit tenaga surya.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Harga baterai penyimpan yang mahal menjadi hambatan.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Sejumlah gedung pemerintahan memasang panel surya di atap.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Dukungan pembiayaan dan pelatihan tenaga teknis perlu diperluas.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pemanfaatan energi surya di Indonesia terus berkembang dalam lima tahun terakhir.",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Kalimat pertama memuat gagasan umum yang dijelaskan oleh kalimat-kalimat berikutnya (contoh pemanfaatan, hambatan, dan saran). Paragraf ini deduktif, sehingga kalimat utamanya ada di awal.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 28,
+    "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
+    "text": "Bacalah paragraf berikut!\nPemerintah kota menjalankan sejumlah program untuk mengurangi sampah plastik. Toko modern diwajibkan tidak lagi menyediakan kantong plastik sekali pakai. Bank sampah dibentuk di setiap kelurahan agar warga dapat menukar sampah terpilah dengan tabungan. Sekolah-sekolah juga diajak membiasakan siswa membawa botol minum sendiri. Program-program ini diharapkan menurunkan volume sampah yang masuk ke tempat pembuangan akhir.\nIde pokok paragraf tersebut adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Berbagai program pemerintah kota untuk mengurangi sampah plastik",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Kebiasaan siswa membawa botol minum sendiri",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Penurunan volume sampah di tempat pembuangan akhir",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Larangan kantong plastik sekali pakai di toko modern",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pembentukan bank sampah di setiap kelurahan",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Seluruh kalimat penjelas membahas program-program pengurangan sampah plastik. Pilihan lain hanya merupakan rincian atau tujuan dari ide pokok tersebut.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 29,
+    "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
+    "text": "\"Menurut laporan panitia menyebutkan bahwa jumlah peserta seminar melebihi kapasitas ruangan yang telah disediakan.\"\nPerbaikan kalimat tersebut menjadi kalimat efektif adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menurut laporan panitia bahwa peserta seminar melebihi kapasitas ruangan.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Menurut laporan panitia, menyebutkan jumlah peserta seminar melebihi kapasitas ruangan.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Berdasarkan laporan panitia menyebutkan peserta seminar melebihi kapasitas.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Laporan panitia menyebutkan bahwa jumlah peserta seminar melebihi kapasitas ruangan yang disediakan.",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Menurut laporan dari panitia, jumlah peserta seminar menyebutkan melebihi kapasitas ruangan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Kalimat asal tidak memiliki subjek karena \"menurut laporan panitia\" berupa keterangan. Menghapus kata \"menurut\" menjadikan \"laporan panitia\" subjek dan \"menyebutkan\" predikat, sehingga kalimat menjadi efektif.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 30,
+    "category": "TWK",
+    "subCategory": "Bahasa Indonesia",
+    "text": "Bacalah teks berikut!\nJumlah sampah makanan rumah tangga di kota-kota besar terus meningkat. Sisa makanan yang menumpuk di tempat pembuangan menghasilkan gas metana yang memperparah pemanasan global. Pemerintah telah mengampanyekan gerakan belanja secukupnya dan mendorong restoran menyalurkan makanan berlebih kepada lembaga sosial. Namun, upaya itu tidak akan berhasil tanpa perubahan kebiasaan masyarakat dalam merencanakan belanja dan mengolah sisa makanan.\nSimpulan yang paling tepat adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sampah makanan merupakan penyebab utama pemanasan global.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Restoran wajib menyalurkan makanan berlebih kepada lembaga sosial.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Pengurangan sampah makanan memerlukan kebijakan pemerintah sekaligus perubahan kebiasaan masyarakat.",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Kampanye belanja secukupnya telah berhasil menurunkan sampah makanan.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Gas metana hanya berasal dari sisa makanan rumah tangga.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Teks menyebut upaya pemerintah, lalu menegaskan bahwa upaya itu bergantung pada perubahan kebiasaan masyarakat. Simpulan yang memadukan keduanya adalah pilihan C, sedangkan pilihan lain melebih-lebihkan atau tidak didukung teks.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 31,
+    "category": "TIU",
+    "subCategory": "Penalaran Deduktif",
+    "text": "Semua peserta pelatihan kepemimpinan wajib menyusun proyek perubahan.\nSebagian pegawai golongan III adalah peserta pelatihan kepemimpinan.\nKesimpulan yang pasti benar adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Semua yang menyusun proyek perubahan adalah pegawai golongan III.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Semua pegawai golongan III wajib menyusun proyek perubahan.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Tidak ada pegawai golongan III yang menyusun proyek perubahan.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Sebagian pegawai golongan III wajib menyusun proyek perubahan.",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Sebagian pegawai golongan III tidak wajib menyusun proyek perubahan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Pegawai golongan III yang menjadi peserta pelatihan pasti termasuk kelompok yang wajib menyusun proyek perubahan. Karena hanya sebagian golongan III yang menjadi peserta, kesimpulan yang pasti benar adalah sebagian golongan III wajib menyusun proyek perubahan. Pernyataan tentang golongan III lainnya tidak dapat dipastikan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 32,
+    "category": "TIU",
+    "subCategory": "Penalaran Analitis",
+    "text": "Sebuah ruang server dinyatakan berstatus darurat apabila suhu ruangan di atas 30°C, kelembapan di atas 70%, dan daya baterai cadangan di bawah 20% terjadi bersamaan. Saat berstatus darurat, sistem otomatis memindahkan beban ke pusat data cadangan.\nPagi ini suhu ruang server 32°C dan kelembapan 76%, sedangkan daya baterai cadangan masih 45%.\nSimpulan yang paling tepat adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Daya baterai cadangan menjadi penyebab utama kenaikan suhu.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Beban pasti sudah dipindahkan ke pusat data cadangan.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Kondisi ruang server belum memenuhi seluruh kriteria status darurat.",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Ruang server sudah berstatus darurat karena suhu dan kelembapan melewati batas.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pusat data cadangan tidak dapat digunakan pagi ini.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Status darurat mensyaratkan tiga kondisi terjadi bersamaan. Suhu dan kelembapan memenuhi batas, tetapi daya cadangan 45% belum berada di bawah 20%, sehingga kriteria belum terpenuhi seluruhnya. Simpulan lain tidak didukung informasi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 33,
+    "category": "TIU",
+    "subCategory": "Penalaran Analitis",
+    "text": "Pemerintah kota berencana mengubah lajur parkir di sepanjang Jalan Merdeka menjadi jalur sepeda. Para pemilik kafe di jalan tersebut khawatir pendapatan mereka turun.\nPernyataan yang paling MEMPERKUAT kekhawatiran pemilik kafe adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Survei menunjukkan tiga perempat pengunjung kafe datang dengan mobil dan parkir tepat di depan kafe.",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Pemerintah kota akan mengadakan festival kuliner di Jalan Merdeka.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Jalur sepeda di kota lain terbukti menambah jumlah pejalan kaki.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Sebagian karyawan kafe bersepeda ke tempat kerja.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pemerintah kota menyediakan gedung parkir 2 km dari Jalan Merdeka.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Kekhawatiran pemilik kafe makin kuat jika sebagian besar pelanggan bergantung pada parkir di depan kafe, karena lajur parkir itulah yang akan dihapus. Pilihan lain justru netral atau melemahkan kekhawatiran tersebut.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 34,
+    "category": "TIU",
+    "subCategory": "Penalaran Analitis",
+    "text": "Siswa yang rutin membaca cenderung memiliki kosakata yang luas. Namun, membaca saja belum cukup untuk menulis dengan baik karena keterampilan menulis juga memerlukan latihan dan umpan balik.\nPernyataan yang PALING TEPAT berdasarkan informasi tersebut adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Siswa yang rutin membaca pasti pandai menulis.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Siswa yang jarang membaca tidak mungkin menulis dengan baik.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Latihan menulis tidak diperlukan oleh siswa yang kosakatanya luas.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Kemampuan menulis yang baik didukung oleh membaca, latihan, dan umpan balik.",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Umpan balik lebih penting daripada kebiasaan membaca.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Informasi menyebut membaca memperluas kosakata, tetapi menulis juga memerlukan latihan dan umpan balik. Pernyataan yang memadukan ketiga faktor itulah yang tepat; pilihan lain menarik kesimpulan mutlak yang tidak didukung teks.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 35,
+    "category": "TIU",
+    "subCategory": "Penalaran Kuantitatif",
+    "text": "Sebuah instansi akan menggelar pelatihan untuk 360 peserta. Panitia menyiapkan kapasitas cadangan sekurang-kurangnya 10% lebih besar daripada jumlah peserta. Ruangan yang tersedia:\n• Aula: kapasitas 150 orang, biaya Rp400.000 per ruang\n• Kelas besar: kapasitas 60 orang, biaya Rp180.000 per ruang\n• Kelas kecil: kapasitas 30 orang, biaya Rp100.000 per ruang\nPanitia dapat memakai paling banyak 2 aula, 4 kelas besar, dan 6 kelas kecil. Kombinasi ruangan yang memenuhi kebutuhan dengan biaya paling rendah adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "2 aula dan 2 kelas besar",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "1 aula, 4 kelas besar, dan 1 kelas kecil",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "2 aula, 1 kelas besar, dan 2 kelas kecil",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "2 aula, 1 kelas besar, dan 1 kelas kecil",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "1 aula, 3 kelas besar, dan 3 kelas kecil",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Kapasitas minimum = 360 + 10% × 360 = 396 orang. A: 420 orang, Rp1.160.000. B: 420 orang, Rp1.220.000. C: 420 orang, Rp1.180.000. D: hanya 390 orang (tidak memenuhi). E: 420 orang, Rp1.240.000. Biaya terendah yang memenuhi adalah 2 aula dan 2 kelas besar.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 36,
+    "category": "TIU",
+    "subCategory": "Penalaran Kuantitatif",
+    "text": "Panitia study tour akan memberangkatkan 260 peserta dan menyiapkan kursi cadangan sekurang-kurangnya 10%. Kendaraan yang tersedia:\n• Bus besar: 55 kursi, Rp1.200.000\n• Bus sedang: 35 kursi, Rp800.000\n• Minibus: 15 kursi, Rp400.000\nPanitia dapat menyewa paling banyak 4 bus besar, 4 bus sedang, dan 6 minibus. Kombinasi kendaraan yang memenuhi kebutuhan dengan biaya paling rendah adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "4 bus besar, 1 bus sedang, dan 1 minibus",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "4 bus besar dan 2 bus sedang",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "3 bus besar, 3 bus sedang, dan 1 minibus",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "4 bus besar, 1 bus sedang, dan 3 minibus",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "3 bus besar dan 4 bus sedang",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Kebutuhan kursi = 260 + 26 = 286. A: 270 kursi (kurang). B: 290 kursi, Rp6.400.000. C: 285 kursi (kurang). D: 300 kursi, Rp6.800.000. E: 305 kursi, Rp6.800.000. Pilihan termurah yang memenuhi adalah 4 bus besar dan 2 bus sedang.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 37,
+    "category": "TIU",
+    "subCategory": "Penalaran Analitis",
+    "text": "Enam orang, yaitu Rani, Sinta, Tono, Umar, Vina, dan Wawan, duduk mengelilingi meja bundar dengan posisi saling menghadap ke tengah. Arah kanan seseorang adalah searah jarum jam.\n1. Rani duduk berhadapan dengan Umar.\n2. Sinta duduk tepat di sebelah kanan Rani.\n3. Vina duduk tepat di sebelah kiri Umar.\n4. Tono tidak duduk bersebelahan dengan Rani.\nJika dibaca searah jarum jam mulai dari Rani, susunan tempat duduk yang benar adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rani – Sinta – Tono – Umar – Vina – Wawan",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Rani – Sinta – Vina – Umar – Tono – Wawan",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Rani – Vina – Sinta – Umar – Tono – Wawan",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Rani – Wawan – Vina – Umar – Tono – Sinta",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Rani – Sinta – Vina – Umar – Wawan – Tono",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Tempatkan Rani di kursi 1; Umar di hadapannya (kursi 4). Sinta tepat di kanan Rani (kursi 2). Kiri Umar berlawanan jarum jam, yaitu kursi 3, ditempati Vina. Kursi 5 dan 6 untuk Tono dan Wawan; kursi 6 bersebelahan dengan Rani sehingga Tono di kursi 5 dan Wawan di kursi 6.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 38,
+    "category": "TIU",
+    "subCategory": "Deret Angka",
+    "text": "Perhatikan nilai setiap suku berikut!\nSuku ke-1 = 5\nSuku ke-2 = 12\nSuku ke-3 = 23\nSuku ke-4 = 38\nSuku ke-5 = P\nNilai P adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "55",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "56",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "57",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "58",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "59",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Selisih antarsuku: 7, 11, 15, sehingga selisih bertambah 4. Selisih berikutnya 19, jadi P = 38 + 19 = 57.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 39,
+    "category": "TIU",
+    "subCategory": "Penalaran Kuantitatif",
+    "text": "Perhatikan bilangan pada segitiga P dan Q pada gambar!\nBilangan di dalam segitiga P diperoleh dari operasi aritmetika terhadap tiga bilangan di sekelilingnya. Jika aturan yang sama berlaku pada segitiga Q, bilangan pengganti tanda tanya adalah ....",
+    "image": "/images/questions/2026/tryout-35-tiu-09.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "30",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "32",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "34",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "36",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "38",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Pada segitiga P: (4 + 2) × 3 = 18, yaitu jumlah dua bilangan di sisi kiri dan kanan dikalikan bilangan di bawah. Pada segitiga Q: (5 + 3) × 4 = 32.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 40,
+    "category": "TIU",
+    "subCategory": "Figural Serial",
+    "text": "Perhatikan rangkaian gambar 1 sampai 4. Gambar manakah yang paling tepat menjadi gambar ke-5?",
+    "image": "/images/questions/2026/tryout-35-tiu-10.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gambar A",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Gambar B",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Gambar C",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Gambar D",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Gambar E",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Dari gambar ke gambar, panah berputar 45° searah jarum jam dan jumlah titik hitam bertambah satu. Gambar ke-5 adalah panah yang menunjuk lurus ke bawah dengan lima titik hitam.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 41,
+    "category": "TIU",
+    "subCategory": "Figural Ketidaksamaan",
+    "text": "Gambar manakah yang TIDAK memiliki kesamaan dengan gambar lainnya?",
+    "image": "/images/questions/2026/tryout-35-tiu-11.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gambar A",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Gambar B",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Gambar C",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Gambar D",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Gambar E",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Pada setiap gambar, jumlah titik di bawah bangun sama dengan jumlah sisi bangunnya: segitiga 3, persegi 4, segilima 5, segienam 6. Gambar D berupa belah ketupat (4 sisi) tetapi hanya memiliki 3 titik.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 42,
+    "category": "TIU",
+    "subCategory": "Figural Analogi",
+    "text": "Tentukan gambar yang tepat untuk mengganti tanda tanya sehingga hubungan gambar ketiga dengan gambar keempat sama dengan hubungan gambar pertama dengan gambar kedua.",
+    "image": "/images/questions/2026/tryout-35-tiu-12.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gambar A",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Gambar B",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Gambar C",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Gambar D",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Gambar E",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Bangun besar bergaris tepi dan bangun kecil hitam bertukar peran: bangun luar menjadi kecil hitam di dalam, sedangkan bangun dalam menjadi bangun besar di luar. Persegi besar berisi bintang kecil berubah menjadi bintang besar berisi persegi kecil hitam.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 43,
+    "category": "TIU",
+    "subCategory": "Figural Matriks",
+    "text": "Tentukan gambar yang tepat untuk mengisi tanda tanya pada matriks berikut!",
+    "image": "/images/questions/2026/tryout-35-tiu-13.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gambar A",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Gambar B",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Gambar C",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Gambar D",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Gambar E",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Setiap baris dan kolom memuat satu kelompok lingkaran, persegi, dan segitiga, masing-masing dengan jumlah 1, 2, dan 3 buah. Sel kosong harus berisi bangun dan jumlah yang belum muncul di baris ketiga dan kolom ketiga, yaitu 2 lingkaran hitam.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 44,
+    "category": "TIU",
+    "subCategory": "Kecukupan Data",
+    "text": "Mobil A menempuh 150 km dengan kecepatan 50 km/jam selama 3 jam. Mobil B menempuh 210 km dengan kecepatan v km/jam selama t jam.\nPertanyaan: Apakah waktu tempuh Mobil B lebih dari 3,5 jam?\n(1) Kecepatan Mobil B kurang dari 70 km/jam.\n(2) Kecepatan Mobil B adalah 56 km/jam.",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Dari (1), t = 210/v > 3 jam, tetapi belum tentu lebih dari 3,5 jam (misalnya v = 65 menghasilkan t ≈ 3,2 jam). Dari (2), t = 210/56 = 3,75 jam, jelas lebih dari 3,5 jam. Jadi hanya pernyataan (2) yang cukup.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 45,
+    "category": "TIU",
+    "subCategory": "Kecukupan Data",
+    "text": "Mesin A mencetak 150 lembar brosur dalam 5 jam. Kecepatan Mesin B belum diketahui.\nPertanyaan: Apakah Mesin A dan Mesin B bersama-sama dapat mencetak lebih dari 400 lembar dalam 8 jam?\n(1) Kecepatan Mesin B 25% lebih lambat daripada Mesin A.\n(2) Mesin B mencetak 180 lembar dalam 9 jam.",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Mesin A = 30 lembar/jam, sehingga dalam 8 jam menghasilkan 240 lembar. Dari (1), B = 22,5 lembar/jam → 180 lembar; total 420 (ya). Dari (2), B = 20 lembar/jam → 160 lembar; total 400 (tidak lebih dari 400). Masing-masing pernyataan memberi jawaban pasti, sehingga keduanya cukup.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 46,
+    "category": "TIU",
+    "subCategory": "Kecukupan Data",
+    "text": "Bus A menempuh 240 km dalam 4 jam. Bus B menempuh 300 km dengan kecepatan v km/jam.\nPertanyaan: Apakah waktu tempuh Bus B kurang dari 5 jam?\n(1) Kecepatan Bus B lebih tinggi daripada kecepatan Bus A.\n(2) Bus B berangkat pukul 07.00.",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Kecepatan Bus A 60 km/jam. Dari (1), v > 60 sehingga t = 300/v < 5 jam (pasti ya). Pernyataan (2) hanya menyebut jam berangkat dan tidak menentukan lama perjalanan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 47,
+    "category": "TIU",
+    "subCategory": "Kecukupan Data",
+    "text": "Tim A yang beranggotakan 12 orang menyelesaikan sebuah pekerjaan dalam 30 hari.\nPertanyaan: Berapa hari yang diperlukan Tim B untuk menyelesaikan pekerjaan yang sama?\n(1) Tim B beranggotakan 18 orang.\n(2) Produktivitas setiap anggota Tim B sama dengan anggota Tim A.",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Pekerjaan setara 12 × 30 = 360 orang-hari. Jumlah anggota Tim B (1) dan kesetaraan produktivitas (2) sama-sama dibutuhkan: 360 ÷ 18 = 20 hari. Satu pernyataan saja belum cukup.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 48,
+    "category": "TIU",
+    "subCategory": "Kecukupan Data",
+    "text": "Jumlah pengunjung perpustakaan pada Senin sampai Kamis berturut-turut 180, 230, 280, dan 330 orang.\nPertanyaan: Berapa jumlah pengunjung pada hari Jumat?\n(1) Jumlah pengunjung Senin sampai Jumat membentuk barisan aritmetika.\n(2) Jumlah pengunjung hari Jumat 50 orang lebih banyak daripada hari Kamis.",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Dari (1), beda barisan 50 sehingga Jumat = 330 + 50 = 380. Dari (2), Jumat = 330 + 50 = 380. Masing-masing pernyataan cukup.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 49,
+    "category": "TIU",
+    "subCategory": "Kecukupan Data",
+    "text": "Seorang pelamar memperoleh nilai tes kompetensi 70 dan nilai wawancara 85.\nPertanyaan: Berapakah nilai akhir pelamar tersebut?\n(1) Tes kompetensi memiliki bobot lebih besar daripada wawancara.\n(2) Bobot wawancara 40% dan total bobot kedua tahap 100%.",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Pernyataan (1) tidak menyebut besar bobot. Dari (2), bobot tes 60% sehingga nilai akhir = 0,6 × 70 + 0,4 × 85 = 42 + 34 = 76. Hanya (2) yang cukup.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 50,
+    "category": "TIU",
+    "subCategory": "Kecukupan Data",
+    "text": "Jarak kota A ke kota B adalah 240 km dan jarak kota C ke kota B adalah 90 km.\nPertanyaan: Berapa jarak kota A ke kota C?\n(1) Kota C terletak di antara kota A dan kota B pada jalan yang sama.\n(2) Kecepatan rata-rata kendaraan dari kota A ke kota C adalah 60 km/jam.",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Dari (1), jarak A–C = 240 − 90 = 150 km. Pernyataan (2) memberi kecepatan tanpa waktu tempuh sehingga jarak tidak dapat dihitung.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 51,
+    "category": "TIU",
+    "subCategory": "Kecukupan Data",
+    "text": "Jumlah transaksi sebuah toko pada Januari 120, Maret 150, dan April 170, sedangkan Februari belum diketahui.\nPertanyaan: Berapa jumlah transaksi pada bulan Februari?\n(1) Transaksi Februari lebih banyak daripada Januari.\n(2) Transaksi Februari lebih sedikit daripada Maret.",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Gabungan kedua pernyataan hanya memberi rentang 120 < Februari < 150, sehingga nilainya tidak dapat dipastikan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 52,
+    "category": "TIU",
+    "subCategory": "Kecukupan Data",
+    "text": "Pada 2024, sebuah perusahaan memiliki 150 pegawai tetap dan 90 pegawai kontrak. Pada 2025, jumlah pegawai tetap menjadi 165.\nPertanyaan: Berapa jumlah pegawai kontrak pada 2025?\n(1) Total pegawai pada 2025 adalah 265 orang.\n(2) Jumlah pegawai kontrak pada 2025 lebih banyak daripada 2024.",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Dari (1), pegawai kontrak 2025 = 265 − 165 = 100 orang. Pernyataan (2) hanya menyatakan bertambah tanpa angka pasti.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 53,
+    "category": "TIU",
+    "subCategory": "Kecukupan Data",
+    "text": "Pertanyaan: Berapakah nilai 3a − b?\n(1) a = 5\n(2) 6a − 2b = 22",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup DAN pernyataan (2) SAJA cukup.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan (2) TIDAK cukup untuk menjawab pertanyaan.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Dari (2), 6a − 2b = 2(3a − b) = 22, sehingga 3a − b = 11. Pernyataan (1) saja tidak cukup karena nilai b tidak diketahui.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 54,
+    "category": "TIU",
+    "subCategory": "Hitung Cepat",
+    "text": "Bilangan yang paling mendekati hasil dari 3.214 ÷ 51 × 13 adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "820",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "830",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "840",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "850",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "860",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "3.214 ÷ 51 ≈ 63,02; kemudian 63,02 × 13 ≈ 819,3. Bilangan terdekat adalah 820.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 55,
+    "category": "TIU",
+    "subCategory": "Hitung Cepat",
+    "text": "Bilangan yang paling mendekati hasil dari (3/8 × 65) + √150 adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "31",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "33",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "35",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "37",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "39",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "3/8 × 65 = 24,375 dan √150 ≈ 12,25. Jumlahnya ≈ 36,6, paling dekat dengan 37.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 56,
+    "category": "TIU",
+    "subCategory": "Hitung Cepat",
+    "text": "Bilangan yang paling mendekati hasil dari (2/7 × 49,5) + (3,5 × 6) adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "31",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "33",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "35",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "37",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "39",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "2/7 × 49,5 ≈ 14,14 dan 3,5 × 6 = 21. Jumlahnya ≈ 35,14, paling dekat dengan 35.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 57,
+    "category": "TIU",
+    "subCategory": "Hitung Cepat",
+    "text": "Pasangan perkalian yang memiliki hasil sama adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "144 × 260 dan 150 × 240",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "160 × 230 dan 150 × 240",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "180 × 190 dan 150 × 240",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "125 × 280 dan 150 × 240",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "120 × 300 dan 150 × 240",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "150 × 240 = 36.000. Hasil pasangan lainnya: 125 × 280 = 35.000; 180 × 190 = 34.200; 160 × 230 = 36.800; 120 × 300 = 36.000; 144 × 260 = 37.440. Yang sama hanya 120 × 300.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 58,
+    "category": "TIU",
+    "subCategory": "Hitung Cepat",
+    "text": "Pasangan perkalian yang menunjukkan nilai sama adalah ....",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "180 × 225 sama dengan 150 × 270",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "175 × 240 sama dengan 210 × 190",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "135 × 300 sama dengan 150 × 280",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "125 × 320 sama dengan 160 × 240",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "225 × 160 sama dengan 240 × 155",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "180 × 225 = 40.500 dan 150 × 270 = 40.500. Pasangan lain tidak sama: 42.000 vs 39.900; 40.000 vs 38.400; 40.500 vs 42.000; 36.000 vs 37.200.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 59,
+    "category": "TIU",
+    "subCategory": "Deret Angka",
+    "text": "Perhatikan tabel pada gambar! Nilai yang tepat untuk menggantikan tanda tanya adalah ....",
+    "image": "/images/questions/2026/tryout-35-tiu-29.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "30",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "32",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "34",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "36",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "38",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Pada setiap baris, kolom kedua = kolom pertama dikali 3, 4, lalu 5, dan kolom ketiga = kolom kedua − kolom pertama (15 − 5 = 10; 24 − 6 = 18). Baris ketiga: 8 × 5 = 40, sehingga 40 − 8 = 32.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 60,
+    "category": "TIU",
+    "subCategory": "Deret Angka",
+    "text": "Perhatikan tabel pada gambar! Nilai X adalah ....",
+    "image": "/images/questions/2026/tryout-35-tiu-30.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "21",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "22",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "23",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "24",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "25",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Kolom ketiga = kolom pertama × kolom kedua + 1: 2 × 5 + 1 = 11 dan 3 × 4 + 1 = 13. Baris ketiga: 4 × 6 + 1 = 25.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 61,
+    "category": "TIU",
+    "subCategory": "Deret Angka",
+    "text": "Perhatikan tabel pada gambar! Nilai X adalah ....",
+    "image": "/images/questions/2026/tryout-35-tiu-31.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "27",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "28",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "29",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "30",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "31",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Kolom ketiga adalah rata-rata dua kolom pertama: (12 + 18)/2 = 15 dan (20 + 8)/2 = 14. Baris ketiga: (30 + 26)/2 = 28.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 62,
+    "category": "TIU",
+    "subCategory": "Deret Angka",
+    "text": "Perhatikan tabel pada gambar! Nilai X adalah ....",
+    "image": "/images/questions/2026/tryout-35-tiu-32.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "30",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "32",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "34",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "36",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "38",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Kolom ketiga = kuadrat kolom pertama + kuadrat kolom kedua: 2² + 3² = 13 dan 4² + 1² = 17. Baris ketiga: 3² + 5² = 9 + 25 = 34.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 63,
+    "category": "TIU",
+    "subCategory": "Penalaran Kuantitatif",
+    "text": "Sebuah gudang logistik akan mengirim 1.540 paket menggunakan 22 truk. Menjelang keberangkatan, 3 truk rusak. Setiap truk yang tersisa dapat mengangkut paling banyak 80 paket. Apakah seluruh paket dapat dikirim dalam satu kali perjalanan?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tidak bisa, karena kapasitas 19 truk hanya 1.520 paket.",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Bisa, karena 19 truk mampu mengangkut 1.540 paket.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Bisa, karena rata-rata muatan per truk hanya 70 paket.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Bisa, karena muatan setiap truk dapat ditambah.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Tidak bisa, karena 3 truk rusak mengurangi kapasitas sebanyak 300 paket.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Truk yang tersisa 22 − 3 = 19 dengan kapasitas 19 × 80 = 1.520 paket. Kapasitas ini kurang 20 paket dari kebutuhan 1.540, sehingga pengiriman tidak bisa selesai dalam satu perjalanan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 64,
+    "category": "TIU",
+    "subCategory": "Penalaran Kuantitatif",
+    "text": "Sebuah peternakan memiliki 12 kandang. Setiap kandang dapat menampung paling banyak 30 ekor ayam. Saat ini terdapat 335 ekor ayam, lalu peternak membeli 30 ekor lagi. Apakah seluruh ayam dapat ditampung?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Bisa, karena ayam baru dapat ditempatkan di satu kandang.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Bisa, karena kapasitas kandang 365 ekor.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Bisa, karena setiap kandang masih menyisakan tempat.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Tidak bisa, karena jumlah ayam bertambah 10%.",
+        "score": 0
+      },
+      {
+        "id": "E",
+        "text": "Tidak bisa, karena kapasitas kandang hanya 360 ekor.",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Kapasitas = 12 × 30 = 360 ekor, sedangkan jumlah ayam menjadi 335 + 30 = 365 ekor. Masih kelebihan 5 ekor, sehingga tidak semuanya dapat ditampung.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 65,
+    "category": "TIU",
+    "subCategory": "Penalaran Kuantitatif",
+    "text": "Sebuah gudang menyiapkan 1.800 kotak bantuan yang akan dikirim dengan 15 truk. Tiga truk mengalami kerusakan. Setiap truk dapat mengangkut paling banyak 150 kotak. Apakah seluruh kotak dapat dikirim sekaligus?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Bisa, karena kapasitas 15 truk adalah 2.250 kotak.",
+        "score": 0
+      },
+      {
+        "id": "B",
+        "text": "Bisa, karena muatan setiap truk dapat dilebihkan.",
+        "score": 0
+      },
+      {
+        "id": "C",
+        "text": "Tidak bisa, karena kapasitas tersisa hanya 1.650 kotak.",
+        "score": 0
+      },
+      {
+        "id": "D",
+        "text": "Bisa, karena 12 truk yang tersisa tepat mampu mengangkut 1.800 kotak.",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Tidak bisa, karena 3 truk rusak.",
+        "score": 0
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Truk yang dapat dipakai 15 − 3 = 12 dengan kapasitas 12 × 150 = 1.800 kotak, tepat sama dengan jumlah kotak. Pengiriman bisa dilakukan sekaligus tanpa melebihi muatan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 66,
+    "category": "TKP",
+    "subCategory": "Pelayanan Publik",
+    "text": "Lima belas menit sebelum loket tutup, seorang warga datang dari desa yang jauh untuk mengurus akta kelahiran anaknya. Ia meminta berkasnya tetap diproses hari itu. Bagaimana Anda menyikapinya?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Memeriksa kelengkapan berkas dan kapasitas layanan, lalu memproses atau menawarkan alternatif resmi seperti antrean prioritas besok",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Menyarankan warga datang lagi lebih pagi lain kali",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Menolak dengan sopan karena jam layanan hampir habis",
+        "score": 2
+      },
+      {
+        "id": "D",
+        "text": "Mengarahkan warga ke petugas informasi",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Menerima berkas tanpa memeriksa lalu memprosesnya keesokan hari",
+        "score": 3
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Pelayan publik yang baik memeriksa kemungkinan terlebih dahulu dan tetap memberi solusi sah, bukan langsung menolak atau menerima tanpa kepastian. Poin: A=5, D=4, E=3, C=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 67,
+    "category": "TKP",
+    "subCategory": "Pelayanan Publik",
+    "text": "Seorang pedagang kecil mengeluhkan biaya retribusi izin usaha yang dirasa memberatkan dan meminta keringanan. Apa langkah yang Anda prioritaskan?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menyarankan pedagang mengajukan keberatan ke DPRD",
+        "score": 3
+      },
+      {
+        "id": "B",
+        "text": "Memberi potongan biaya atas kebijakan sendiri",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Menjelaskan ketentuan tarif dan menginformasikan skema keringanan resmi beserta syaratnya jika tersedia",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Menjelaskan bahwa tarif sudah ditetapkan dan tidak dapat diubah",
+        "score": 2
+      },
+      {
+        "id": "E",
+        "text": "Mencatat keluhan sebagai bahan evaluasi kebijakan",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Petugas tidak boleh mengubah tarif sendiri, tetapi wajib membantu warga mengetahui fasilitas keringanan yang sah. Poin: C=5, E=4, A=3, D=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 68,
+    "category": "TKP",
+    "subCategory": "Pelayanan Publik",
+    "text": "Seorang warga ingin menyampaikan keluhan tentang petugas, tetapi takut identitasnya diketahui dan pelayanannya dipersulit. Bagaimana Anda meresponsnya?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menyarankan warga menyampaikan keluhan langsung kepada petugas tersebut",
+        "score": 2
+      },
+      {
+        "id": "B",
+        "text": "Meminta warga menuliskan nama lengkap agar keluhannya dapat ditindaklanjuti",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Menjelaskan kanal pengaduan resmi yang menjamin kerahasiaan pelapor dan membantu proses pengisiannya",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Menerima keluhan secara lisan tanpa mencatatnya",
+        "score": 1
+      },
+      {
+        "id": "E",
+        "text": "Mengarahkan warga ke kotak saran",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Jaminan kerahasiaan mendorong warga berani melapor. Membantu warga memakai kanal pengaduan resmi adalah respons yang paling melindungi dan menindaklanjuti. Poin: C=5, E=4, B=3, A=2, D=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 69,
+    "category": "TKP",
+    "subCategory": "Pelayanan Publik",
+    "text": "Situs instansi masih memuat formulir versi lama, padahal kantor sudah memakai formulir baru. Seorang warga datang membawa formulir lama yang sudah diisi lengkap. Apa tindakan Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Memproses formulir lama dan memberi tahu warga untuk memakai formulir baru lain kali",
+        "score": 4
+      },
+      {
+        "id": "B",
+        "text": "Menolak formulir lama dan meminta warga mengisi ulang di rumah",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Membantu memindahkan data ke formulir baru di tempat, lalu melaporkan situs yang belum diperbarui",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Menerima formulir lama tanpa catatan apa pun",
+        "score": 2
+      },
+      {
+        "id": "E",
+        "text": "Meminta warga mengisi formulir baru di loket",
+        "score": 3
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Kesalahan informasi berasal dari instansi, sehingga warga tidak boleh dirugikan. Membantu di tempat sekaligus memperbaiki sumber masalah adalah respons terbaik. Poin: C=5, A=4, E=3, D=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 70,
+    "category": "TKP",
+    "subCategory": "Pelayanan Publik",
+    "text": "Seorang pemohon sudah mengunggah dokumen secara daring, tetapi petugas di loket memintanya membawa salinan cetak. Pemohon bingung karena arahan di situs berbeda. Apa langkah yang paling tepat?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menjelaskan bahwa informasi di situs mungkin keliru",
+        "score": 1
+      },
+      {
+        "id": "B",
+        "text": "Menyarankan pemohon membawa keduanya agar aman",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Meminta pemohon tetap membawa salinan cetak sesuai arahan petugas",
+        "score": 2
+      },
+      {
+        "id": "D",
+        "text": "Menyerahkan keputusan kepada atasan",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Memastikan ketentuan yang berlaku, memproses sesuai ketentuan itu, dan mengusulkan penyamaan informasi",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Kepastian prosedur harus dicek terlebih dahulu agar warga tidak dibebani syarat yang tidak perlu, lalu informasi yang berbeda diselaraskan. Poin: E=5, D=4, B=3, C=2, A=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 71,
+    "category": "TKP",
+    "subCategory": "Pelayanan Publik",
+    "text": "Instansi Anda berencana mengubah jam pelayanan. Warga menyampaikan usulan yang beragam sesuai kebutuhan masing-masing. Bagaimana Anda menyikapinya?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Membatalkan perubahan jam layanan",
+        "score": 2
+      },
+      {
+        "id": "B",
+        "text": "Menghimpun dan menganalisis kebutuhan warga, lalu mengusulkan jam layanan yang mengakomodasi sebagian besar kebutuhan",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Mengikuti usulan yang paling banyak disampaikan",
+        "score": 4
+      },
+      {
+        "id": "D",
+        "text": "Mengumumkan jam baru dan menerima masukan setelahnya",
+        "score": 3
+      },
+      {
+        "id": "E",
+        "text": "Menetapkan jam baru sesuai kebiasaan pegawai",
+        "score": 1
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Kebijakan pelayanan sebaiknya disusun berdasarkan analisis kebutuhan pengguna sehingga paling banyak warga terlayani. Poin: B=5, C=4, D=3, A=2, E=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 72,
+    "category": "TKP",
+    "subCategory": "Pelayanan Publik",
+    "text": "Warga dari desa terpencil mengeluhkan mahalnya ongkos perjalanan ke kantor kecamatan dan mengusulkan adanya layanan keliling. Apa langkah yang Anda pilih?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Meneruskan usulan kepada pimpinan disertai data jumlah warga dan jarak tempuh",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Menyarankan warga mengurus secara kolektif melalui perangkat desa",
+        "score": 4
+      },
+      {
+        "id": "C",
+        "text": "Mencatat usulan untuk dibahas tahun depan",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Berjanji layanan keliling akan segera dilaksanakan",
+        "score": 2
+      },
+      {
+        "id": "E",
+        "text": "Menjelaskan bahwa layanan hanya tersedia di kantor",
+        "score": 1
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Usulan warga perlu diteruskan dengan data pendukung agar pimpinan dapat mengambil keputusan tepat. Menjanjikan sesuatu di luar kewenangan justru menimbulkan harapan palsu. Poin: A=5, B=4, C=3, D=2, E=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 73,
+    "category": "TKP",
+    "subCategory": "Pelayanan Publik",
+    "text": "Di media sosial resmi instansi, seorang warga mengeluhkan antrean yang lambat, lalu banyak pengguna lain ikut mengeluh. Bagaimana Anda meresponsnya?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Meneruskan komentar kepada atasan tanpa membalasnya",
+        "score": 4
+      },
+      {
+        "id": "B",
+        "text": "Menyampaikan permohonan maaf, menjelaskan langkah perbaikan, dan menyediakan kanal tindak lanjut",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Membalas dengan penjelasan bahwa antrean disebabkan jumlah pemohon yang banyak",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Menghapus komentar agar tidak mencoreng citra instansi",
+        "score": 1
+      },
+      {
+        "id": "E",
+        "text": "Mengabaikan komentar karena akan reda dengan sendirinya",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Respons terbuka yang mengakui masalah, menjelaskan perbaikan, dan menyediakan tindak lanjut membangun kepercayaan publik. Poin: B=5, A=4, C=3, E=2, D=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 74,
+    "category": "TKP",
+    "subCategory": "Jejaring Kerja",
+    "text": "Anda membutuhkan data dari unit lain untuk laporan yang tenggatnya lusa, tetapi rekan di unit tersebut belum juga mengirimkannya. Bagaimana Anda menyikapinya?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menunggu sampai rekan mengirimkannya",
+        "score": 1
+      },
+      {
+        "id": "B",
+        "text": "Melaporkan keterlambatan kepada pimpinan unit tersebut",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Menghubungi rekan langsung, menjelaskan tenggat, dan menyepakati waktu pengiriman",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Meminta data itu kepada rekan lain di unit yang sama",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Menyusun laporan tanpa data tersebut",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Komunikasi langsung yang menjelaskan kebutuhan dan menyepakati waktu adalah cara efektif membangun kerja sama lintas unit. Poin: C=5, D=4, B=3, E=2, A=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 75,
+    "category": "TKP",
+    "subCategory": "Jejaring Kerja",
+    "text": "Unit Anda dan unit lain ternyata sama-sama merencanakan sosialisasi dengan sasaran yang sama pada bulan yang sama. Apa langkah yang Anda pilih?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Meminta pimpinan memilih salah satu kegiatan",
+        "score": 4
+      },
+      {
+        "id": "B",
+        "text": "Memajukan jadwal kegiatan agar lebih dahulu terlaksana",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Tetap melaksanakan rencana unit sendiri",
+        "score": 2
+      },
+      {
+        "id": "D",
+        "text": "Mengusulkan koordinasi untuk menggabungkan atau membagi kegiatan agar tidak tumpang tindih",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Mengalah dan membatalkan kegiatan unit sendiri",
+        "score": 3
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Koordinasi lintas unit mencegah pemborosan anggaran dan kebingungan sasaran, sekaligus memperkuat jejaring kerja. Poin: D=5, A=4, E=3, C=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 76,
+    "category": "TKP",
+    "subCategory": "Jejaring Kerja",
+    "text": "Anda baru dipindahkan ke kantor wilayah dan perlu membangun relasi profesional dengan rekan dari berbagai unit untuk menunjang tugas ke depan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Memperkenalkan diri, mempelajari tugas tiap unit, dan aktif dalam forum koordinasi",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Menunggu rekan lain yang lebih dahulu menyapa",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Menghubungi rekan unit lain hanya saat membutuhkan bantuan",
+        "score": 2
+      },
+      {
+        "id": "D",
+        "text": "Berkenalan hanya dengan rekan satu unit",
+        "score": 3
+      },
+      {
+        "id": "E",
+        "text": "Mengikuti kegiatan informal kantor sesekali",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Jejaring kerja dibangun secara proaktif, bukan hanya saat membutuhkan. Mengenal tugas tiap unit memudahkan kolaborasi. Poin: A=5, E=4, D=3, C=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 77,
+    "category": "TKP",
+    "subCategory": "Jejaring Kerja",
+    "text": "Dua rekan dari unit berbeda mengusulkan metode pelaksanaan yang berbeda untuk kegiatan bersama. Keduanya memiliki alasan yang masuk akal. Apa langkah Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Memilih metode dari rekan yang lebih senior",
+        "score": 2
+      },
+      {
+        "id": "B",
+        "text": "Memakai kedua metode bergantian",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Menyerahkan keputusan kepada pimpinan",
+        "score": 4
+      },
+      {
+        "id": "D",
+        "text": "Memilih metode yang paling mudah dikerjakan",
+        "score": 1
+      },
+      {
+        "id": "E",
+        "text": "Membandingkan kelebihan dan kekurangan kedua metode bersama mereka lalu menyepakati yang paling sesuai tujuan",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Diskusi yang menimbang kelebihan dan kekurangan berdasarkan tujuan kegiatan menghasilkan keputusan yang dapat diterima kedua pihak. Poin: E=5, C=4, B=3, A=2, D=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 78,
+    "category": "TKP",
+    "subCategory": "Jejaring Kerja",
+    "text": "Rekan dari unit lain mulai enggan bekerja sama dengan Anda setelah terjadi salah paham soal pembagian tugas. Bagaimana Anda membangun kembali kolaborasi?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengajak rekan berdiskusi, mengklarifikasi salah paham, dan menyepakati pembagian tugas yang jelas",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Mengirim pesan permintaan maaf secara singkat",
+        "score": 4
+      },
+      {
+        "id": "C",
+        "text": "Menghindari kerja sama dengan rekan tersebut",
+        "score": 1
+      },
+      {
+        "id": "D",
+        "text": "Menunggu rekan tersebut mendekat lebih dahulu",
+        "score": 3
+      },
+      {
+        "id": "E",
+        "text": "Meminta pimpinan menegur rekan tersebut",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Klarifikasi terbuka dan kesepakatan baru memulihkan kepercayaan serta mencegah salah paham berulang. Poin: A=5, B=4, D=3, E=2, C=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 79,
+    "category": "TKP",
+    "subCategory": "Jejaring Kerja",
+    "text": "Dalam proyek lintas unit, setiap tim mengirim laporan dengan format berbeda sehingga data sulit digabungkan. Apa langkah yang Anda pilih?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengusulkan templat laporan bersama dan menyepakatinya dengan semua tim",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Menggabungkan sendiri semua laporan meskipun memakan waktu lama",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Meminta setiap tim memperbaiki laporannya tanpa panduan",
+        "score": 2
+      },
+      {
+        "id": "D",
+        "text": "Melaporkan masalah ini kepada pimpinan proyek",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Memakai laporan yang formatnya paling rapi saja",
+        "score": 1
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Standar format yang disepakati bersama menyelesaikan akar masalah dan memperlancar kerja lintas unit selanjutnya. Poin: A=5, D=4, B=3, C=2, E=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 80,
+    "category": "TKP",
+    "subCategory": "Jejaring Kerja",
+    "text": "Masukan dari rekan unit lain tidak tercantum dalam draf akhir dokumen bersama, sehingga ia merasa kontribusinya diabaikan. Bagaimana Anda menyikapinya?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mencantumkan semua masukannya tanpa diperiksa",
+        "score": 3
+      },
+      {
+        "id": "B",
+        "text": "Menyarankan ia menyampaikan keberatan kepada pimpinan",
+        "score": 2
+      },
+      {
+        "id": "C",
+        "text": "Menjelaskan bahwa draf sudah final",
+        "score": 1
+      },
+      {
+        "id": "D",
+        "text": "Meminta maaf, memeriksa kembali masukannya, dan mencantumkannya jika relevan",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Berjanji memperhatikan masukannya di proyek berikutnya",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Menghargai kontribusi mitra kerja dengan memeriksa ulang dan mencantumkan yang relevan menjaga hubungan kerja sekaligus mutu dokumen. Poin: D=5, E=4, A=3, B=2, C=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 81,
+    "category": "TKP",
+    "subCategory": "Jejaring Kerja",
+    "text": "Perubahan jadwal proyek hanya diumumkan di grup kecil, sehingga beberapa rekan dari unit lain tidak tahu dan terlambat menyiapkan bagiannya. Apa yang Anda prioritaskan?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menyebarkan informasi ke semua pihak terkait dan mengusulkan satu kanal komunikasi resmi proyek",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Memberi tahu rekan yang terlambat secara pribadi",
+        "score": 4
+      },
+      {
+        "id": "C",
+        "text": "Meminta pembuat pengumuman memperbaikinya",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Membiarkan karena itu bukan tanggung jawab Anda",
+        "score": 1
+      },
+      {
+        "id": "E",
+        "text": "Menyalahkan rekan yang tidak aktif bertanya",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Informasi harus sampai ke semua pihak. Kanal komunikasi resmi mencegah masalah serupa terulang. Poin: A=5, B=4, C=3, E=2, D=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 82,
+    "category": "TKP",
+    "subCategory": "Sosial Budaya",
+    "text": "Seorang warga lanjut usia kesulitan memahami penjelasan dalam bahasa Indonesia formal, sementara antrean cukup ramai. Apa langkah yang paling tepat?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Memberikan brosur dan melanjutkan antrean",
+        "score": 3
+      },
+      {
+        "id": "B",
+        "text": "Menjelaskan dengan bahasa sederhana atau bahasa daerah yang dipahaminya, atau meminta bantuan rekan yang menguasainya",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Menjelaskan ulang dengan suara lebih keras",
+        "score": 1
+      },
+      {
+        "id": "D",
+        "text": "Meminta warga datang kembali bersama keluarganya",
+        "score": 2
+      },
+      {
+        "id": "E",
+        "text": "Mendahulukan warga lain lalu melayaninya setelah antrean sepi",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Menyesuaikan cara komunikasi dengan latar belakang warga adalah bentuk penghargaan terhadap keragaman dan pelayanan yang inklusif. Poin: B=5, E=4, A=3, D=2, C=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 83,
+    "category": "TKP",
+    "subCategory": "Sosial Budaya",
+    "text": "Sosialisasi program pemerintah di sebuah desa ternyata dijadwalkan bertepatan dengan upacara adat tahunan yang diikuti sebagian besar warga. Apa yang sebaiknya Anda prioritaskan?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Melaksanakan sosialisasi di sela-sela upacara adat",
+        "score": 3
+      },
+      {
+        "id": "B",
+        "text": "Berkoordinasi dengan tokoh adat untuk menjadwal ulang pada waktu yang tepat",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Membatalkan sosialisasi",
+        "score": 1
+      },
+      {
+        "id": "D",
+        "text": "Mengirim materi sosialisasi melalui grup percakapan desa",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Tetap melaksanakan sosialisasi sesuai jadwal",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Menghormati adat setempat dan berkoordinasi dengan tokoh adat membuat program diterima lebih baik dan dihadiri lebih banyak warga. Poin: B=5, D=4, A=3, E=2, C=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 84,
+    "category": "TKP",
+    "subCategory": "Sosial Budaya",
+    "text": "Di grup percakapan kantor, seseorang mengirim stiker bergambar yang menyinggung suku tertentu. Beberapa anggota tampak tidak nyaman, tetapi tidak ada yang menanggapi. Bagaimana Anda meresponsnya?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Diam saja karena tidak ada yang menanggapi",
+        "score": 2
+      },
+      {
+        "id": "B",
+        "text": "Keluar dari grup",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Melaporkan kepada admin grup secara pribadi",
+        "score": 4
+      },
+      {
+        "id": "D",
+        "text": "Mengingatkan dengan santun bahwa konten itu dapat menyinggung dan mengajak menjaga etika grup",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Ikut tertawa agar suasana tidak kaku",
+        "score": 1
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Teguran santun di ruang yang sama menunjukkan sikap menghargai keragaman dan menegakkan etika komunikasi tanpa mempermalukan. Poin: D=5, C=4, B=3, A=2, E=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 85,
+    "category": "TKP",
+    "subCategory": "Sosial Budaya",
+    "text": "Kantor Anda akan mengadakan sosialisasi layanan di gedung lantai dua pada jam kerja. Warga lansia, penyandang disabilitas, dan pekerja harian mengeluh sulit menghadirinya. Apa keputusan yang paling tepat?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menyediakan rekaman sosialisasi bagi yang tidak hadir",
+        "score": 4
+      },
+      {
+        "id": "B",
+        "text": "Tetap mengikuti rencana semula",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Meminta warga mengirim perwakilan",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Mengatur lokasi yang mudah diakses dan menambah sesi di luar jam kerja",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Membatasi peserta pada warga yang bisa hadir",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Pelayanan inklusif memperhatikan kebutuhan kelompok rentan, baik dari sisi aksesibilitas tempat maupun waktu. Poin: D=5, A=4, C=3, E=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 86,
+    "category": "TKP",
+    "subCategory": "Sosial Budaya",
+    "text": "Kepanitiaan kegiatan kelurahan dinilai hanya diisi oleh warga dari satu kelompok etnis. Sebagai pegawai kelurahan, apa langkah yang paling tepat?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengusulkan perekrutan panitia secara terbuka yang melibatkan berbagai kelompok warga",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Membubarkan panitia dan membentuk yang baru",
+        "score": 2
+      },
+      {
+        "id": "C",
+        "text": "Menambahkan satu orang dari kelompok lain",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Meminta panitia menjelaskan alasan pemilihan anggotanya",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Membiarkan karena panitia sudah bekerja dengan baik",
+        "score": 1
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Keterlibatan yang setara dan terbuka bagi semua kelompok mencerminkan penghargaan terhadap keragaman masyarakat. Poin: A=5, D=4, C=3, B=2, E=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 87,
+    "category": "TKP",
+    "subCategory": "Sosial Budaya",
+    "text": "Dalam pelatihan pemberdayaan masyarakat, beberapa peserta berbicara dengan dialek daerah yang tidak dipahami peserta lain sehingga muncul salah paham. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Meminta peserta yang tidak paham untuk bertanya",
+        "score": 4
+      },
+      {
+        "id": "B",
+        "text": "Melarang peserta memakai bahasa daerah",
+        "score": 2
+      },
+      {
+        "id": "C",
+        "text": "Menyepakati penggunaan bahasa Indonesia dalam diskusi dan membantu menjembatani istilah daerah bila diperlukan",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Membiarkan karena tidak berpengaruh pada kegiatan",
+        "score": 1
+      },
+      {
+        "id": "E",
+        "text": "Membagi kelompok berdasarkan asal daerah",
+        "score": 3
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Bahasa Indonesia sebagai bahasa persatuan menjembatani komunikasi tanpa merendahkan bahasa daerah. Poin: C=5, A=4, E=3, B=2, D=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 88,
+    "category": "TKP",
+    "subCategory": "Sosial Budaya",
+    "text": "Layanan keliling direncanakan pada hari yang bertepatan dengan perayaan keagamaan sebagian warga. Tokoh masyarakat meminta perubahan jadwal, sedangkan warga lain berharap layanan tetap berjalan. Apa keputusan Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Membatalkan layanan keliling",
+        "score": 1
+      },
+      {
+        "id": "B",
+        "text": "Mengikuti permintaan tokoh masyarakat tanpa mempertimbangkan warga lain",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Melaksanakan layanan dengan jam yang lebih singkat",
+        "score": 4
+      },
+      {
+        "id": "D",
+        "text": "Tetap melaksanakan sesuai jadwal",
+        "score": 2
+      },
+      {
+        "id": "E",
+        "text": "Menyesuaikan jadwal setelah berdiskusi dengan kedua pihak agar semua warga tetap terlayani",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Keputusan yang menghormati perayaan keagamaan sekaligus tetap melayani semua warga dicapai melalui dialog dengan pihak-pihak terkait. Poin: E=5, C=4, B=3, D=2, A=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 89,
+    "category": "TKP",
+    "subCategory": "Sosial Budaya",
+    "text": "Panitia festival budaya kelurahan cenderung menampilkan tradisi kelompok mayoritas saja, sementara kelompok budaya lain meminta kesempatan tampil. Apa usulan Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengikuti keputusan panitia",
+        "score": 2
+      },
+      {
+        "id": "B",
+        "text": "Memilih tradisi yang paling populer di media sosial",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Menampilkan kelompok lain pada festival tahun depan",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Mengadakan festival terpisah untuk kelompok lain",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Menyusun acara yang memberi ruang tampil bagi semua kelompok budaya",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Festival budaya menjadi sarana persatuan bila semua kelompok mendapat ruang yang setara untuk tampil. Poin: E=5, D=4, C=3, A=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 90,
+    "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
+    "text": "Anda hendak memakai komputer bersama di kantor dan mendapati komputer itu masih masuk ke akun pegawai sebelumnya dengan beberapa dokumen internal terbuka. Pekerjaan Anda mendesak. Apa tindakan Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Memakai komputer lain",
+        "score": 4
+      },
+      {
+        "id": "B",
+        "text": "Memakai akun tersebut agar pekerjaan cepat selesai",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Menutup dokumen tanpa keluar dari akun",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Membaca dokumen sebentar untuk mengetahui pemiliknya",
+        "score": 2
+      },
+      {
+        "id": "E",
+        "text": "Menyimpan dokumen dan keluar dari akun tersebut, memberi tahu pemiliknya, lalu masuk dengan akun sendiri",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Keamanan informasi menuntut setiap pengguna memakai akunnya sendiri. Mengamankan sesi orang lain dan memberi tahu pemiliknya adalah praktik yang benar. Poin: E=5, A=4, C=3, D=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 91,
+    "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
+    "text": "Anda diminta membuat notula rapat yang membahas data pegawai dan anggaran internal. Tenggat makin dekat dan Anda tergoda memakai layanan AI daring untuk merangkum rekaman rapat. Apa langkah yang paling tepat?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Meminta rekan memakai akunnya untuk merangkum",
+        "score": 2
+      },
+      {
+        "id": "B",
+        "text": "Memeriksa kebijakan penggunaan AI di kantor dan hanya memakai alat yang disetujui, tanpa mengunggah data sensitif",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Mengunggah rekaman setelah menghapus nama peserta",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Mengunggah seluruh rekaman ke layanan AI agar cepat",
+        "score": 1
+      },
+      {
+        "id": "E",
+        "text": "Menyusun notula secara manual meskipun terlambat",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Pemanfaatan teknologi harus sesuai kebijakan dan menjaga kerahasiaan data. Alat yang disetujui memberi efisiensi tanpa risiko kebocoran. Poin: B=5, E=4, C=3, A=2, D=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 92,
+    "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
+    "text": "Anda menerima surel atas nama pemasok yang berisi tagihan dan meminta Anda mengaktifkan makro agar lampiran bisa dibaca. Anda tidak sedang menunggu tagihan apa pun. Apa tindakan Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tidak membuka lampiran dan melaporkannya kepada tim keamanan TI",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Membuka lampiran untuk memastikan isinya",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Menghapus surel tanpa melapor",
+        "score": 4
+      },
+      {
+        "id": "D",
+        "text": "Membalas surel untuk menanyakan maksudnya",
+        "score": 3
+      },
+      {
+        "id": "E",
+        "text": "Meneruskan surel ke bagian keuangan",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Permintaan mengaktifkan makro dari pengirim yang tidak diharapkan adalah ciri phishing. Melapor ke tim keamanan melindungi seluruh organisasi. Poin: A=5, C=4, D=3, E=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 93,
+    "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
+    "text": "Seorang pengguna tunanetra melaporkan bahwa beberapa tombol di aplikasi layanan daring tidak terbaca oleh pembaca layar sehingga ia tidak bisa mengajukan permohonan sendiri. Apa yang Anda usulkan?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mencatat laporan untuk pembaruan aplikasi tahun depan",
+        "score": 3
+      },
+      {
+        "id": "B",
+        "text": "Membantu pengguna mengisi permohonan lewat telepon",
+        "score": 4
+      },
+      {
+        "id": "C",
+        "text": "Menyarankan pengguna meminta bantuan keluarga",
+        "score": 1
+      },
+      {
+        "id": "D",
+        "text": "Meminta pengguna datang langsung ke kantor",
+        "score": 2
+      },
+      {
+        "id": "E",
+        "text": "Meneruskan laporan ke tim pengembang dengan rincian masalah dan menyediakan bantuan sementara bagi pengguna",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Aksesibilitas digital adalah hak pengguna. Perbaikan permanen dan bantuan sementara memastikan pengguna tetap terlayani. Poin: E=5, B=4, A=3, D=2, C=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 94,
+    "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
+    "text": "Dalam rapat daring dengan perwakilan beberapa daerah, koneksi salah satu daerah terputus padahal pendapatnya diperlukan untuk keputusan. Apa langkah Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Meminta daerah lain mewakili pendapatnya",
+        "score": 3
+      },
+      {
+        "id": "B",
+        "text": "Membatalkan rapat",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Melanjutkan rapat dan mengambil keputusan tanpa daerah itu",
+        "score": 2
+      },
+      {
+        "id": "D",
+        "text": "Menunda keputusan, mencatat poin pembahasan, dan menyediakan cara lain agar perwakilan tersebut dapat memberi masukan",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Mengirim notula rapat setelah keputusan diambil",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Teknologi harus mendukung partisipasi semua pihak. Menyediakan saluran alternatif menjaga keputusan tetap inklusif. Poin: D=5, E=4, A=3, C=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 95,
+    "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
+    "text": "Setelah kontrak tenaga pendukung eksternal berakhir, Anda menemukan akunnya masih memiliki akses ke folder bersama berisi dokumen internal. Apa langkah Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menghubungi tenaga tersebut agar tidak membuka folder",
+        "score": 2
+      },
+      {
+        "id": "B",
+        "text": "Mencatat temuan untuk rapat evaluasi",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Memindahkan dokumen penting ke folder lain",
+        "score": 4
+      },
+      {
+        "id": "D",
+        "text": "Melaporkan kepada pengelola sistem agar akses segera dicabut dan memeriksa log aksesnya",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Membiarkan karena tenaga tersebut mungkin masih dibutuhkan",
+        "score": 1
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Pencabutan akses setelah kontrak berakhir adalah prosedur keamanan dasar. Pemeriksaan log memastikan tidak ada penyalahgunaan. Poin: D=5, C=4, B=3, A=2, E=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 96,
+    "category": "TKP",
+    "subCategory": "Teknologi Informasi dan Komunikasi",
+    "text": "Pesan singkat Anda di grup kerja tentang keterlambatan data ditafsirkan sebagai teguran keras oleh seorang rekan, dan ia membalas dengan nada defensif. Bagaimana Anda menyikapinya?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Membalas dengan penjelasan panjang di grup",
+        "score": 3
+      },
+      {
+        "id": "B",
+        "text": "Menegaskan bahwa pesan Anda tidak salah",
+        "score": 4
+      },
+      {
+        "id": "C",
+        "text": "Mengabaikan balasan tersebut",
+        "score": 2
+      },
+      {
+        "id": "D",
+        "text": "Meluruskan maksud pesan dengan bahasa yang lebih jelas dan mengajak diskusi kembali ke pokok masalah",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Meminta admin menghapus percakapan",
+        "score": 1
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Komunikasi digital rentan salah tafsir. Meluruskan maksud dengan tenang dan kembali ke tujuan menjaga hubungan kerja. Poin: D=5, B=4, A=3, C=2, E=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 97,
+    "category": "TKP",
+    "subCategory": "Profesionalisme",
+    "text": "Anda memproses dokumen perjalanan dinas. Pedoman tertulis mensyaratkan persetujuan pejabat tertentu, tetapi rekan senior bilang langkah itu biasa dilewati agar cepat. Apa yang Anda prioritaskan?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menunda pemrosesan sampai ada kejelasan",
+        "score": 3
+      },
+      {
+        "id": "B",
+        "text": "Mengikuti pedoman tertulis dan mengonfirmasi kepada atasan bila ada ketentuan baru",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Menyerahkan pemrosesan kepada rekan senior",
+        "score": 4
+      },
+      {
+        "id": "D",
+        "text": "Mengikuti kebiasaan rekan senior",
+        "score": 1
+      },
+      {
+        "id": "E",
+        "text": "Memproses dokumen dulu lalu meminta persetujuan menyusul",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Profesionalisme berarti bekerja sesuai aturan yang berlaku, bukan kebiasaan. Konfirmasi kepada atasan menutup keraguan. Poin: B=5, C=4, A=3, E=2, D=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 98,
+    "category": "TKP",
+    "subCategory": "Profesionalisme",
+    "text": "Setelah Anda membantu mengurus dokumen sebuah perusahaan mitra, perwakilannya memberi bingkisan sebagai ucapan terima kasih. Apa tindakan Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menolak dengan sopan dan menjelaskan aturan larangan gratifikasi",
+        "score": 5
+      },
+      {
+        "id": "B",
+        "text": "Menyarankan mitra memberikan bingkisan kepada atasan",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Menerima lalu membagikannya kepada rekan kantor",
+        "score": 2
+      },
+      {
+        "id": "D",
+        "text": "Menerima karena pekerjaan sudah selesai",
+        "score": 1
+      },
+      {
+        "id": "E",
+        "text": "Menerima dan melaporkannya kepada unit pengendalian gratifikasi",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "A",
+    "tkpScores": null,
+    "explanation": "Pegawai tidak boleh menerima pemberian terkait jabatan. Menolak dengan sopan adalah pilihan terbaik; jika tidak dapat ditolak, pemberian wajib dilaporkan. Poin: A=5, E=4, B=3, C=2, D=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 99,
+    "category": "TKP",
+    "subCategory": "Profesionalisme",
+    "text": "Anda akan cuti beberapa hari yang sudah disetujui. Ada pekerjaan dengan tenggat dekat yang melibatkan koordinasi dengan unit lain. Apa yang Anda lakukan sebelum cuti?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menyerahkan semua pekerjaan kepada rekan tanpa penjelasan",
+        "score": 1
+      },
+      {
+        "id": "B",
+        "text": "Menyiapkan catatan serah terima, memberi tahu unit terkait, dan memastikan rekan pengganti memahami tugasnya",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Membatalkan cuti",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Membawa pekerjaan untuk dikerjakan selama cuti",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Menyelesaikan sebagian pekerjaan dan melanjutkannya setelah cuti",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Serah terima yang jelas menjamin kelancaran pekerjaan tanpa mengorbankan hak cuti pegawai. Poin: B=5, D=4, C=3, E=2, A=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 100,
+    "category": "TKP",
+    "subCategory": "Profesionalisme",
+    "text": "Anda harus menandatangani berita acara pemeriksaan barang. Rekan menyatakan pemeriksaan sudah dilakukan, tetapi Anda tidak hadir dan belum melihat catatannya. Apa tindakan Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menandatangani karena percaya kepada rekan",
+        "score": 1
+      },
+      {
+        "id": "B",
+        "text": "Meminta catatan hasil pemeriksaan dan memverifikasinya sebelum menandatangani",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Meminta atasan yang menandatangani",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Menandatangani dengan catatan bahwa Anda tidak hadir",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Menolak menandatangani berita acara",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Tanda tangan adalah pertanggungjawaban. Profesionalisme menuntut verifikasi sebelum menyatakan sesuatu benar. Poin: B=5, D=4, C=3, E=2, A=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 101,
+    "category": "TKP",
+    "subCategory": "Profesionalisme",
+    "text": "Penyelesaian laporan tim terhambat karena seorang rekan beberapa kali terlambat menyerahkan bagiannya, padahal tenggat makin dekat. Bagaimana Anda menanganinya?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengerjakan sendiri bagian rekan tersebut",
+        "score": 3
+      },
+      {
+        "id": "B",
+        "text": "Menegur rekan di depan tim",
+        "score": 1
+      },
+      {
+        "id": "C",
+        "text": "Melaporkan rekan kepada atasan",
+        "score": 4
+      },
+      {
+        "id": "D",
+        "text": "Membicarakan kendala dengan rekan, menyepakati target bertahap, dan menawarkan bantuan bila perlu",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Menyerahkan laporan tanpa bagian rekan tersebut",
+        "score": 2
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Menggali kendala dan menyepakati target bertahap menyelesaikan masalah tanpa merusak kerja sama tim. Poin: D=5, C=4, A=3, E=2, B=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 102,
+    "category": "TKP",
+    "subCategory": "Profesionalisme",
+    "text": "Saat memeriksa dokumen kerja rekan, Anda menemukan kesalahan angka, sedangkan rekan meminta dokumen segera disetujui karena ditunggu pimpinan. Apa respons Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Memperbaiki sendiri tanpa memberi tahu rekan",
+        "score": 4
+      },
+      {
+        "id": "B",
+        "text": "Mengembalikan dokumen tanpa penjelasan",
+        "score": 2
+      },
+      {
+        "id": "C",
+        "text": "Menunjukkan kesalahan dan meminta perbaikan sebelum disetujui",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Menyetujui dengan catatan perbaikan menyusul",
+        "score": 3
+      },
+      {
+        "id": "E",
+        "text": "Menyetujui karena pimpinan sudah menunggu",
+        "score": 1
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Ketelitian lebih penting daripada kecepatan. Kesalahan harus diperbaiki sebelum disetujui dengan penjelasan yang jelas. Poin: C=5, A=4, D=3, B=2, E=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 103,
+    "category": "TKP",
+    "subCategory": "Profesionalisme",
+    "text": "Unit lain meminta bantuan Anda menyelesaikan pekerjaan tambahan karena pegawainya berhalangan, sementara tugas Anda sendiri juga harus selesai hari ini. Apa keputusan Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengerjakan permintaan unit lain lebih dahulu",
+        "score": 3
+      },
+      {
+        "id": "B",
+        "text": "Menolak karena tugas sendiri lebih penting",
+        "score": 2
+      },
+      {
+        "id": "C",
+        "text": "Mengerjakan keduanya sekaligus meski hasilnya kurang maksimal",
+        "score": 1
+      },
+      {
+        "id": "D",
+        "text": "Meminta atasan memutuskan",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Menyelesaikan tugas utama, lalu membantu sesuai kemampuan dan mengomunikasikan batas waktu yang realistis",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Profesional berarti mengutamakan tanggung jawab utama sambil tetap membantu sesuai kapasitas dan berkomunikasi jujur tentang batas waktu. Poin: E=5, D=4, A=3, B=2, C=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 104,
+    "category": "TKP",
+    "subCategory": "Anti Radikalisme",
+    "text": "Sebuah video beredar di grup warga dengan narasi bahwa kelompok tertentu merencanakan kekerasan. Sumber, waktu, dan konteks rekaman belum jelas, tetapi beberapa orang mulai menyebarkannya. Apa langkah Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Ikut menyebarkan agar warga waspada",
+        "score": 1
+      },
+      {
+        "id": "B",
+        "text": "Mengabaikan karena belum tentu benar",
+        "score": 4
+      },
+      {
+        "id": "C",
+        "text": "Tidak menyebarkan, mengingatkan warga untuk menunggu klarifikasi, dan melaporkan ke pihak berwenang bila ada indikasi ancaman",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Keluar dari grup",
+        "score": 2
+      },
+      {
+        "id": "E",
+        "text": "Menghubungi kelompok tersebut untuk meminta penjelasan",
+        "score": 3
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Informasi yang belum terverifikasi dapat memicu kebencian. Menghentikan penyebaran sekaligus melapor bila ada ancaman adalah respons yang tepat. Poin: C=5, B=4, E=3, D=2, A=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 105,
+    "category": "TKP",
+    "subCategory": "Anti Radikalisme",
+    "text": "Dalam forum warga setelah terjadi perselisihan, seorang peserta menyebut seluruh anggota kelompok tertentu sebagai ekstremis dan meminta mereka dikucilkan, tanpa bukti apa pun. Bagaimana Anda menyikapinya?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Diam agar forum tidak memanas",
+        "score": 2
+      },
+      {
+        "id": "B",
+        "text": "Meninggalkan forum",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Mengingatkan bahwa tuduhan harus berdasar bukti dan tidak boleh digeneralisasi kepada seluruh kelompok",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Meminta pemimpin forum menghentikan pembicaraan",
+        "score": 4
+      },
+      {
+        "id": "E",
+        "text": "Mendukung usulan demi keamanan lingkungan",
+        "score": 1
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Generalisasi dan pengucilan tanpa bukti justru menyuburkan permusuhan. Mengajak berpikir berdasarkan fakta mencegah konflik meluas. Poin: C=5, D=4, B=3, A=2, E=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 106,
+    "category": "TKP",
+    "subCategory": "Anti Radikalisme",
+    "text": "Anda menerima pesan pribadi berisi ajakan menghadiri kajian tertutup yang menyebut pemerintah sebagai musuh yang sah diperangi. Pesan itu mencantumkan waktu dan lokasi kegiatan dalam waktu dekat. Apa tindakan Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menghadiri kegiatan untuk mengetahui isinya",
+        "score": 1
+      },
+      {
+        "id": "B",
+        "text": "Mengabaikan pesan",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Meneruskan pesan ke grup keluarga agar waspada",
+        "score": 2
+      },
+      {
+        "id": "D",
+        "text": "Menolak ajakan dan melaporkan informasi tersebut kepada pihak berwenang",
+        "score": 5
+      },
+      {
+        "id": "E",
+        "text": "Membalas pesan dengan kecaman",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "D",
+    "tkpScores": null,
+    "explanation": "Ajakan yang membenarkan kekerasan terhadap negara adalah indikasi radikalisme. Menolak dan melapor membantu mencegah ancaman. Poin: D=5, E=4, B=3, C=2, A=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 107,
+    "category": "TKP",
+    "subCategory": "Anti Radikalisme",
+    "text": "Anda menjadi panitia diskusi kebangsaan untuk pemuda. Seorang narasumber ternyata menyebarkan pandangan bahwa kelompok tertentu harus disingkirkan dari masyarakat. Beberapa panitia ingin acara tetap dilanjutkan karena jadwal sudah ditetapkan. Apa langkah Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Membiarkan peserta menilai sendiri",
+        "score": 2
+      },
+      {
+        "id": "B",
+        "text": "Menegur narasumber setelah acara selesai",
+        "score": 4
+      },
+      {
+        "id": "C",
+        "text": "Membatalkan seluruh acara",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Melanjutkan acara sesuai jadwal",
+        "score": 1
+      },
+      {
+        "id": "E",
+        "text": "Menghentikan sesi narasumber tersebut, berkoordinasi dengan panitia, dan memberi penegasan nilai kebangsaan kepada peserta",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Panitia bertanggung jawab agar forum tidak menjadi sarana penyebaran intoleransi. Menghentikan sesi dan meluruskan pesan melindungi peserta. Poin: E=5, B=4, C=3, A=2, D=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 108,
+    "category": "TKP",
+    "subCategory": "Anti Radikalisme",
+    "text": "Di grup alumni, seseorang mengirim pesan bahwa pemeluk agama tertentu berbahaya dan harus dijauhi. Pesan tanpa sumber itu mulai diteruskan anggota lain. Apa tindakan Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Ikut meneruskan pesan",
+        "score": 1
+      },
+      {
+        "id": "B",
+        "text": "Keluar dari grup",
+        "score": 3
+      },
+      {
+        "id": "C",
+        "text": "Melaporkan pengirim kepada admin secara pribadi",
+        "score": 4
+      },
+      {
+        "id": "D",
+        "text": "Diam karena bukan admin grup",
+        "score": 2
+      },
+      {
+        "id": "E",
+        "text": "Mengingatkan bahwa pesan itu tidak berdasar dan berpotensi memecah belah, serta meminta tidak diteruskan",
+        "score": 5
+      }
+    ],
+    "correctAnswer": "E",
+    "tkpScores": null,
+    "explanation": "Ujaran kebencian berbasis agama harus dihentikan penyebarannya. Teguran terbuka yang santun mencegah anggota lain ikut terprovokasi. Poin: E=5, C=4, B=3, D=2, A=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 109,
+    "category": "TKP",
+    "subCategory": "Anti Radikalisme",
+    "text": "Anda menemukan video di media sosial yang berisi ajakan melakukan kekerasan terhadap kelompok masyarakat tertentu dan sudah ditonton ribuan kali. Apa langkah Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menonton sampai selesai untuk memahami isinya",
+        "score": 1
+      },
+      {
+        "id": "B",
+        "text": "Membagikan video dengan komentar kecaman",
+        "score": 2
+      },
+      {
+        "id": "C",
+        "text": "Melaporkan konten melalui fitur pelaporan platform dan kanal aduan konten pemerintah",
+        "score": 5
+      },
+      {
+        "id": "D",
+        "text": "Mengabaikan karena sudah banyak yang melihat",
+        "score": 3
+      },
+      {
+        "id": "E",
+        "text": "Membalas di kolom komentar dengan argumen",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "C",
+    "tkpScores": null,
+    "explanation": "Konten ajakan kekerasan harus dilaporkan agar diturunkan. Membagikannya, meski untuk mengecam, justru memperluas jangkauannya. Poin: C=5, E=4, D=3, B=2, A=1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": 110,
+    "category": "TKP",
+    "subCategory": "Anti Radikalisme",
+    "text": "Sebagai pendamping program beasiswa, Anda mendengar cerita peserta bahwa komunitas yang menawarkan bantuan biaya kepadanya mengajarkan permusuhan terhadap orang yang berbeda pandangan dan membenarkan kekerasan. Apa langkah Anda?",
+    "image": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Menganggapnya urusan pribadi peserta",
+        "score": 1
+      },
+      {
+        "id": "B",
+        "text": "Mendengarkan dengan empati, membantu peserta menjauh dari komunitas tersebut, mencarikan alternatif bantuan, dan melaporkan sesuai prosedur",
+        "score": 5
+      },
+      {
+        "id": "C",
+        "text": "Melarang peserta berhubungan dengan siapa pun di luar program",
+        "score": 3
+      },
+      {
+        "id": "D",
+        "text": "Menyarankan peserta tetap menerima bantuan selama tidak ikut kegiatan",
+        "score": 2
+      },
+      {
+        "id": "E",
+        "text": "Langsung melaporkan peserta kepada pihak berwenang",
+        "score": 4
+      }
+    ],
+    "correctAnswer": "B",
+    "tkpScores": null,
+    "explanation": "Pendampingan yang empatik melindungi peserta dari paparan radikalisme, sedangkan bantuan alternatif menutup celah ketergantungan. Pelaporan dilakukan sesuai prosedur. Poin: B=5, E=4, C=3, D=2, A=1.",
+    "difficulty": "medium"
+  }
+]

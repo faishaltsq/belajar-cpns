@@ -14,11 +14,11 @@
  */
 export const CONTENT_UPDATED = {
   /** src/app/page.tsx — beranda. */
-  home: '2026-10-21',
+  home: '2026-12-09',
   /** src/app/simulasi/page.tsx — katalog paket tryout. */
-  simulasi: '2026-10-21',
+  simulasi: '2026-12-09',
   /** src/data/tryoutSeo.ts — isi tiap halaman /simulasi/[id]. */
-  tryout: '2026-10-17',
+  tryout: '2026-12-09',
   /** src/app/drill/page.tsx — indeks latihan kilat. */
   drillIndex: '2026-10-11',
   /** src/data/drillContent.ts — materi tiap /drill/[kategori]/[subtopik]. */

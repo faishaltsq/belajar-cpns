@@ -111,7 +111,7 @@ export default async function Image() {
               }}
             >
               <span style={{ fontSize: '12px', color: '#8c887b', fontWeight: 600 }}>BANK SOAL</span>
-              <span style={{ fontSize: '20px', fontWeight: 700, color: '#2d2b22' }}>3.898 Butir</span>
+              <span style={{ fontSize: '20px', fontWeight: 700, color: '#2d2b22' }}>{fmt(CATALOG_QUESTION_TOTAL)} Butir</span>
             </div>
             <div
               style={{

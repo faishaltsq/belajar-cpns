@@ -65,7 +65,7 @@ describe('catalog counts are derived, not typed', () => {
   });
 
   it('no source file restates a catalog headline number', () => {
-    const hits = filesMatching(/\b37 paket|\b3\.898 Soal|\b3898 Soal/).filter(
+    const hits = filesMatching(/\b40 paket|\b4\.228 Soal|\b4228 Soal/).filter(
       (h) => h.file !== 'lib/catalogStats.ts'
     );
     expect(hits.map((h) => `${h.file}:${h.line}`)).toEqual([]);
@@ -74,7 +74,7 @@ describe('catalog counts are derived, not typed', () => {
   it('builds the meta strings from the catalog', () => {
     const headline = catalogHeadline('Gratis tanpa login.');
     expect(headline).toContain(`${CATALOG_TOTAL} Paket`);
-    expect(headline).toContain('3.898 Soal');
+    expect(headline).toContain('4.228 Soal');
     expect(headline.startsWith(`${CATALOG_TOTAL} Paket Tryout CAT Standar BKN`)).toBe(true);
 
     const meta = catalogMetaDescription('Prefix.', 'Suffix.');

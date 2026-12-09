@@ -25,14 +25,14 @@ export const FREE_PACKAGE_TOTAL = FREE_PACKAGE_IDS.length;
 
 const id = (n: number) => n.toLocaleString('id-ID');
 
-/** "37 Paket Tryout CAT Standar BKN · 3.898 Soal · ..." */
+/** "40 Paket Tryout CAT Standar BKN · 4.228 Soal · ..." */
 export function catalogHeadline(detail: string): string {
   return `${CATALOG_TOTAL} Paket Tryout CAT Standar BKN · ${id(
     CATALOG_QUESTION_TOTAL
   )} Soal · ${detail}`;
 }
 
-/** "... 37 paket tryout (34 di antaranya 110 butir), skor otomatis ..." */
+/** "... 40 paket tryout (37 di antaranya 110 butir), skor otomatis ..." */
 export function catalogMetaDescription(prefix: string, suffix: string): string {
   return `${prefix} ${CATALOG_TOTAL} paket tryout (${STANDARD_110_TOTAL} di antaranya 110 butir), ${suffix}`;
 }
