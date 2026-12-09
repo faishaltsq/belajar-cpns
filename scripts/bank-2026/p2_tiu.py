@@ -1,0 +1,260 @@
+# TIU Paket 2 (2026) — soal orisinal.
+from fig import series, analogy, matrix, odd, number_figures, table
+from p1_tiu import KD, GB
+
+QS = [
+("Penalaran Deduktif",
+ "Tidak ada pegawai yang sering terlambat menerima tunjangan kinerja penuh.\nSebagian pegawai bagian umum sering terlambat.\nKesimpulan yang pasti benar adalah ....",
+ ["Semua pegawai bagian umum tidak menerima tunjangan kinerja penuh.",
+  "Sebagian pegawai bagian umum menerima tunjangan kinerja penuh.",
+  "Sebagian pegawai bagian umum tidak menerima tunjangan kinerja penuh.",
+  "Semua pegawai yang tidak menerima tunjangan penuh adalah pegawai bagian umum.",
+  "Tidak ada pegawai bagian umum yang menerima tunjangan kinerja penuh."],
+ "C",
+ "Pegawai bagian umum yang sering terlambat pasti tidak menerima tunjangan kinerja penuh. Karena hanya sebagian yang sering terlambat, kesimpulan pasti hanya berlaku untuk sebagian itu. Kondisi pegawai bagian umum lainnya tidak diketahui."),
+("Penalaran Analitis",
+ "Pompa air di sebuah instalasi dinyatakan memerlukan perawatan darurat apabila tekanan air di bawah 2 bar, suhu motor di atas 80°C, dan getaran melewati ambang batas terjadi bersamaan.\nHari ini tercatat tekanan 1,8 bar dan suhu motor 85°C, sedangkan getaran masih normal.\nSimpulan yang paling tepat adalah ....",
+ ["Pompa pasti memerlukan perawatan darurat hari ini.",
+  "Suhu motor yang tinggi menyebabkan tekanan air turun.",
+  "Pompa belum memenuhi seluruh kriteria perawatan darurat.",
+  "Getaran yang normal membuktikan pompa dalam kondisi baik.",
+  "Tekanan air akan kembali normal tanpa perawatan."],
+ "C",
+ "Ketiga kondisi harus terjadi bersamaan. Tekanan dan suhu melewati batas, tetapi getaran masih normal, sehingga kriteria perawatan darurat belum terpenuhi seluruhnya. Pilihan lain menyimpulkan hubungan sebab-akibat yang tidak disebutkan."),
+("Penalaran Analitis",
+ "Perpustakaan daerah berencana memperpanjang jam buka hingga pukul 21.00 dengan dugaan bahwa jumlah kunjungan pekerja akan meningkat.\nPernyataan yang paling MEMPERKUAT dugaan tersebut adalah ....",
+ ["Sebagian besar koleksi perpustakaan berupa buku pelajaran.",
+  "Survei menunjukkan 60% pekerja di kota itu hanya dapat berkunjung setelah pukul 18.00.",
+  "Biaya listrik perpustakaan akan naik jika jam buka diperpanjang.",
+  "Pelajar lebih sering berkunjung pada siang hari.",
+  "Perpustakaan daerah sudah menyediakan layanan buku digital."],
+ "B",
+ "Dugaan bahwa kunjungan pekerja meningkat menjadi lebih kuat jika terbukti banyak pekerja hanya bisa datang pada malam hari. Pilihan lain tidak berkaitan atau justru melemahkan."),
+("Penalaran Analitis",
+ "Menabung secara rutin membantu seseorang menghadapi kebutuhan mendadak. Namun, menabung tanpa perencanaan pengeluaran sering membuat tabungan cepat terpakai untuk hal yang tidak penting.\nPernyataan yang PALING TEPAT berdasarkan informasi tersebut adalah ....",
+ ["Orang yang menabung rutin pasti siap menghadapi kebutuhan mendadak.",
+  "Perencanaan pengeluaran membantu agar tabungan rutin benar-benar bermanfaat.",
+  "Menabung tidak diperlukan jika pengeluaran sudah direncanakan.",
+  "Kebutuhan mendadak hanya dapat dipenuhi dengan berutang.",
+  "Tabungan selalu habis untuk hal yang tidak penting."],
+ "B",
+ "Teks menyatakan menabung bermanfaat, tetapi manfaat itu berkurang tanpa perencanaan pengeluaran. Pernyataan yang menggabungkan keduanya adalah yang paling tepat; pilihan lain bersifat mutlak."),
+("Penalaran Kuantitatif",
+ "Panitia ujian sertifikasi akan menampung 520 peserta dan menyiapkan cadangan kapasitas sekurang-kurangnya 5%. Ruangan yang tersedia:\n• Aula: kapasitas 200 orang, biaya Rp450.000 per ruang\n• Laboratorium: kapasitas 50 orang, biaya Rp200.000 per ruang\n• Kelas: kapasitas 40 orang, biaya Rp120.000 per ruang\nPanitia dapat memakai paling banyak 2 aula, 5 laboratorium, dan 6 kelas. Kombinasi ruangan yang memenuhi kebutuhan dengan biaya paling rendah adalah ....",
+ ["2 aula dan 3 kelas",
+  "2 aula, 1 laboratorium, dan 3 kelas",
+  "2 aula dan 3 laboratorium",
+  "1 aula, 5 laboratorium, dan 2 kelas",
+  "2 aula dan 4 kelas"],
+ "E",
+ "Kebutuhan = 520 + 5% × 520 = 546 orang. 2 aula + 3 kelas = 520 orang (kurang); 2 aula + 1 laboratorium + 3 kelas = 570 orang, Rp1.460.000; 2 aula + 3 laboratorium = 550 orang, Rp1.500.000; 1 aula + 5 laboratorium + 2 kelas = 530 orang (kurang); 2 aula + 4 kelas = 560 orang, Rp1.380.000. Biaya terendah yang memenuhi adalah 2 aula dan 4 kelas."),
+("Penalaran Kuantitatif",
+ "Sebuah kantor memiliki anggaran Rp3.100.000 untuk membeli paket perlengkapan: paket alat tulis Rp400.000, paket tinta Rp550.000, dan paket kertas Rp300.000. Setiap jenis wajib dibeli minimal 1 paket dan maksimal 4 paket. Jika membeli 8 paket atau lebih, kantor mendapat diskon 10% dari total harga.\nKombinasi yang menghasilkan jumlah paket terbanyak tanpa melebihi anggaran setelah diskon adalah ....",
+ ["2 alat tulis, 2 tinta, dan 4 kertas",
+  "3 alat tulis, 1 tinta, dan 4 kertas",
+  "2 alat tulis, 3 tinta, dan 4 kertas",
+  "4 alat tulis, 1 tinta, dan 4 kertas",
+  "3 alat tulis, 2 tinta, dan 4 kertas"],
+ "D",
+ "Setelah diskon 10%: kombinasi 2-2-4 (8 paket) Rp2.790.000; 3-1-4 (8 paket) Rp2.655.000; 2-3-4 (9 paket) Rp3.285.000; 4-1-4 (9 paket) Rp3.015.000; 3-2-4 (9 paket) Rp3.150.000. Paket terbanyak yang tidak melebihi Rp3.100.000 adalah 4 alat tulis, 1 tinta, dan 4 kertas."),
+("Penalaran Analitis",
+ "Tujuh peserta, yaitu Ani, Budi, Caca, Dodi, Eka, Fani, dan Gita, berbaris dalam satu antrean ke belakang.\n1. Fani berada di posisi pertama.\n2. Dodi tepat di belakang Fani.\n3. Gita berada di posisi terakhir.\n4. Budi tepat di belakang Ani.\n5. Eka tepat di belakang Budi.\n6. Caca berada di depan Eka, tetapi tidak bersebelahan dengannya.\nUrutan antrean dari depan ke belakang yang benar adalah ....",
+ ["Fani – Dodi – Ani – Budi – Eka – Caca – Gita",
+  "Fani – Dodi – Caca – Ani – Budi – Eka – Gita",
+  "Fani – Caca – Dodi – Ani – Budi – Eka – Gita",
+  "Fani – Dodi – Ani – Caca – Budi – Eka – Gita",
+  "Fani – Dodi – Caca – Budi – Ani – Eka – Gita"],
+ "B",
+ "Fani di posisi 1, Dodi 2, Gita 7. Ani–Budi–Eka harus berurutan di posisi 3–6. Jika di posisi 3–5, Caca berada di posisi 6, padahal Caca harus di depan Eka. Jadi Ani–Budi–Eka di posisi 4–6 dan Caca di posisi 3, tidak bersebelahan dengan Eka."),
+("Deret Angka",
+ "Perhatikan nilai setiap suku berikut!\nSuku ke-1 = 3\nSuku ke-2 = 8\nSuku ke-3 = 17\nSuku ke-4 = 30\nSuku ke-5 = P\nNilai P adalah ....",
+ ["45", "46", "47", "48", "49"],
+ "C",
+ "Selisih antarsuku 5, 9, 13 (bertambah 4). Selisih berikutnya 17, sehingga P = 30 + 17 = 47."),
+("Penalaran Kuantitatif",
+ "Perhatikan bilangan pada segitiga P dan Q pada gambar!\nBilangan di dalam segitiga P diperoleh dari operasi aritmetika terhadap tiga bilangan di sekelilingnya. Jika aturan yang sama berlaku pada segitiga Q, bilangan pengganti tanda tanya adalah ....",
+ ["31", "32", "33", "34", "35"],
+ "C",
+ "Pada segitiga P: bilangan kiri dikali bilangan bawah, lalu ditambah bilangan kanan: 6 × 3 + 4 = 22. Pada segitiga Q: 7 × 4 + 5 = 33."),
+("Figural Serial",
+ "Perhatikan rangkaian gambar 1 sampai 4. Gambar manakah yang paling tepat menjadi gambar ke-5?",
+ GB, "C",
+ "Titik hitam berpindah ke sudut berikutnya searah jarum jam, sedangkan jumlah garis mendatar di tengah bertambah satu. Gambar ke-5 memiliki titik di sudut kiri atas dan lima garis."),
+("Figural Ketidaksamaan",
+ "Gambar manakah yang TIDAK memiliki kesamaan dengan gambar lainnya?",
+ GB, "C",
+ "Pada setiap gambar, panah menunjuk ke arah bagian lingkaran yang berwarna hitam. Hanya pada gambar C panah menunjuk ke arah bagian putih."),
+("Figural Analogi",
+ "Tentukan gambar yang tepat untuk mengganti tanda tanya sehingga hubungan gambar ketiga dengan gambar keempat sama dengan hubungan gambar pertama dengan gambar kedua.",
+ GB, "D",
+ "Dari gambar pertama ke gambar kedua, baris atas dan baris bawah bertukar posisi, lalu warna setiap bangun dibalik (hitam menjadi putih dan sebaliknya). Aturan yang sama diterapkan pada gambar ketiga."),
+("Figural Matriks",
+ "Tentukan gambar yang tepat untuk mengisi tanda tanya pada matriks berikut!",
+ GB, "B",
+ "Pada setiap baris, jumlah titik di kolom ketiga sama dengan jumlah titik kolom pertama ditambah kolom kedua: 1 + 2 = 3 dan 2 + 3 = 5. Baris ketiga: 3 + 1 = 4 titik."),
+("Kecukupan Data",
+ "Sebuah paduan suara beranggotakan 40 orang yang terdiri atas pria dan wanita.\nPertanyaan: Berapa jumlah anggota wanita?\n(1) Perbandingan jumlah anggota pria dan wanita adalah 3 : 5.\n(2) Jumlah anggota wanita 10 orang lebih banyak daripada pria.",
+ KD, "D",
+ "Dari (1), wanita = 5/8 × 40 = 25. Dari (2), pria + (pria + 10) = 40, sehingga pria 15 dan wanita 25. Masing-masing pernyataan cukup."),
+("Kecukupan Data",
+ "Tim A menyelesaikan 90 berkas dalam 6 jam. Kecepatan Tim B belum diketahui.\nPertanyaan: Apakah Tim A dan Tim B bersama-sama dapat menyelesaikan 300 berkas dalam 8 jam?\n(1) Tim B beranggotakan 5 orang.\n(2) Setiap anggota Tim B menyelesaikan 5 berkas per jam.",
+ KD, "C",
+ "Tim A = 15 berkas/jam, sehingga dalam 8 jam menghasilkan 120 berkas. Kecepatan Tim B baru diketahui jika (1) dan (2) digabung: 5 × 5 = 25 berkas/jam atau 200 berkas dalam 8 jam. Total 320 ≥ 300, sehingga jawabannya ya."),
+("Kecukupan Data",
+ "Motor A menempuh 200 km dengan kecepatan 50 km/jam. Motor B menempuh 330 km dengan kecepatan v km/jam.\nPertanyaan: Apakah waktu tempuh Motor B kurang dari 5,5 jam?\n(1) Kecepatan Motor B lebih tinggi daripada Motor A.\n(2) Kecepatan Motor B adalah 66 km/jam.",
+ KD, "B",
+ "Dari (1), v > 50 sehingga t < 6,6 jam, tetapi belum tentu kurang dari 5,5 jam. Dari (2), t = 330/66 = 5 jam, pasti kurang dari 5,5 jam."),
+("Kecukupan Data",
+ "Sepuluh pekerja menyelesaikan renovasi sebuah gedung dalam 24 hari.\nPertanyaan: Berapa hari yang diperlukan 16 pekerja untuk menyelesaikan renovasi yang sama?\n(1) Produktivitas setiap pekerja sama.\n(2) Ke-16 pekerja mulai bekerja 3 hari setelah tanggal yang direncanakan.",
+ KD, "A",
+ "Dari (1), pekerjaan setara 10 × 24 = 240 orang-hari, sehingga 16 pekerja membutuhkan 240 ÷ 16 = 15 hari. Pernyataan (2) hanya menggeser tanggal mulai dan tidak memengaruhi lama pengerjaan."),
+("Kecukupan Data",
+ "Penjualan tiket sebuah wahana pada Senin sampai Kamis berturut-turut 150, 175, 200, dan 225 lembar.\nPertanyaan: Berapa lembar tiket yang terjual pada hari Jumat?\n(1) Penjualan hari Jumat lebih banyak daripada hari Kamis.\n(2) Penjualan hari Jumat kurang dari dua kali penjualan hari Senin.",
+ KD, "E",
+ "Gabungan kedua pernyataan hanya menghasilkan rentang 225 < Jumat < 300, sehingga jumlahnya tidak dapat dipastikan."),
+("Kecukupan Data",
+ "Seorang peserta pelatihan memperoleh nilai tes tertulis 72 dan nilai praktik 90.\nPertanyaan: Berapakah nilai akhir peserta tersebut?\n(1) Bobot nilai praktik lebih besar daripada tes tertulis.\n(2) Bobot tes tertulis sepertiga dari total bobot, dan sisanya bobot praktik.",
+ KD, "B",
+ "Pernyataan (1) tidak memberi besaran bobot. Dari (2), nilai akhir = 1/3 × 72 + 2/3 × 90 = 24 + 60 = 84."),
+("Kecukupan Data",
+ "Jarak kota A ke kota B adalah 210 km. Perjalanan dari kota A ke kota C ditempuh dalam 1,5 jam.\nPertanyaan: Berapa jarak kota C ke kota B?\n(1) Kota C terletak di antara kota A dan kota B pada jalan yang sama.\n(2) Kecepatan rata-rata kendaraan dari kota A ke kota C adalah 60 km/jam.",
+ KD, "C",
+ "Pernyataan (2) memberi jarak A–C = 60 × 1,5 = 90 km. Pernyataan (1) memastikan C berada di antara A dan B, sehingga jarak C–B = 210 − 90 = 120 km. Keduanya diperlukan."),
+("Kecukupan Data",
+ "Jumlah pengaduan masyarakat pada Januari 45, Maret 60, dan April 52, sedangkan Februari belum diketahui.\nPertanyaan: Berapa jumlah pengaduan pada Februari?\n(1) Pengaduan Februari lebih banyak daripada Januari.\n(2) Rata-rata pengaduan selama empat bulan tersebut adalah 52.",
+ KD, "B",
+ "Dari (2), total empat bulan = 4 × 52 = 208, sehingga Februari = 208 − 45 − 60 − 52 = 51. Pernyataan (1) hanya memberi batas bawah."),
+("Kecukupan Data",
+ "Pada 2024, produksi shift pagi sebuah pabrik 300 unit dan shift malam 250 unit. Pada 2025, produksi shift pagi menjadi 320 unit.\nPertanyaan: Berapa produksi shift malam pada 2025?\n(1) Produksi shift malam 2025 naik 10% dibandingkan 2024.\n(2) Total produksi kedua shift pada 2025 adalah 595 unit.",
+ KD, "D",
+ "Dari (1), shift malam = 250 × 1,1 = 275 unit. Dari (2), shift malam = 595 − 320 = 275 unit. Masing-masing pernyataan cukup."),
+("Kecukupan Data",
+ "Pertanyaan: Berapakah nilai 5p + 2q?\n(1) 10p + 4q = 46\n(2) p = 3",
+ KD, "A",
+ "Dari (1), 10p + 4q = 2(5p + 2q) = 46, sehingga 5p + 2q = 23. Pernyataan (2) tidak memberi nilai q."),
+("Hitung Cepat",
+ "Bilangan yang paling mendekati hasil dari 4.130 ÷ 43 × 17 adalah ....",
+ ["1.610", "1.620", "1.630", "1.640", "1.650"],
+ "C",
+ "4.130 ÷ 43 ≈ 96,05; lalu 96,05 × 17 ≈ 1.632,8. Bilangan terdekat adalah 1.630."),
+("Hitung Cepat",
+ "Bilangan yang paling mendekati hasil dari 5.270 ÷ 62 × 9 adalah ....",
+ ["755", "760", "765", "770", "775"],
+ "C",
+ "5.270 ÷ 62 = 85, lalu 85 × 9 = 765."),
+("Hitung Cepat",
+ "Bilangan yang paling mendekati hasil dari (5/6 × 47) + √170 adalah ....",
+ ["48", "50", "52", "54", "56"],
+ "C",
+ "5/6 × 47 ≈ 39,17 dan √170 ≈ 13,04. Jumlahnya ≈ 52,2, paling dekat dengan 52."),
+("Hitung Cepat",
+ "Pasangan perkalian yang memiliki hasil sama adalah ....",
+ ["175 × 190 dan 210 × 160", "240 × 140 dan 210 × 160", "200 × 170 dan 210 × 160", "225 × 150 dan 210 × 160", "280 × 125 dan 210 × 160"],
+ "B",
+ "210 × 160 = 33.600 dan 240 × 140 = 33.600. Pasangan lain: 33.250; 34.000; 33.750; 35.000."),
+("Hitung Cepat",
+ "Pasangan perkalian yang menunjukkan nilai sama adalah ....",
+ ["240 × 180 sama dengan 200 × 225", "275 × 160 sama dengan 220 × 205", "360 × 125 sama dengan 300 × 150", "320 × 140 sama dengan 280 × 165", "180 × 250 sama dengan 150 × 290"],
+ "C",
+ "360 × 125 = 45.000 dan 300 × 150 = 45.000. Pasangan lain tidak sama: 43.200 vs 45.000; 44.000 vs 45.100; 44.800 vs 46.200; 45.000 vs 43.500."),
+("Deret Angka",
+ "Perhatikan tabel pada gambar! Nilai yang tepat untuk menggantikan tanda tanya adalah ....",
+ ["140", "145", "147", "150", "154"],
+ "C",
+ "Kolom kedua = kolom pertama × 3, dan kolom ketiga = kolom pertama × kolom kedua (4 × 12 = 48; 5 × 15 = 75). Baris ketiga: 7 × 21 = 147."),
+("Deret Angka",
+ "Perhatikan tabel pada gambar! Nilai X adalah ....",
+ ["40", "42", "44", "46", "48"],
+ "C",
+ "Kolom ketiga = kuadrat kolom pertama + dua kali kolom kedua: 3² + 2 × 8 = 25 dan 5² + 2 × 2 = 29. Baris ketiga: 6² + 2 × 4 = 44."),
+("Deret Angka",
+ "Perhatikan tabel pada gambar! Nilai X adalah ....",
+ ["38", "40", "42", "44", "46"],
+ "C",
+ "Kolom ketiga = setengah hasil kali dua kolom pertama: 6 × 8 ÷ 2 = 24 dan 10 × 5 ÷ 2 = 25. Baris ketiga: 12 × 7 ÷ 2 = 42."),
+("Deret Angka",
+ "Perhatikan tabel pada gambar! Nilai X adalah ....",
+ ["3", "4", "5", "6", "7"],
+ "C",
+ "Kolom ketiga = (kolom pertama + kolom kedua) × 3: (8 + 2) × 3 = 30 dan (3 + 9) × 3 = 36. Pada baris pertama, (X + 7) × 3 = 36, sehingga X = 5."),
+("Penalaran Kuantitatif",
+ "Panitia perkemahan akan mengangkut 930 peserta dengan 20 truk. Dua truk ternyata rusak, dan setiap truk yang tersisa hanya boleh membawa paling banyak 50 orang. Apakah seluruh peserta dapat diangkut dalam satu kali perjalanan?",
+ ["Bisa, karena 20 truk mampu membawa 1.000 orang.",
+  "Bisa, karena setiap truk dapat membawa lebih dari 50 orang.",
+  "Tidak bisa, karena 18 truk hanya mampu membawa 900 orang.",
+  "Tidak bisa, karena 2 truk rusak mengurangi kapasitas 50 orang.",
+  "Bisa, karena kekurangannya hanya 30 orang."],
+ "C",
+ "Truk yang dapat dipakai 18 dengan kapasitas 18 × 50 = 900 orang. Jumlah peserta 930, sehingga 30 orang tidak terangkut dalam satu perjalanan."),
+("Penalaran Kuantitatif",
+ "Sebuah bank pangan akan menyalurkan 2.400 karung beras dengan 12 truk berkapasitas masing-masing 220 karung. Satu truk mendadak dipakai untuk keperluan lain. Apakah seluruh beras tetap dapat dikirim sekaligus?",
+ ["Tidak bisa, karena satu truk tidak tersedia.",
+  "Bisa, karena 11 truk masih mampu mengangkut 2.420 karung.",
+  "Tidak bisa, karena kapasitas tersisa hanya 2.200 karung.",
+  "Bisa, karena setiap truk dapat menambah muatan.",
+  "Tidak bisa, karena kapasitas berkurang 240 karung."],
+ "B",
+ "Kapasitas 11 truk = 11 × 220 = 2.420 karung, masih lebih besar daripada 2.400 karung. Pengiriman tetap dapat dilakukan sekaligus."),
+("Penalaran Kuantitatif",
+ "Sebuah pelabuhan mengoperasikan 6 kapal penyeberangan berkapasitas masing-masing 120 penumpang. Saat ini 700 penumpang menunggu, sedangkan satu kapal sedang dalam perawatan. Apakah seluruh penumpang dapat diseberangkan dalam satu kali keberangkatan?",
+ ["Bisa, karena kapasitas 6 kapal adalah 720 penumpang.",
+  "Tidak bisa, karena 5 kapal hanya menampung 600 penumpang.",
+  "Bisa, karena kekurangan dapat ditutup dengan penumpang berdiri.",
+  "Tidak bisa, karena kapasitas setiap kapal kurang dari 150 penumpang.",
+  "Bisa, karena kapal perawatan dapat tetap digunakan."],
+ "B",
+ "Kapal yang beroperasi 5 dengan kapasitas 5 × 120 = 600 penumpang. Masih ada 100 penumpang yang harus menunggu keberangkatan berikutnya."),
+]
+
+CORNERS = [(0.15, 0.15), (0.85, 0.15), (0.85, 0.85), (0.15, 0.85)]
+
+def _corner_lines(k, n, ring=False):
+    x, y = CORNERS[k % 4]
+    els = [('ring' if ring else 'dot', x, y, 0.06)]
+    ys = [0.5 + (i - (n - 1) / 2) * 0.09 for i in range(n)]
+    els += [('line', 0.3, yy, 0.7, yy) for yy in ys]
+    return els
+
+def _half_arrow(black_rot, arrow_ang):
+    ln = 0.26 if arrow_ang in (90, -90) else 0.4
+    return [('shape', 'half', 0.5, 0.34, 0.2, False, black_rot), ('arrow', 0.5, 0.8, ln, arrow_ang, False)]
+
+def _grid4(spec):
+    pos = [(0.3, 0.3), (0.7, 0.3), (0.3, 0.7), (0.7, 0.7)]
+    return [('shape', k, x, y, 0.13, f, 0) for (k, f), (x, y) in zip(spec, pos)]
+
+DICE = {1: [(0.5, 0.5)], 2: [(0.3, 0.3), (0.7, 0.7)], 3: [(0.27, 0.27), (0.5, 0.5), (0.73, 0.73)],
+        4: [(0.3, 0.3), (0.7, 0.3), (0.3, 0.7), (0.7, 0.7)], 5: [(0.27, 0.27), (0.73, 0.27), (0.5, 0.5), (0.27, 0.73), (0.73, 0.73)],
+        6: [(0.3, 0.25), (0.7, 0.25), (0.3, 0.5), (0.7, 0.5), (0.3, 0.75), (0.7, 0.75)]}
+
+def dice(n):
+    return [('dot', x, y, 0.07) for x, y in DICE[n]]
+
+def build_figs(path):
+    imgs = {}
+    number_figures([('tri', 'Segitiga P', 22, [None, 4, 3, 6]), ('tri', 'Segitiga Q', '?', [None, 5, 4, 7])], path('09'))
+    imgs[9] = '09'
+    series([_corner_lines(i, i + 1) for i in range(4)] + [None],
+           [_corner_lines(1, 5), _corner_lines(0, 4), _corner_lines(0, 5), _corner_lines(3, 5), _corner_lines(0, 5, ring=True)], path('10'))
+    imgs[10] = '10'
+    # PIL: 0 = kanan, 90 = bawah; panah: 0 = kanan, 90 = atas
+    odd([_half_arrow(0, 0), _half_arrow(-90, 90), _half_arrow(180, 0), _half_arrow(90, -90), _half_arrow(180, 180)], path('11'))
+    imgs[11] = '11'
+    A = [('circle', True), ('square', False), ('tri', False), ('star', True)]
+    B = [('tri', True), ('star', False), ('circle', False), ('square', True)]
+    C = [('diamond', False), ('circle', True), ('square', True), ('tri', False)]
+    ans = [('square', False), ('tri', True), ('diamond', True), ('circle', False)]
+    analogy(_grid4(A), _grid4(B), _grid4(C),
+            [_grid4([('square', True), ('tri', False), ('diamond', False), ('circle', True)]),
+             _grid4([('diamond', True), ('circle', False), ('square', False), ('tri', True)]),
+             _grid4([('circle', False), ('diamond', True), ('tri', True), ('square', False)]),
+             _grid4(ans), _grid4(C)], path('12'))
+    imgs[12] = '12'
+    matrix([dice(1), dice(2), dice(3), dice(2), dice(3), dice(5), dice(3), dice(1), None],
+           [dice(5), dice(4), dice(3), dice(6), dice(2)], path('13'))
+    imgs[13] = '13'
+    table([[4, 12, 48], [5, 15, 75], [7, 21, '?']], path('29'), highlight=(2, 2)); imgs[29] = '29'
+    table([[3, 8, 25], [5, 2, 29], [6, 4, 'X']], path('30'), highlight=(2, 2)); imgs[30] = '30'
+    table([[6, 8, 24], [10, 5, 25], [12, 7, 'X']], path('31'), highlight=(2, 2)); imgs[31] = '31'
+    table([['X', 7, 36], [8, 2, 30], [3, 9, 36]], path('32'), highlight=(0, 0)); imgs[32] = '32'
+    return imgs
