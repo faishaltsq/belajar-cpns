@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { SubcategoryDiagnosticReport, SubcategoryStat } from '@/lib/types';
+import { drillTopicFor } from '@/lib/subtopics';
 import { Lightbulb, ArrowUp, ArrowDown, Minus, Lightning } from '@phosphor-icons/react';
 
 interface DiagnosticReportCardProps {
@@ -98,9 +99,9 @@ export function DiagnosticReportCard({ report }: DiagnosticReportCardProps) {
                         />
                       </div>
                     </div>
-                    {stat.status === 'LEMAH' && (
+                    {stat.status === 'LEMAH' && drillTopicFor(stat.category, stat.name) && (
                       <Link
-                        href={`/drill/${cat}/${encodeURIComponent(stat.name)}`}
+                        href={`/drill/${cat}/${encodeURIComponent(drillTopicFor(stat.category, stat.name)!.subCategory)}`}
                         className="shrink-0 px-2 py-1 rounded-md text-[10px] font-bold text-white bg-[var(--primary)] hover:opacity-90 transition flex items-center gap-1"
                         title={`Latih Topik Ini — ${stat.name}`}
                         aria-label={`Latih Topik Ini: ${stat.name}`}

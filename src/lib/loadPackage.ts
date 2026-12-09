@@ -1,5 +1,15 @@
 import { Question } from '@/lib/types';
 import { getDb } from '@/lib/db';
+import { canonicalSubtopic } from '@/lib/subtopics';
+
+/**
+ * One spelling per subtopic (see subtopics.ts); an unknown or placeholder
+ * label becomes '' so the diagnostic files it under "Umum" instead of
+ * inventing a row such as "TIU".
+ */
+export function normalizeSubtopics(questions: Question[]): Question[] {
+  return questions.map((q) => ({ ...q, subCategory: canonicalSubtopic(q.category, q.subCategory) ?? '' }));
+}
 
 // Helper: replace static figural image paths with DB data-URL overrides (from admin crop editor)
 export function normalizeQuestionScores(questions: Question[]): Question[] {
@@ -111,7 +121,7 @@ export async function loadStaticPackage(id: string): Promise<Question[]> {
   const loader = STATIC_PACKAGES[id];
   if (!loader) return [];
   try {
-    return normalizeQuestionScores(await loader());
+    return normalizeSubtopics(normalizeQuestionScores(await loader()));
   } catch {
     return [];
   }
@@ -125,7 +135,7 @@ export async function loadPackage(id: string): Promise<Question[]> {
       const rows = await sql`
         SELECT number as id, category, text, image, options,
                correct_answer as "correctAnswer", tkp_scores as "tkpScores",
-               explanation, difficulty
+               explanation, difficulty, sub_category as "subCategory"
         FROM questions
         WHERE package_id = ${id}
         ORDER BY number ASC
@@ -156,7 +166,7 @@ export async function loadPackage(id: string): Promise<Question[]> {
           }
           return row;
         });
-        return normalizeQuestionScores(await applyFiguralOverrides(normalized as unknown as Question[]));
+        return normalizeSubtopics(normalizeQuestionScores(await applyFiguralOverrides(normalized as unknown as Question[])));
       }
     } catch {
       // Fallback ke file lokal jika query gagal
@@ -168,7 +178,7 @@ export async function loadPackage(id: string): Promise<Question[]> {
   if (!loader) return [];
   try {
     const questions = await loader();
-    return normalizeQuestionScores(await applyFiguralOverrides(questions));
+    return normalizeSubtopics(normalizeQuestionScores(await applyFiguralOverrides(questions)));
   } catch {
     return [];
   }

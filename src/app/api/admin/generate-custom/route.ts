@@ -105,14 +105,15 @@ export async function POST(req: NextRequest) {
           : null;
 
       await sql`
-        INSERT INTO questions (package_id, number, category, text, image, options, correct_answer, tkp_scores, explanation, difficulty)
+        INSERT INTO questions (package_id, number, category, text, image, options, correct_answer, tkp_scores, explanation, difficulty, sub_category)
         VALUES (
           ${packageId}, ${q.id}, ${q.category}, ${q.text}, ${q.image || null},
           ${JSON.stringify(q.options)}::jsonb,
           ${correctAnswer},
           ${tkpScores ? JSON.stringify(tkpScores) : null}::jsonb,
           ${q.explanation || null},
-          'medium'
+          'medium',
+          ${q.subCategory || null}
         )
       `;
     }

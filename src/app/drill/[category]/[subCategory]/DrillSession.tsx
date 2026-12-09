@@ -21,6 +21,7 @@ import {
 } from '@phosphor-icons/react';
 
 import { matchSubCategory, mergeDrillPackages } from '@/lib/drillHelper';
+import { drillHasSubtopics, drillTopicFor } from '@/lib/subtopics';
 import type { OwnedQuestion } from '@/lib/drillHelper';
 
 export default function DrillSession({
@@ -126,7 +127,13 @@ export default function DrillSession({
           matched = all.filter(
             (q) =>
               q.category.toUpperCase() === params.category.toUpperCase() &&
-              matchSubCategory(q.subCategory, subCategoryDecoded, q.text)
+              // A labelled question belongs to exactly the drill its subtopic
+              // maps to; unlabelled ones, and drills no subtopic maps to, fall back
+              // to the text heuristic.
+              (q.subCategory && drillHasSubtopics(q.category, subCategoryDecoded)
+                ? drillTopicFor(q.category, q.subCategory)?.subCategory.toLowerCase() ===
+                  subCategoryDecoded.toLowerCase()
+                : matchSubCategory(q.subCategory, subCategoryDecoded, q.text))
           );
           if (matched.length < 5) {
             matched = all.filter(

@@ -170,14 +170,15 @@ export async function POST(req: NextRequest) {
       // Upsert questions
       for (const q of questions) {
         await sql`
-          INSERT INTO questions (package_id, number, category, text, image, options, correct_answer, tkp_scores, explanation, difficulty)
+          INSERT INTO questions (package_id, number, category, text, image, options, correct_answer, tkp_scores, explanation, difficulty, sub_category)
           VALUES (
             ${pkgId}, ${q.id}, ${q.category}, ${q.text}, ${q.image || null},
             ${JSON.stringify(q.options)}::jsonb,
             ${q.correctAnswer || null},
             ${q.tkpScores ? JSON.stringify(q.tkpScores) : null}::jsonb,
             ${q.explanation || null},
-            ${q.difficulty || 'medium'}
+            ${q.difficulty || 'medium'},
+            ${q.subCategory || null}
           )
           ON CONFLICT (package_id, number) DO UPDATE SET
             text = EXCLUDED.text,
@@ -190,7 +191,8 @@ export async function POST(req: NextRequest) {
             tkp_scores = EXCLUDED.tkp_scores,
             -- explanations must heal on re-seed: an early import wrote misaligned
             -- rows and skipping this column made the corruption permanent
-            explanation = EXCLUDED.explanation
+            explanation = EXCLUDED.explanation,
+            sub_category = EXCLUDED.sub_category
         `;
       }
       totalSeeded += questions.length;

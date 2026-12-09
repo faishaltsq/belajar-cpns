@@ -124,7 +124,7 @@ export async function POST(req: Request) {
         : null;
 
       await sql`
-        INSERT INTO questions (package_id, number, text, options, correct_answer, category, explanation, difficulty, image, tkp_scores)
+        INSERT INTO questions (package_id, number, text, options, correct_answer, category, explanation, difficulty, image, tkp_scores, sub_category)
         VALUES (
           ${packageId},
           ${qNumber},
@@ -135,7 +135,8 @@ export async function POST(req: Request) {
           ${q.explanation || ''},
           ${q.difficulty || 'medium'},
           ${q.image || null},
-          ${tkpScores ? JSON.stringify(tkpScores) : null}::jsonb
+          ${tkpScores ? JSON.stringify(tkpScores) : null}::jsonb,
+          ${q.sub_category || null}
         )
       `;
       insertedIds.push(q.id);

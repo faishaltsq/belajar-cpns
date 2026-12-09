@@ -235,7 +235,8 @@ export function ExamQuestionReview({
                       Soal #{currentItem.question.id}
                     </span>
                     <span className="text-xs font-semibold text-[var(--primary)]">
-                      {currentItem.question.category} &bull; {currentItem.question.subCategory}
+                      {currentItem.question.category}
+                      {currentItem.question.subCategory && <> &bull; {currentItem.question.subCategory}</>}
                     </span>
                   </div>
                   <div className="flex items-center gap-2 text-xs flex-wrap">

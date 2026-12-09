@@ -121,12 +121,13 @@ export async function POST(req: NextRequest) {
     const sql = getDb();
     if (sql) {
       await sql`
-        INSERT INTO questions (package_id, number, category, text, image, options, correct_answer, tkp_scores, explanation, difficulty)
+        INSERT INTO questions (package_id, number, category, text, image, options, correct_answer, tkp_scores, explanation, difficulty, sub_category)
         VALUES (
           ${packageId}, ${newQ.id}, ${newQ.category}, ${newQ.text}, ${newQ.image || null},
           ${JSON.stringify(newQ.options)}::jsonb, ${(newQ as any).correctAnswer || null},
           ${(newQ as any).tkpScores ? JSON.stringify((newQ as any).tkpScores) : null}::jsonb,
-          ${newQ.explanation || null}, ${(newQ as any).difficulty || 'medium'}
+          ${newQ.explanation || null}, ${(newQ as any).difficulty || 'medium'},
+          ${newQ.subCategory || null}
         )
       `;
       // Update package question_count
@@ -185,12 +186,13 @@ export async function PUT(req: NextRequest) {
     const sql = getDb();
     if (sql) {
       await sql`
-        INSERT INTO questions (package_id, number, category, text, image, options, correct_answer, tkp_scores, explanation, difficulty)
+        INSERT INTO questions (package_id, number, category, text, image, options, correct_answer, tkp_scores, explanation, difficulty, sub_category)
         VALUES (
           ${packageId}, ${question.id}, ${question.category}, ${question.text}, ${question.image || null},
           ${JSON.stringify(question.options)}::jsonb, ${(question as any).correctAnswer || null},
           ${(question as any).tkpScores ? JSON.stringify((question as any).tkpScores) : null}::jsonb,
-          ${question.explanation || null}, ${(question as any).difficulty || 'medium'}
+          ${question.explanation || null}, ${(question as any).difficulty || 'medium'},
+          ${question.subCategory || null}
         )
         ON CONFLICT (package_id, number) DO UPDATE SET
           text = EXCLUDED.text,
@@ -199,7 +201,8 @@ export async function PUT(req: NextRequest) {
           correct_answer = EXCLUDED.correct_answer,
           tkp_scores = EXCLUDED.tkp_scores,
           explanation = EXCLUDED.explanation,
-          difficulty = EXCLUDED.difficulty
+          difficulty = EXCLUDED.difficulty,
+          sub_category = EXCLUDED.sub_category
       `;
     }
 

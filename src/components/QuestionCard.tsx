@@ -98,9 +98,11 @@ export function QuestionCard({
                 </div>
               )}
 
-              <span className="text-[10px] sm:text-[11px] text-[var(--muted-foreground)] hidden sm:inline">
-                &bull; {question.subCategory}
-              </span>
+              {question.subCategory && (
+                <span className="text-[10px] sm:text-[11px] text-[var(--muted-foreground)] hidden sm:inline">
+                  &bull; {question.subCategory}
+                </span>
+              )}
             </div>
 
             <div className="flex items-center gap-2 sm:gap-3 shrink-0">
